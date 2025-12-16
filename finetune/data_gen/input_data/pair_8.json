@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Ava, do you enjoy reading? I just finished a historical novel about the Pacific Northwest last Friday. Do you have any book recommendations?",
+      "raw_text": "Hey Ava, do you enjoy reading? I just finished a historical novel about the Pacific Northwest last Friday. Do you have any book recommendations?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Hey Ava, do you like reading? I just read a cool Pacific Northwest novel. Got any book suggestions?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "How about \"The Immortal Life of Henrietta Lacks\"? Also, are you into science nonfiction?",
+      "raw_text": "How about \"The Immortal Life of Henrietta Lacks\"? Also, are you into science nonfiction?",
+      "speaker": "Ava Thompson",
+      "clean_text": "How about \"The Immortal Life of Henrietta Lacks\"? Do you like science nonfiction?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "That's a great suggestion, Ava! I've always enjoyed stories that mix science and biography. Last Friday, I finished this historical novel about the Pacific Northwest—it had fascinating real events woven with fiction. Do you mind sharing what you loved about Henrietta Lacks’ story?",
+      "raw_text": "That's a great suggestion, Ava! I've always enjoyed stories that mix science and biography. Last Friday, I finished this historical novel about the Pacific Northwest—it had fascinating real events woven with fiction. Do you mind sharing what you loved about Henrietta Lacks’ story?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Great idea, Ava! I love stories that blend science and biography. I just read a cool historical novel about the Pacific Northwest last Friday. Can you tell me what you liked about Henrietta Lacks’ story?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Henrietta's legacy in science amazed me. It was heartfelt and accelerated medical advances. Your favorite parts about the Pacific Northwest history?",
+      "raw_text": "Henrietta's legacy in science amazed me. It was heartfelt and accelerated medical advances. Your favorite parts about the Pacific Northwest history?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Henrietta's impact on science blew me away, and it really pushed medicine forward. What do you like most about Pacific Northwest history?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "I relish exploring indigenous history and the ecological significance of regions, like kayaking through Lake Union. [Shares a photo of kayaking on Lake Union, showing Daniel smiling by kayak in the water.] What part of science storytelling do you enjoy?",
+      "raw_text": "I relish exploring indigenous history and the ecological significance of regions, like kayaking through Lake Union. [Shares a photo of kayaking on Lake Union, showing Daniel smiling by kayak in the water.] What part of science storytelling do you enjoy?",
+      "speaker": "Daniel Cho",
+      "clean_text": "I love checking out local history and nature stuff, like kayaking in Lake Union. How about you? What do you like about science storytelling?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "That sounds amazing, Daniel! Nature is such a great backdrop for learning. I love how science storytelling makes complex ideas accessible and relatable—it's fascinating to explore how things work in our world. Have you ever tried incorporating storytelling into your history lessons?",
+      "raw_text": "That sounds amazing, Daniel! Nature is such a great backdrop for learning. I love how science storytelling makes complex ideas accessible and relatable—it's fascinating to explore how things work in our world. Have you ever tried incorporating storytelling into your history lessons?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Awesome, Daniel! Nature's a cool place to learn. Science stories make tricky stuff easy and fun—it’s cool to see how things work. Have you tried using stories in your history classes?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "As a history teacher, I love using stories for engaging debate projects with students. How did you first get into science storytelling?",
+      "raw_text": "As a history teacher, I love using stories for engaging debate projects with students. How did you first get into science storytelling?",
+      "speaker": "Daniel Cho",
+      "clean_text": "As a history teacher, I love using stories to spark debates with students. How did you start with science storytelling?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "In seventh grade, my dad made art projects showing famous scientists. I thought their invention stories were fascinating. What's a student debate topic you really like?",
+      "raw_text": "In seventh grade, my dad made art projects showing famous scientists. I thought their invention stories were fascinating. What's a student debate topic you really like?",
+      "speaker": "Ava Thompson",
+      "clean_text": "In seventh grade, my dad and I did art projects on cool scientists and their inventions. Got any student debate topics you’re into?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Last semester, students debated westward expansion's impact on Native peoples. Art projects sound fantastic! What did you learn?",
+      "raw_text": "Last semester, students debated westward expansion's impact on Native peoples. Art projects sound fantastic! What did you learn?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Last semester, students talked about how moving west affected Native peoples. Those art projects sound awesome! What did you find out?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Talking about inventions really opened my eyes to how they shape society, like Edison's light bulb. [Shares a photo of a clay model of a light bulb with paint splatters from the art project.] Do you have a favorite piece of Pacific Northwest history?",
+      "raw_text": "Talking about inventions really opened my eyes to how they shape society, like Edison's light bulb. [Shares a photo of a clay model of a light bulb with paint splatters from the art project.] Do you have a favorite piece of Pacific Northwest history?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Chatting about inventions made me realize how they change the world, like Edison's light bulb. Do you have a fave part of Pacific Northwest history?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "After discussing the novel with Anika yesterday, I'm brimming with new ideas for our podcast. Storytelling really brings history to life! How does science storytelling inspire you in your work now?",
+      "raw_text": "After discussing the novel with Anika yesterday, I'm brimming with new ideas for our podcast. Storytelling really brings history to life! How does science storytelling inspire you in your work now?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Chatted with Anika about the book yesterday and now I’ve got cool ideas for our podcast. Storytelling makes history pop! How does science storytelling spark your work these days?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "I learned yesterday at a university info session that storytelling is pivotal in science communication too. How's podcast planning going?",
+      "raw_text": "I learned yesterday at a university info session that storytelling is pivotal in science communication too. How's podcast planning going?",
+      "speaker": "Ava Thompson",
+      "clean_text": "I heard at a uni session that storytelling is key in sci-comm too. How’s the podcast planning going?",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Integrating storytelling intrigues me even more after this book. Planning's underway; debating content! Any advice on starting podcasts?",
+      "raw_text": "Integrating storytelling intrigues me even more after this book. Planning's underway; debating content! Any advice on starting podcasts?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Storytelling got me really interested after reading this book. I'm planning and figuring out the content. Got any tips on starting a podcast?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I'm no podcast expert, but captivating a niche and engaging guests certainly works. What themes are you excited to explore?",
+      "raw_text": "I'm no podcast expert, but captivating a niche and engaging guests certainly works. What themes are you excited to explore?",
+      "speaker": "Ava Thompson",
+      "clean_text": "I’m no podcast pro, but finding your vibe and getting cool guests definitely helps. What topics are you pumped to dive into?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "One topic we're diving into is westward expansion and its impact—fascinating yet complex. Any favorite historical figures you highlight in your storytelling?",
+      "raw_text": "One topic we're diving into is westward expansion and its impact—fascinating yet complex. Any favorite historical figures you highlight in your storytelling?",
+      "speaker": "Daniel Cho",
+      "clean_text": "We're diving into westward expansion and how it changed things—really interesting but kinda tricky. Got any favorite historical figures you like to talk about?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "You know, discussing historical scientists fascinates me, especially how their discoveries shifted societies. Marie Curie's research is a personal favorite.",
+      "raw_text": "You know, discussing historical scientists fascinates me, especially how their discoveries shifted societies. Marie Curie's research is a personal favorite.",
+      "speaker": "Ava Thompson",
+      "clean_text": "I love chatting about old scientists, especially how they changed the world. Marie Curie's work is my fave.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "Maybe I'll explore Curie's impact too! Her dedication to science is inspiring. Our podcast core aims to highlight less-told historical narratives—ideas or figures do you find lesser-known in Marie Curie's era?",
+      "raw_text": "Maybe I'll explore Curie's impact too! Her dedication to science is inspiring. Our podcast core aims to highlight less-told historical narratives—ideas or figures do you find lesser-known in Marie Curie's era?",
+      "speaker": "Daniel Cho",
+      "clean_text": "I might check out Curie's impact too! Her love for science is super inspiring. Our podcast is all about sharing stories that aren't as well-known—got any cool ideas or figures from Marie Curie's time?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Curie's contemporary Albert Einstein was influential, too. His journey with physics reshaped science. Ever tried telling less-known parts of Einstein's story?",
+      "raw_text": "Curie's contemporary Albert Einstein was influential, too. His journey with physics reshaped science. Ever tried telling less-known parts of Einstein's story?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Einstein, who lived at the same time as Curie, also made a big impact on science. Want to hear some lesser-known stories about him?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Certainly! I'm curious about some lesser-known Einstein anecdotes you have. Looking for insightful ideas for our podcast episode.",
+      "raw_text": "Certainly! I'm curious about some lesser-known Einstein anecdotes you have. Looking for insightful ideas for our podcast episode.",
+      "speaker": "Daniel Cho",
+      "clean_text": "Sure! Got any cool Einstein stories? I need some for our next podcast episode.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Einstein's theories influenced the atomic bomb but he advocated for peace. He once wrote a German letter supporting workers' rights.",
+      "raw_text": "Einstein's theories influenced the atomic bomb but he advocated for peace. He once wrote a German letter supporting workers' rights.",
+      "speaker": "Ava Thompson",
+      "clean_text": "Einstein's ideas helped shape the atomic bomb, but he was all about peace. He even wrote a letter in German backing workers' rights.",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Sorry, I haven't read anything noteworthy lately, but last Friday, I baked cookies for Jasmine's birthday. ",
+      "raw_text": "Sorry, I haven't read anything noteworthy lately, but last Friday, I baked cookies for Jasmine's birthday. ",
+      "speaker": "Ava Thompson",
+      "clean_text": "Haven't read anything cool lately, but I baked cookies for Jasmine's birthday last Friday.",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "I recently hosted a potluck with neighbors! Made my favorite kimchi jjigae. How did Jasmine like your cookies?",
+      "raw_text": "I recently hosted a potluck with neighbors! Made my favorite kimchi jjigae. How did Jasmine like your cookies?",
+      "speaker": "Daniel Cho",
+      "clean_text": "I just had a potluck with the neighbors! Cooked up my go-to kimchi jjigae. Did Jasmine like your cookies?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Yes, she loved them! They were chocolate-chip, our favorite. Here's a snapshot from that day, playing her guitar.",
+      "raw_text": "Yes, she loved them! They were chocolate-chip, our favorite. Here's a snapshot from that day, playing her guitar.",
+      "speaker": "Ava Thompson",
+      "clean_text": "Yep, she loved them! Chocolate-chip, our fave. Here's a pic of her playing guitar that day.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "That's wonderful, Ava! Kimchi jjigae seemed to bond us neighbors; cooking is powerful. Guitar-playing is fun, does Jasmine enjoy it?",
+      "raw_text": "That's wonderful, Ava! Kimchi jjigae seemed to bond us neighbors; cooking is powerful. Guitar-playing is fun, does Jasmine enjoy it?",
+      "speaker": "Daniel Cho",
+      "clean_text": "That's awesome, Ava! Making kimchi jjigae brought us neighbors together; cooking is cool. Playing guitar is a blast; does Jasmine like it?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Absolutely, Jasmine enjoys playing guitar but prefers singing more. [Here's a pic from Jasmine's birthday—I'm playing my acoustic guitar while she's singing, surrounded by friends.] It's special to share music together. I've been practicing guitar lately; you play any instruments?",
+      "raw_text": "Absolutely, Jasmine enjoys playing guitar but prefers singing more. [Here's a pic from Jasmine's birthday—I'm playing my acoustic guitar while she's singing, surrounded by friends.] It's special to share music together. I've been practicing guitar lately; you play any instruments?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Jasmine likes guitar but loves singing even more. It's cool to share music. I've been working on guitar; do you play any instruments?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "I play acoustic guitar nightly. It's relaxing and connects me to those open mic days. [Shares photo of cozy living room, minimalistic guitar near the couch from a pluck session.]",
+      "raw_text": "I play acoustic guitar nightly. It's relaxing and connects me to those open mic days. [Shares photo of cozy living room, minimalistic guitar near the couch from a pluck session.]",
+      "speaker": "Daniel Cho",
+      "clean_text": "I chill with my acoustic guitar every night, takes me back to those open mic nights.",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Reply:",
+      "raw_text": "Reply:",
+      "speaker": "Ava Thompson",
+      "clean_text": "Got it! My training data goes up to October 2023.",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Got it, hope to hear you sing sometime! Potluck reunions boost bonds. Did storytelling make an impact on Jasmine’s music interests?",
+      "raw_text": "Got it, hope to hear you sing sometime! Potluck reunions boost bonds. Did storytelling make an impact on Jasmine’s music interests?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Got it, hope to catch your singing sometime! Potlucks really bring people together. Did storytelling get Jasmine more into music?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "Last spring, Jasmine sang in our science fair. Here's a cookie pic I made for everyone then! [shares a photo of homemade cookies shaped like small lab beakers I decorated for our event].",
+      "raw_text": "Last spring, Jasmine sang in our science fair. Here's a cookie pic I made for everyone then! [shares a photo of homemade cookies shaped like small lab beakers I decorated for our event].",
+      "speaker": "Ava Thompson",
+      "clean_text": "Jasmine sang at the science fair last spring. I made a cookie pic for everyone too!",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Those beaker-shaped cookies are so creative, Ava! Did Jasmine's performance add a musical flair to the event?",
+      "raw_text": "Those beaker-shaped cookies are so creative, Ava! Did Jasmine's performance add a musical flair to the event?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Those beaker cookies are awesome, Ava! Did Jasmine's performance bring some musical vibes to the event?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Ava, the first episode of my podcast with Anika is recorded! The historical novel inspired fresh angles. How's your science exploration going?",
+      "raw_text": "Ava, the first episode of my podcast with Anika is recorded! The historical novel inspired fresh angles. How's your science exploration going?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Hey Ava, just finished recording the first podcast episode with Anika! Got some cool new ideas from that history book. How's your science stuff?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Organizing the AP Biology study group was hectic! Have you ever had frantic chaos like group projects or planning classes?",
+      "raw_text": "Organizing the AP Biology study group was hectic! Have you ever had frantic chaos like group projects or planning classes?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Setting up the AP Bio study group was crazy! Ever dealt with the chaos of group projects or class planning?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "When I was packetizing the projects, it felt like taming chaos. Which topics do the study group cover?",
+      "raw_text": "When I was packetizing the projects, it felt like taming chaos. Which topics do the study group cover?",
+      "speaker": "Daniel Cho",
+      "clean_text": "I felt like I was organizing chaos while working on the projects. What does the study group cover?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "We dove into evolutionary biology and genetics. I made flashcards with colorful molecule diagrams for everyone. [shares a photo of colorful flashcards with genetic diagrams] These diagrams help visualize complex processes—being creative reminds me of art classes with Dad. Do you have similar teaching strategies?",
+      "raw_text": "We dove into evolutionary biology and genetics. I made flashcards with colorful molecule diagrams for everyone. [shares a photo of colorful flashcards with genetic diagrams] These diagrams help visualize complex processes—being creative reminds me of art classes with Dad. Do you have similar teaching strategies?",
+      "speaker": "Ava Thompson",
+      "clean_text": "We explored evolutionary biology and genetics. I made cool flashcards with molecule drawings for everyone. They make tough stuff easier to see—being creative brings back memories of art class with Dad. Do you have any fun teaching tips?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Your flashcards sound awesome, Ava—visual aids can really enhance understanding. In my classroom, I try to incorporate hands-on activities like historical simulations or interactive timelines to make learning more engaging. Maybe you can find a way to apply something similar in your studies? As for the man in the article—what's his story?",
+      "raw_text": "Your flashcards sound awesome, Ava—visual aids can really enhance understanding. In my classroom, I try to incorporate hands-on activities like historical simulations or interactive timelines to make learning more engaging. Maybe you can find a way to apply something similar in your studies? As for the man in the article—what's his story?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Your flashcards seem cool, Ava! Visual stuff definitely helps learning. In my class, I try out things like role-playing history or playing with timelines to keep it interesting. Maybe you can try something like that. And about the guy in the article—what's his deal?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "I'm prepping everything for our science class team presentation on Mendel. Used role-play for his pea plant experiments with friends, like what you suggested—it’s been lively! That man in the article is actually Gregory Mendel; seeing him always inspires me. Any story you’ve come across recently inspiring you, historically speaking?",
+      "raw_text": "I'm prepping everything for our science class team presentation on Mendel. Used role-play for his pea plant experiments with friends, like what you suggested—it’s been lively! That man in the article is actually Gregory Mendel; seeing him always inspires me. Any story you’ve come across recently inspiring you, historically speaking?",
+      "speaker": "Ava Thompson",
+      "clean_text": "I'm getting ready for our science class project on Mendel. Did role-play for his pea plant experiments with friends like you suggested—it's been fun! The guy in the article is Gregory Mendel; he always inspires me. Read any cool historical stories lately?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Yes! The history novel inspired our podcast's theme. I even opted to explore individuals who pushed boundaries, similar to Mendel. Curious to hear more?",
+      "raw_text": "Yes! The history novel inspired our podcast's theme. I even opted to explore individuals who pushed boundaries, similar to Mendel. Curious to hear more?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Yeah! The history book inspired our podcast theme. I decided to explore people who broke the mold, like Mendel. Want to hear more?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Definitely! I'm thrilled to hear about those groundbreaking figures. Include any surprising discoveries you made during your research!",
+      "raw_text": "Definitely! I'm thrilled to hear about those groundbreaking figures. Include any surprising discoveries you made during your research!",
+      "speaker": "Ava Thompson",
+      "clean_text": "Sure thing! I'm excited to hear about those cool numbers. Did you find any surprises while researching?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Yes, while researching for the podcast, I was amazed by hidden stories of Japanese women rebels during late periods. Curious?",
+      "raw_text": "Yes, while researching for the podcast, I was amazed by hidden stories of Japanese women rebels during late periods. Curious?",
+      "speaker": "Daniel Cho",
+      "clean_text": "While prepping for the podcast, I found some amazing hidden stories about Japanese women rebels from back in the day. Curious?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "That sounds fascinating! I’d love to hear more about them. Did their stories remind you of any past lessons or classroom discussions you've had?",
+      "raw_text": "That sounds fascinating! I’d love to hear more about them. Did their stories remind you of any past lessons or classroom discussions you've had?",
+      "speaker": "Ava Thompson",
+      "clean_text": "That sounds cool! Tell me more about them. Did their stories make you think of any past lessons or class talks?",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "I found a used laptop deal unexpectedly last Sunday, volunteering helped boost my mood that afternoon. Have you ever found spontaneous opportunities?",
+      "raw_text": "I found a used laptop deal unexpectedly last Sunday, volunteering helped boost my mood that afternoon. Have you ever found spontaneous opportunities?",
+      "speaker": "Ava Thompson",
+      "clean_text": "I stumbled upon a cheap used laptop last Sunday, and volunteering later that day really lifted my spirits. Have you ever come across any random chances like that?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Just last Saturday, kayaking with Miguel and Priya was unexpectedly refreshing—it reignited my energy after planning the podcast. How do you recharge after busy days?",
+      "raw_text": "Just last Saturday, kayaking with Miguel and Priya was unexpectedly refreshing—it reignited my energy after planning the podcast. How do you recharge after busy days?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Last Saturday, kayaking with Miguel and Priya was a nice surprise—it got my energy back after working on the podcast. How do you chill out after hectic days?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Home has always been my safe haven after hectic days. It's the best place to relax after volunteering at the animal shelter. Sharing smiles and wagging tails remind me that little acts can make such a big difference. ",
+      "raw_text": "Home has always been my safe haven after hectic days. It's the best place to relax after volunteering at the animal shelter. Sharing smiles and wagging tails remind me that little acts can make such a big difference. ",
+      "speaker": "Ava Thompson",
+      "clean_text": "Home's my chill spot after busy days. It's perfect for unwinding after the animal shelter. Smiles and wagging tails show me small acts matter.",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "I admire your dedication to volunteering! After busy days, music helps recharge me. Last Saturday, Miguel suggested a new uplifting tune while kayaking that echoed peace in my evenings. How does volunteering shift your perspective?",
+      "raw_text": "I admire your dedication to volunteering! After busy days, music helps recharge me. Last Saturday, Miguel suggested a new uplifting tune while kayaking that echoed peace in my evenings. How does volunteering shift your perspective?",
+      "speaker": "Daniel Cho",
+      "clean_text": "I love how dedicated you are to volunteering! After a long day, music really helps me chill out. Last Saturday, Miguel shared a cool new song while we were kayaking, and it brought a lot of calm to my evenings. How does volunteering change things for you?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Volunteering gives me perspective and gratitude. I bonded with a tiny kitten last Sunday—it was absolutely precious! What tunes do you enjoy playing?",
+      "raw_text": "Volunteering gives me perspective and gratitude. I bonded with a tiny kitten last Sunday—it was absolutely precious! What tunes do you enjoy playing?",
+      "speaker": "Ava Thompson",
+      "clean_text": "Helping out makes me appreciate things more. I connected with a cute little kitten last Sunday—it was so adorable! What kind of music do you like playing?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Mostly acoustic guitar—playing calms me after hectic days or with Lily and Grace. ",
+      "raw_text": "Mostly acoustic guitar—playing calms me after hectic days or with Lily and Grace. ",
+      "speaker": "Daniel Cho",
+      "clean_text": "Acoustic guitar chills me out after crazy days or when I'm with Lily and Grace.",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Have any heartwarming stories pop up for you lately while playing your guitar? I'm drawn to \"Yellow\" by Coldplay.",
+      "raw_text": "Have any heartwarming stories pop up for you lately while playing your guitar? I'm drawn to \"Yellow\" by Coldplay.",
+      "speaker": "Ava Thompson",
+      "clean_text": "Heard any cute stories while jamming on your guitar lately? I love Coldplay's \"Yellow.\"",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "I jammed to \"Yellow\" on guitar the other night and Lily started spinning in delight—her giggles lit up the room! ",
+      "raw_text": "I jammed to \"Yellow\" on guitar the other night and Lily started spinning in delight—her giggles lit up the room! ",
+      "speaker": "Daniel Cho",
+      "clean_text": "I played \"Yellow\" on guitar the other night and Lily started twirling and giggling. It was awesome!",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "That's adorable! Music and laughter create such beautiful memories. Ever tried teaching Lily simple tunes? It can be joyful!",
+      "raw_text": "That's adorable! Music and laughter create such beautiful memories. Ever tried teaching Lily simple tunes? It can be joyful!",
+      "speaker": "Ava Thompson",
+      "clean_text": "That's cute! Music and laughter make great memories. Tried showing Lily some easy songs? It's fun!",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Lily's a bit young now, but maybe next year I'll start teaching her. Do any songs remind you of family?",
+      "raw_text": "Lily's a bit young now, but maybe next year I'll start teaching her. Do any songs remind you of family?",
+      "speaker": "Daniel Cho",
+      "clean_text": "Lily's still a bit young, but maybe I can start teaching her next year. Do any songs make you think of your family?",
+      "dia_id": "D5:10"
+    }
+  ]
+}

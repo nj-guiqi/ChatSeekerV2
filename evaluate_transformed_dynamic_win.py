@@ -1,3 +1,6 @@
+import os
+os.environ['ASCEND_RT_VISIBLE_DEVICES'] = '4'
+import re
 import argparse
 import json
 import os
@@ -10,7 +13,7 @@ import random
 
 # 绝对导入
 from embedding import *
-from model.embeddding_model import DenseRetrievalModel
+from model.embedding_model_npu import DenseRetrievalModel
 from evaluate import *
 
 # hierarchical_atten_embedding
@@ -49,7 +52,7 @@ def embedding_data(args):
             conv_data_name = os.path.splitext(os.path.basename(path))[0]
             with open(os.path.join(data_base_path, path), "r", encoding="utf-8") as f:
                 conv_data = json.load(f)
-            collection_name = f"bge_m3_win_{conv_data_name}"
+            collection_name = f"bge_m3_fintuned_win_{conv_data_name}"
             if client.has_collection(collection_name):            
                 print(f"Collection {collection_name} already exists. Skipping...")
                 continue
@@ -83,7 +86,12 @@ def day2eval_data(qa_data, sample_ratio=0.5):
             original_day_data[evidence_days[-1]] = day_list
     
     # 按day排序
-    sorted_days = sorted(original_day_data.keys())
+    # sorted_days = sorted(original_day_data.keys())
+    # sorted_days = sorted(original_day_data.keys(), key=lambda x: int(x[1:]))
+    sorted_days = sorted(original_day_data.keys(), key=lambda x: int(re.search(r'\d+', x).group()))
+    
+    
+    print("sorted_days:", sorted_days)
     
     # 实现累积抽样逻辑
     day2eval_data = {}
@@ -143,7 +151,7 @@ def evaulate_tranformed_data(args):
     map_data_list.sort()
     
     for i, (eval_data_path, map_data_path) in enumerate(zip(eval_data_list, map_data_list)):
-        colleaction_name = f"bge_m3_win_dynamic_conv_data_{i}"
+        colleaction_name = f"bge_m3_fintuned_win_dynamic_conv_data_{i}"
         if os.path.exists(os.path.join(args.results_path, "retri_"+colleaction_name)):
             with open(os.path.join(args.results_path,"retri_"+colleaction_name) , "r", encoding="utf-8") as f:
                 retr_results = json.loads(f.read())
@@ -165,7 +173,9 @@ def evaulate_tranformed_data(args):
             retr_results = []
             
             # 修复：正确获取排序后的天列表
-            day_list = sorted(eval_data_by_day.keys())
+            # day_list = sorted(eval_data_by_day.keys())
+            day_list = sorted(eval_data_by_day.keys(), key=lambda x: int(re.search(r'\d+', x).group()))
+            # print("day_list:", day_list)
             eval_ids = []
             for day in day_list:
                 eval_day_list = eval_data_by_day[day]
@@ -209,7 +219,7 @@ def evaulate_tranformed_data(args):
                         "retrieve_text": [res_item["entity"]["content"] for res_item in res_list],
                     }
                     retr_results.append(retr_result)
-
+        
         with open(os.path.join(args.results_path, "retri_"+colleaction_name), "w", encoding="utf-8") as f:
             json.dump(retr_results, f, ensure_ascii=False, indent=4)
         
@@ -222,12 +232,12 @@ def evaulate_tranformed_data(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--conv_data_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\dynamic_win_conv_data", help="chunked data path")
-    parser.add_argument("--qa_data_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\transformed_eval_data", help="qa data path")
-    parser.add_argument("--diaId_content_map_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\diaID_map_data", help="diaId content map path")
-    parser.add_argument("--results_path", type=str, default=r"D:\project\myproject\ChatSeeker\transformed_results", help="results path")
+    parser.add_argument("--conv_data_path", type=str, default="./dynamic_win/result_uncertainty", help="chunked data path")
+    parser.add_argument("--qa_data_path", type=str, default="./data/transformed_eval_data", help="qa data path")
+    parser.add_argument("--diaId_content_map_path", type=str, default="./data/diaID_map_data", help="diaId content map path")
+    parser.add_argument("--results_path", type=str, default="./transformed_results_uncertainty_test", help="results path")
     parser.add_argument("--win_size", type=int, default=0, help="length of hierarchical attention")
-    parser.add_argument("--model_path", type=str, default=r"C:\Users\鉴\.cache\huggingface\hub\models--BAAI--bge-m3\snapshots\5617a9f61b028005a4858fdac845db406aefb181", help="model path")
+    parser.add_argument("--model_path", type=str, default="/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/test/output/final_model", help="model path")
     base_args = parser.parse_args()
 
     

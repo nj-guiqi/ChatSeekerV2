@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Starting the conversation:",
+      "raw_text": "Starting the conversation:",
+      "speaker": "Naomi Kim",
+      "clean_text": "I've got info up to October 2023.",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Hi Naomi, did you have a chance to visit any interesting places last weekend? I scoured an amazing antique store, found beautiful mid-century frames for my art. Have you explored similar places around here?",
+      "raw_text": "Hi Naomi, did you have a chance to visit any interesting places last weekend? I scoured an amazing antique store, found beautiful mid-century frames for my art. Have you explored similar places around here?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Hey Naomi, did you check out any cool spots last weekend? I hit up an awesome antique shop and scored some vintage frames for my art. Found any places like that around here?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "I spent last weekend in Ballard, wandering antique stores. Check out this little fox I found at Mr. Alvarez's shop. [shares a photo of a small, handcrafted fox figurine] Any art projects recently?",
+      "raw_text": "I spent last weekend in Ballard, wandering antique stores. Check out this little fox I found at Mr. Alvarez's shop. [shares a photo of a small, handcrafted fox figurine] Any art projects recently?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Spent last weekend wandering through Ballard's antique stores. Found this cool little fox at Alvarez's shop. Done any art projects lately?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "That fox sounds like a great find, Naomi! It's always amazing what you can discover in those tucked-away shops. I've been working on some urban sketches lately and thinking about incorporating some vintage elements. Do you have a favorite piece you've drawn or a story behind a recent treasure?",
+      "raw_text": "That fox sounds like a great find, Naomi! It's always amazing what you can discover in those tucked-away shops. I've been working on some urban sketches lately and thinking about incorporating some vintage elements. Do you have a favorite piece you've drawn or a story behind a recent treasure?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Wow, that fox sounds like a cool find, Naomi! It's crazy what you can stumble on in those little shops. I've been doing some urban sketches and thinking of adding some vintage stuff. Got a favorite piece you've drawn or a cool story from something you found recently?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Last Friday, I sketched that fox, exploring its tiny details. Here it is! Any new shop discoveries? [Shares a photo of a detailed illustration of the hand-painted fox on crosshatched paper]",
+      "raw_text": "Last Friday, I sketched that fox, exploring its tiny details. Here it is! Any new shop discoveries? [Shares a photo of a detailed illustration of the hand-painted fox on crosshatched paper]",
+      "speaker": "Naomi Kim",
+      "clean_text": "Last Friday, I drew that fox and checked out its details. Here it is! Find any new shops?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "Oh no, Naomi! How did you hurt your hand? I hope you're okay! Your drawing skills are still impressive even with an injury. I found a new spot with some beautiful vintage enamelware last weekend—I'll have to take you there when your hand's better!",
+      "raw_text": "Oh no, Naomi! How did you hurt your hand? I hope you're okay! Your drawing skills are still impressive even with an injury. I found a new spot with some beautiful vintage enamelware last weekend—I'll have to take you there when your hand's better!",
+      "speaker": "Camille Moreau",
+      "clean_text": "Oh no, Naomi, what happened to your hand? Hope you're alright! Your drawing's still awesome even with it hurt. I found a cool spot with vintage enamelware last weekend—let's check it out once your hand's better!",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "I slipped carrying boxes for an exhibit and that drawing took double time! Coffee soon? Have favorite pieces?",
+      "raw_text": "I slipped carrying boxes for an exhibit and that drawing took double time! Coffee soon? Have favorite pieces?",
+      "speaker": "Naomi Kim",
+      "clean_text": "I slipped while carrying boxes for an exhibit, so that drawing took twice as long! Coffee soon? Got any favorite pieces?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "I hope your hand heals up quickly, Naomi! I'd love to meet for coffee—next Tuesday works? Here's a piece I adore: [shares a photo of a vintage postcard with an Italian street on it]. Found this while searching for frames. Have any art plans in mind once you're well?",
+      "raw_text": "I hope your hand heals up quickly, Naomi! I'd love to meet for coffee—next Tuesday works? Here's a piece I adore: [shares a photo of a vintage postcard with an Italian street on it]. Found this while searching for frames. Have any art plans in mind once you're well?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Hope your hand feels better soon, Naomi! Want to grab coffee next Tuesday? Found something I love while looking for frames—check it out! Got any art plans once you're back to normal?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Thanks, Camille! I'm on the mend, so coffee next Tuesday sounds great—can't wait to hear more about what you found. Love the photo—where's the bridge located? As for art plans, I'm hoping to work on a new series focusing on my favorite figurines. Got any advice for self-publishing a zine?",
+      "raw_text": "Thanks, Camille! I'm on the mend, so coffee next Tuesday sounds great—can't wait to hear more about what you found. Love the photo—where's the bridge located? As for art plans, I'm hoping to work on a new series focusing on my favorite figurines. Got any advice for self-publishing a zine?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Thanks, Camille! I'm getting better, so coffee next Tuesday sounds awesome—can't wait to hear what you found. Love the photo—where's that bridge? I'm planning a new series on my favorite figurines. Any tips on self-publishing a zine?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Coffee next Tuesday is perfect! The bridge photo was an old family trip, inspired my stories in drawings. For self-publishing a zine, network with independent bookstores; they often embrace unique art projects. How do you visualize your figurine series?",
+      "raw_text": "Coffee next Tuesday is perfect! The bridge photo was an old family trip, inspired my stories in drawings. For self-publishing a zine, network with independent bookstores; they often embrace unique art projects. How do you visualize your figurine series?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Coffee next Tuesday sounds great! The bridge pic is from a family trip and sparked some drawing ideas. For self-publishing a zine, try reaching out to indie bookstores—they're cool with unique art stuff. Any thoughts on your figurine series?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "I found a rare vintage ceramic cat at the flea market with Becca last Friday. [Shares a photo of a vintage ceramic cat figurine in front of a leafy indoor plant] It's perfect for my collection! How about sharing any recent finds of your own lately?",
+      "raw_text": "I found a rare vintage ceramic cat at the flea market with Becca last Friday. [Shares a photo of a vintage ceramic cat figurine in front of a leafy indoor plant] It's perfect for my collection! How about sharing any recent finds of your own lately?",
+      "speaker": "Naomi Kim",
+      "clean_text": "I scored a rare vintage ceramic cat at the flea market with Becca last Friday. Perfect for my collection! Have you found anything cool lately?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "That's a great find! I pet-sat Nina's adorable corgi, Pesto, for a long weekend. He's so lively and keeps me chasing him around my studio![shares a photo of Pesto sitting beside her sketchbook filled with playful sketches of the corgi and various doodles.]",
+      "raw_text": "That's a great find! I pet-sat Nina's adorable corgi, Pesto, for a long weekend. He's so lively and keeps me chasing him around my studio![shares a photo of Pesto sitting beside her sketchbook filled with playful sketches of the corgi and various doodles.]",
+      "speaker": "Camille Moreau",
+      "clean_text": "That's awesome! I watched Nina's cute corgi, Pesto, for the weekend. He's super energetic and kept me busy chasing him all over my place!",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Aww, Pesto looks adorable! Do you find that his energy inspires your sketches or does he make it hard to focus?",
+      "raw_text": "Aww, Pesto looks adorable! Do you find that his energy inspires your sketches or does he make it hard to focus?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Aww, Pesto's so cute! Does his energy help with your sketches or is he more of a distraction?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Sometimes he distracts me, but his cuteness inspires sketches of joyful pet chaos! Which favorite figurine might inspire your series?",
+      "raw_text": "Sometimes he distracts me, but his cuteness inspires sketches of joyful pet chaos! Which favorite figurine might inspire your series?",
+      "speaker": "Camille Moreau",
+      "clean_text": "He distracts me sometimes, but his cuteness makes me sketch happy pet chaos! What figurine do you like for your series?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I love sketching a tiny hand-painted fox that radiates charm. It's my favorite collector's find! Plan to sketch Pesto too?",
+      "raw_text": "I love sketching a tiny hand-painted fox that radiates charm. It's my favorite collector's find! Plan to sketch Pesto too?",
+      "speaker": "Naomi Kim",
+      "clean_text": "I love drawing a cute little hand-painted fox. It's my favorite find! Want to sketch Pesto too?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "I'd love to sketch Pesto! I adore fox designs. Shall we sketch our favorites?",
+      "raw_text": "I'd love to sketch Pesto! I adore fox designs. Shall we sketch our favorites?",
+      "speaker": "Camille Moreau",
+      "clean_text": "I'd love to draw Pesto! I really like fox designs. Want to sketch our faves?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "I'd love to! Working on those fox and cat sketches would be delightful. Let's share our favorites next time at Starbucks.",
+      "raw_text": "I'd love to! Working on those fox and cat sketches would be delightful. Let's share our favorites next time at Starbucks.",
+      "speaker": "Naomi Kim",
+      "clean_text": "Sure thing! I can't wait to work on those fox and cat sketches. Let's swap our favorites at Starbucks next time.",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Perfect! Starbucks sounds great. I cherish capturing playful animals in art. What intrigues you most about drawing the fox?",
+      "raw_text": "Perfect! Starbucks sounds great. I cherish capturing playful animals in art. What intrigues you most about drawing the fox?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Awesome! Let's hit Starbucks. I love drawing animals. What do you like about sketching foxes?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Foxes symbolize playfulness and curiosity—themes dear to me. Their vibrant colors bring out my expression. Excited for Starbucks!",
+      "raw_text": "Foxes symbolize playfulness and curiosity—themes dear to me. Their vibrant colors bring out my expression. Excited for Starbucks!",
+      "speaker": "Naomi Kim",
+      "clean_text": "Foxes remind me of being playful and curious. Their bright colors show my vibe. Can't wait for Starbucks!",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Shall we meet on Tuesday as planned? I'd love to see your colorful fox's vibe in your sketches. Looking forward!",
+      "raw_text": "Shall we meet on Tuesday as planned? I'd love to see your colorful fox's vibe in your sketches. Looking forward!",
+      "speaker": "Camille Moreau",
+      "clean_text": "Let's stick to Tuesday then. Can't wait to see that cool fox vibe in your drawings!",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Naomi, I've been getting more pet-sitting offers since caring for Nina's corgi, Pesto. It's been heartwarming and energizing! How's your art series coming along? Any new fox-inspired pieces?",
+      "raw_text": "Naomi, I've been getting more pet-sitting offers since caring for Nina's corgi, Pesto. It's been heartwarming and energizing! How's your art series coming along? Any new fox-inspired pieces?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Hey Naomi, I've gotten more pet-sitting offers since looking after Nina's corgi, Pesto. It's been awesome! How's your art series going? Any new fox pieces?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "That's great, Camille! I sketched a new ceramic cat I found with Becca; it's intriguing! Wanna see the fox sketch next time?",
+      "raw_text": "That's great, Camille! I sketched a new ceramic cat I found with Becca; it's intriguing! Wanna see the fox sketch next time?",
+      "speaker": "Naomi Kim",
+      "clean_text": "That's awesome, Camille! I drew a new ceramic cat with Becca; it's cool! Want to see the fox sketch next time?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Absolutely, I'd love to see the fox sketch! Pet-sitting has been unexpectedly rewarding; I get so much sketch inspiration from it.",
+      "raw_text": "Absolutely, I'd love to see the fox sketch! Pet-sitting has been unexpectedly rewarding; I get so much sketch inspiration from it.",
+      "speaker": "Camille Moreau",
+      "clean_text": "Sure, I'd love to check out the fox sketch! Pet-sitting has been surprisingly inspiring for my sketches.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "That's wonderful! Sketches for my favorite cat find are ready, not a fox! ",
+      "raw_text": "That's wonderful! Sketches for my favorite cat find are ready, not a fox! ",
+      "speaker": "Naomi Kim",
+      "clean_text": "Awesome! My fave cat sketches are done, not a fox!",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Did you find a new fox inspo for your art series? Speaking of art, pet-sitting's fueled my creativity big time.",
+      "raw_text": "Did you find a new fox inspo for your art series? Speaking of art, pet-sitting's fueled my creativity big time.",
+      "speaker": "Camille Moreau",
+      "clean_text": "Find any new fox ideas for your art? By the way, pet-sitting's been super inspiring for me.",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Despite not hunting recently, sketching the new cat was delightful. How's Pesto-inspired creativity flowing? Any adorable new sketches?",
+      "raw_text": "Despite not hunting recently, sketching the new cat was delightful. How's Pesto-inspired creativity flowing? Any adorable new sketches?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Haven't gone hunting lately, but drawing the new cat was fun. How's the Pesto-inspired creativity going? Got any cute new sketches?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "I've made playful chaos sketches with Pesto; here's one I like! [shares a sketch of Pesto playing with a ball]. Are ceramics next on your list?",
+      "raw_text": "I've made playful chaos sketches with Pesto; here's one I like! [shares a sketch of Pesto playing with a ball]. Are ceramics next on your list?",
+      "speaker": "Camille Moreau",
+      "clean_text": "I had fun sketching with Pesto; this one's my fave! Are you planning to try ceramics next?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "That sounds like such a fun sketching session with Pesto! I love the details you captured. As for ceramics, I've been curious about it, especially after seeing some beautiful vintage pieces in shops. Have you tried it before?",
+      "raw_text": "That sounds like such a fun sketching session with Pesto! I love the details you captured. As for ceramics, I've been curious about it, especially after seeing some beautiful vintage pieces in shops. Have you tried it before?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Sketching with Pesto sounds like a blast! Love the details you got. I've been curious about ceramics too, especially after spotting some cool vintage pieces in stores. Have you given it a shot?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "I haven't tried ceramics yet, but I adore learning new techniques. What amazes you about ceramics? Do they inspire paintings for you too?",
+      "raw_text": "I haven't tried ceramics yet, but I adore learning new techniques. What amazes you about ceramics? Do they inspire paintings for you too?",
+      "speaker": "Camille Moreau",
+      "clean_text": "I haven't done ceramics yet, but I love learning new stuff. What fascinates you about ceramics? Do they spark ideas for your paintings too?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Ceramics intrigue me with their tactile nature and history. Sketching them creatively is thrilling! Would you ever consider a ceramics class together?",
+      "raw_text": "Ceramics intrigue me with their tactile nature and history. Sketching them creatively is thrilling! Would you ever consider a ceramics class together?",
+      "speaker": "Naomi Kim",
+      "clean_text": "I'm really into ceramics; they're fun to touch and have a cool history. Drawing them is exciting! Want to take a ceramics class with me sometime?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Naomi! Ryan and I tried this new vegan taco spot last Sunday. The smoky jackfruit tacos were incredible! Do you have a favorite taco place? I'm always curious about people's recommendations.",
+      "raw_text": "Hey Naomi! Ryan and I tried this new vegan taco spot last Sunday. The smoky jackfruit tacos were incredible! Do you have a favorite taco place? I'm always curious about people's recommendations.",
+      "speaker": "Camille Moreau",
+      "clean_text": "Hi Naomi! Last Sunday, Ryan and I hit up a new vegan taco joint. The jackfruit tacos were awesome! Got any taco spot suggestions? Always down to hear where others love going!",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Hey Camille! I adore Pepitas for their cauliflower tacos. By the way, found info about ceramics in a hidden old diary. Really intriguing! [shares a close-up photo of the diary open on a page filled with handwritten notes on vintage ceramics]",
+      "raw_text": "Hey Camille! I adore Pepitas for their cauliflower tacos. By the way, found info about ceramics in a hidden old diary. Really intriguing! [shares a close-up photo of the diary open on a page filled with handwritten notes on vintage ceramics]",
+      "speaker": "Naomi Kim",
+      "clean_text": "Hey Camille! Pepitas' cauliflower tacos are the best. Oh, and guess what? I stumbled upon some cool ceramics stuff in an old diary. So interesting!",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Hey Naomi! Ooh, Pepitas sounds amazing—cauliflower tacos are my favorite! Those books look intriguing—what kind of ceramics did the diary mention? I'm curious about the stories behind them!",
+      "raw_text": "Hey Naomi! Ooh, Pepitas sounds amazing—cauliflower tacos are my favorite! Those books look intriguing—what kind of ceramics did the diary mention? I'm curious about the stories behind them!",
+      "speaker": "Camille Moreau",
+      "clean_text": "Hey Naomi! Yum, Pepitas sounds awesome—I love cauliflower tacos! What ceramics are in the diary? I'm curious about the stories!",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Last Tuesday, I found sketches of vintage ceramics and detailed production processes my mom had noted in her diary. Fascinating! How's Pesto doing?",
+      "raw_text": "Last Tuesday, I found sketches of vintage ceramics and detailed production processes my mom had noted in her diary. Fascinating! How's Pesto doing?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Hey, last Tuesday I found some cool drawings and vintage pottery notes in my mom's diary. So interesting! How's Pesto?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "When I pet-sat for Pesto last weekend, his goofy poses inspired some whimsical sketches! [shares a playful Pesto drawing in her sketchbook] How's your hand? Safe enough to attend that ceramics class soon?",
+      "raw_text": "When I pet-sat for Pesto last weekend, his goofy poses inspired some whimsical sketches! [shares a playful Pesto drawing in her sketchbook] How's your hand? Safe enough to attend that ceramics class soon?",
+      "speaker": "Camille Moreau",
+      "clean_text": "I pet-sat Pesto last weekend and did some fun sketches of his funny poses! How's your hand? Any chance you'll be in ceramics class soon?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Aw, Pesto always seems to strike the best poses! Your sketch must be adorable. My hand's healing well, so I’m looking forward to getting back to ceramics soon. What's the spa setup for? Treating yourself to some self-care this weekend?",
+      "raw_text": "Aw, Pesto always seems to strike the best poses! Your sketch must be adorable. My hand's healing well, so I’m looking forward to getting back to ceramics soon. What's the spa setup for? Treating yourself to some self-care this weekend?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Pesto knows how to pose! Bet your sketch is cute. My hand's on the mend and I'm pumped to start ceramics again. What's up with the spa setup? Pampering yourself this weekend?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "That's great to hear, Naomi! Self-care moment with infused oils after sketching. Found it revitalizing. Any new antique inspirations lately? [shares a photo of handmade soap bars with floral scents]",
+      "raw_text": "That's great to hear, Naomi! Self-care moment with infused oils after sketching. Found it revitalizing. Any new antique inspirations lately? [shares a photo of handmade soap bars with floral scents]",
+      "speaker": "Camille Moreau",
+      "clean_text": "That's awesome, Naomi! Had some self-care time with infused oils after drawing and it was refreshing. Got any new antique ideas?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "I've started imagining pairing figurines with scents—maybe a cool display! [shares a photo of fox figurines with different candles.] Been eyeing an antique globe lamp too—thoughts?",
+      "raw_text": "I've started imagining pairing figurines with scents—maybe a cool display! [shares a photo of fox figurines with different candles.] Been eyeing an antique globe lamp too—thoughts?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Thinking about matching figurines with scents for a cool display. Also, what do you think about an antique globe lamp?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "That sounds like a fascinating idea, Naomi! Pairing scents with figurines could create a whole new experience. I’d love to hear more about what scent you imagine for each piece. As for the antique globe lamp, it sounds charming! Where did you find it? The blue fox logo looks intriguing—what's the story behind it? 🌍🦊",
+      "raw_text": "That sounds like a fascinating idea, Naomi! Pairing scents with figurines could create a whole new experience. I’d love to hear more about what scent you imagine for each piece. As for the antique globe lamp, it sounds charming! Where did you find it? The blue fox logo looks intriguing—what's the story behind it? 🌍🦊",
+      "speaker": "Camille Moreau",
+      "clean_text": "Wow, Naomi, pairing scents with figurines sounds cool! What scents do you have in mind? The antique globe lamp sounds awesome! Where'd you get it? And that blue fox logo—what's the story there? 🌍🦊",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I'm playing with lavender, sandalwood, and jasmine for distinct moods. ",
+      "raw_text": "I'm playing with lavender, sandalwood, and jasmine for distinct moods. ",
+      "speaker": "Naomi Kim",
+      "clean_text": "I'm using lavender, sandalwood, and jasmine to set different vibes.",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Ryan and I are planning a road trip to explore vegan food outside Portland! So excited to sketch desert landscapes. Have you ever found new inspiration after a trip like that?",
+      "raw_text": "Ryan and I are planning a road trip to explore vegan food outside Portland! So excited to sketch desert landscapes. Have you ever found new inspiration after a trip like that?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Ryan and I are going on a road trip to try vegan food outside Portland! Can't wait to sketch some desert scenes. Have you ever found new ideas after a trip like that?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Sometimes trips across the city inspire me more. A visit last Tuesday led me to discover a vintage porcelain capybara. Do you think desert landscapes suit whimsical sketches with Pesto in them?",
+      "raw_text": "Sometimes trips across the city inspire me more. A visit last Tuesday led me to discover a vintage porcelain capybara. Do you think desert landscapes suit whimsical sketches with Pesto in them?",
+      "speaker": "Naomi Kim",
+      "clean_text": "City trips can be super inspiring. Last Tuesday, I found this cool vintage porcelain capybara. What do you think—do desert landscapes go well with quirky Pesto sketches?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "I think those desert landscapes and Pesto sketches contrast beautifully! Speaking of quirky, I recently started experimenting with pastel colors for him. They're perfect in showcasing his playful spirit. I must see that porcelain capybara, though. Will you bring it and your newest scent pairs when we meet next? I'm curious to see your ceramic-scent blends.",
+      "raw_text": "I think those desert landscapes and Pesto sketches contrast beautifully! Speaking of quirky, I recently started experimenting with pastel colors for him. They're perfect in showcasing his playful spirit. I must see that porcelain capybara, though. Will you bring it and your newest scent pairs when we meet next? I'm curious to see your ceramic-scent blends.",
+      "speaker": "Camille Moreau",
+      "clean_text": "Those desert landscapes and Pesto sketches look awesome together! I've been trying out pastel colors for him too—they really show off his playful side. Can you bring that porcelain capybara and your new scent combos when we meet? I'm curious to see your ceramic-scent mixes!",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Certainly! I'll bring the porcelain capybara. Recently my hand has improved, allowing for intricate scent and figure art. How has your sketching evolved since discovering pastel colors?",
+      "raw_text": "Certainly! I'll bring the porcelain capybara. Recently my hand has improved, allowing for intricate scent and figure art. How has your sketching evolved since discovering pastel colors?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Sure thing! I'll bring the porcelain capybara. My hand's gotten better lately, so I'm getting good at scent and figure art. How's your sketching going since you found pastel colors?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Sketching with pastels has added a new softness to my drawings. [shares a sketch showing pastel techniques with playful pups, including Pesto.] When are we meeting up?",
+      "raw_text": "Sketching with pastels has added a new softness to my drawings. [shares a sketch showing pastel techniques with playful pups, including Pesto.] When are we meeting up?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Using pastels has made my drawings softer. When are we hanging out?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Those pups are adorable, Camille! I’d love to hear more about your pastel work and see how it’s influencing your drawings. Are you free this weekend to grab coffee and catch up?",
+      "raw_text": "Those pups are adorable, Camille! I’d love to hear more about your pastel work and see how it’s influencing your drawings. Are you free this weekend to grab coffee and catch up?",
+      "speaker": "Naomi Kim",
+      "clean_text": "Your pups are so cute, Camille! I'd love to hear about your pastel work and see how it's affecting your drawings. Are you free for coffee this weekend?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "What an adorable gang of pups—Pesto's pink nose always makes me smile! Coffee this Sunday sounds great. Would noon work for you?",
+      "raw_text": "What an adorable gang of pups—Pesto's pink nose always makes me smile! Coffee this Sunday sounds great. Would noon work for you?",
+      "speaker": "Camille Moreau",
+      "clean_text": "These pups are so cute—Pesto's pink nose always cracks me up! How about coffee this Sunday? Is noon good for you?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Noon sounds perfect! I'll bring the capybara for sure, and my mom's diary has inspiring ceramic notes too. See you Sunday!",
+      "raw_text": "Noon sounds perfect! I'll bring the capybara for sure, and my mom's diary has inspiring ceramic notes too. See you Sunday!",
+      "speaker": "Naomi Kim",
+      "clean_text": "Noon works! I'll bring the capybara, and my mom's diary has cool ceramic stuff. See you Sunday!",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "I look forward to seeing your capybara and reading those diary notes. Here's a quirky pastel Pesto sketch for some giggles! [shares a sketch of Pesto with a pastel rainbow background]. Did your mom have a special place she collected ceramics from?",
+      "raw_text": "I look forward to seeing your capybara and reading those diary notes. Here's a quirky pastel Pesto sketch for some giggles! [shares a sketch of Pesto with a pastel rainbow background]. Did your mom have a special place she collected ceramics from?",
+      "speaker": "Camille Moreau",
+      "clean_text": "Can't wait to check out your capybara and read your diary notes. Here's a fun pastel Pesto sketch to make you laugh. Did your mom have a favorite spot for picking up ceramics?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Here's the fox figurine from that diary! [shares a photo of a small, hand-painted fox on a bookshelf] Mom found it in an old market stall. Isn't he charming? Do pastel colors suit it for a blend with Pesto and your desert themes? 🍂✨",
+      "raw_text": "Here's the fox figurine from that diary! [shares a photo of a small, hand-painted fox on a bookshelf] Mom found it in an old market stall. Isn't he charming? Do pastel colors suit it for a blend with Pesto and your desert themes? 🍂✨",
+      "speaker": "Naomi Kim",
+      "clean_text": "Here's the fox from the diary! Mom found it at a market. Cute, right? Do pastel colors fit with Pesto and your desert vibes? 🍂✨",
+      "dia_id": "D5:10"
+    }
+  ]
+}

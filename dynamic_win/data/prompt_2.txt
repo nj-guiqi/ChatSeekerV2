@@ -1,12 +1,6 @@
-Here's the fully translated English version of your prompt:
-
----
-
 You are a professional dialogue content analyst. Based on the `<current_query>`, combined with the `<dialogue_history>`, your task is to generate several **hypothesis instructions**.
 
 **Hypothesis instructions** refer to natural questions, explanations, or clues that are explicitly semantically related to the `<current_query>`.
-
----
 
 ## Input Format
 
@@ -103,6 +97,10 @@ Andrew said: Aww, they're so adorable! They look so cozy. Do they always sleep l
 ## Output Format
 
 The output must be a list ["instruction1","instruction2",...]. If no instructions should be generated, return `[-1]`.
-Make sure the there's no other text in the output.
+Make sure the there's no other text in the output !!!
 
-Only output the list in the format: ["instruction1","instruction2",...]. No other text.
+Only output the list in the format: ["instruction1","instruction2",...]. No other text.!!!
+Only output the list in the format: ["instruction1","instruction2",...]. No other text.!!!
+Only output the list in the format: ["instruction1","instruction2",...]. No other text.!!!
+
+

@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Luna, do you enjoy photography? I started a unique project yesterday!",
+      "raw_text": "Hey Luna, do you enjoy photography? I started a unique project yesterday!",
+      "speaker": "Name: Alex",
+      "clean_text": "Hey Luna, you into photography? I kicked off a cool project yesterday!",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Oh, totally love capturing moments! Took this pic last Friday at my art showcase. ",
+      "raw_text": "Oh, totally love capturing moments! Took this pic last Friday at my art showcase. ",
+      "speaker": "Luna",
+      "clean_text": "Love snapping pics! Took this one last Friday at my art show.",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "I bet that's amazing! Mind if I see it? By the way, what drew you to photography initially?",
+      "raw_text": "I bet that's amazing! Mind if I see it? By the way, what drew you to photography initially?",
+      "speaker": "Name: Alex",
+      "clean_text": "Sounds awesome! Can I check it out? What got you into photography in the first place?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Oh, just capturing the art's essence captivates me. Here's the pic taken at my art fair on Monday. [shares a photo of Luna among her vibrant island paintings, exuding a sense of tranquility and color]  What’s your cool photography project about?",
+      "raw_text": "Oh, just capturing the art's essence captivates me. Here's the pic taken at my art fair on Monday. [shares a photo of Luna among her vibrant island paintings, exuding a sense of tranquility and color]  What’s your cool photography project about?",
+      "speaker": "Luna",
+      "clean_text": "Snapping cool pics is my thing! Here's one from my art fair on Monday. What's your photography project like?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "It's about capturing unique city moments, aiming for an exhibition. Any recent urban photo adventures for you?",
+      "raw_text": "It's about capturing unique city moments, aiming for an exhibition. Any recent urban photo adventures for you?",
+      "speaker": "Name: Alex",
+      "clean_text": "Trying to catch cool city shots for a show. Have you had any city photo adventures lately?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "I focus on nature shots these days—once lost in a Tokyo park maze when I was ten. Those moments were unforgettable, learning to navigate! Have you visited Tokyo?",
+      "raw_text": "I focus on nature shots these days—once lost in a Tokyo park maze when I was ten. Those moments were unforgettable, learning to navigate! Have you visited Tokyo?",
+      "speaker": "Luna",
+      "clean_text": "I'm really into nature photos now—I got lost in a Tokyo park maze when I was ten. It was pretty memorable figuring my way out! Have you ever been to Tokyo?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Wish I could visit Tokyo! I love urban landscapes. Here's one with an unusual scene I just captured. [shares new photo featuring a bustling city street with captivating street art amid the urban bedlam] How's your connection to nature developed recently?",
+      "raw_text": "Wish I could visit Tokyo! I love urban landscapes. Here's one with an unusual scene I just captured. [shares new photo featuring a bustling city street with captivating street art amid the urban bedlam] How's your connection to nature developed recently?",
+      "speaker": "Name: Alex",
+      "clean_text": "I'd love to visit Tokyo! Urban landscapes are my thing. Just snapped a cool pic of one. How's your nature connection going lately?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Sounds cool, Alex! I find peace in nature daily with my cats. They're quite photogenic! [shares a photo of one of her cats lounging under a palm tree painting]. How do you balance city shoots with peaceful moments?",
+      "raw_text": "Sounds cool, Alex! I find peace in nature daily with my cats. They're quite photogenic! [shares a photo of one of her cats lounging under a palm tree painting]. How do you balance city shoots with peaceful moments?",
+      "speaker": "Luna",
+      "clean_text": "Sounds cool, Alex! I hang with my photogenic cats in nature every day. How do you balance city shoots with chill moments?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Having a pet lizard helps. Gila, my lizard, loves hanging out with me. [shares a picture of Gila lounging under a lamp with city syndrome books around] What's captured your eye in nature lately with your cats?",
+      "raw_text": "Having a pet lizard helps. Gila, my lizard, loves hanging out with me. [shares a picture of Gila lounging under a lamp with city syndrome books around] What's captured your eye in nature lately with your cats?",
+      "speaker": "Name: Alex",
+      "clean_text": "Having a pet lizard is cool. My lizard, Gila, loves chilling with me. What nature stuff have you noticed with your cats lately?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Last weekend, I spotted my cat Muffin pouncing at sunlit shadows—it was hilarious! Snap moments like that often?",
+      "raw_text": "Last weekend, I spotted my cat Muffin pouncing at sunlit shadows—it was hilarious! Snap moments like that often?",
+      "speaker": "Luna",
+      "clean_text": "Saw my cat Muffin chasing sun shadows last weekend, it was so funny! Do you catch moments like that often?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Last Saturday, Jasper gifted me a vibrant plant to liven my room. Are you into indoor plants, Alex?",
+      "raw_text": "Last Saturday, Jasper gifted me a vibrant plant to liven my room. Are you into indoor plants, Alex?",
+      "speaker": "Luna",
+      "clean_text": "Last Saturday, Jasper gave me a cool plant for my room. Do you like indoor plants, Alex?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "What a thoughtful gift from Jasper! I love indoor plants; they remind me of nurturing Gila's environment meticulously. [shares a photo of Gila basking under a custom-built illuminated habitat]",
+      "raw_text": "What a thoughtful gift from Jasper! I love indoor plants; they remind me of nurturing Gila's environment meticulously. [shares a photo of Gila basking under a custom-built illuminated habitat]",
+      "speaker": "Alex",
+      "clean_text": "Wow, thanks Jasper! I love indoor plants. They make me think of taking care of Gila's environment.",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Gila's habitat must look cool, thanks to you! I've been photographing normal houseplants lately—[shares a photo of a cactus on a windowsill surrounded by colorful ceramics]—that Jasper believes boosts creativity.",
+      "raw_text": "Gila's habitat must look cool, thanks to you! I've been photographing normal houseplants lately—[shares a photo of a cactus on a windowsill surrounded by colorful ceramics]—that Jasper believes boosts creativity.",
+      "speaker": "Luna",
+      "clean_text": "Thanks to you, Gila's habitat looks awesome! I've been snapping pics of regular houseplants these days—Jasper says they spark creativity.",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I'm glad to hear that, Luna! The succulents look great in the vase. Have you tried incorporating them into any of your art pieces yet? By the way, my exhibition went pretty well yesterday! Here's a photo from the gallery:",
+      "raw_text": "I'm glad to hear that, Luna! The succulents look great in the vase. Have you tried incorporating them into any of your art pieces yet? By the way, my exhibition went pretty well yesterday! Here's a photo from the gallery:",
+      "speaker": "Alex",
+      "clean_text": "So happy to hear that, Luna! The succulents look awesome in the vase. Have you used them in any of your art yet? Also, my exhibition went well yesterday! Here's a pic from the gallery:",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I haven't used them in any paintings, yet. Connecting nature with art might be inspiring, don't you think? How'd you feel being in your exhibition? ",
+      "raw_text": "I haven't used them in any paintings, yet. Connecting nature with art might be inspiring, don't you think? How'd you feel being in your exhibition? ",
+      "speaker": "Luna",
+      "clean_text": "I haven't tried them in any paintings yet. Mixing nature and art could be cool, right? How would you feel having your own exhibit?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Exhibiting was exhilarating! My passion came alive, but nervous too. [shares image of gallery wall with his urban landscapes framed] What'd you think?",
+      "raw_text": "Exhibiting was exhilarating! My passion came alive, but nervous too. [shares image of gallery wall with his urban landscapes framed] What'd you think?",
+      "speaker": "Alex",
+      "clean_text": "Showing my work was super exciting! I felt passionate and a bit nervous. What do you think?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "That's amazing, Alex! The composition and lighting are fantastic. How did you capture that perspective?",
+      "raw_text": "That's amazing, Alex! The composition and lighting are fantastic. How did you capture that perspective?",
+      "speaker": "Luna",
+      "clean_text": "Wow, Alex! The shot and lighting are awesome. How'd you get that angle?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Accidentally leaned back, then spotted the sky contrast. Countless tries to get this distinct shot! What's Jasper's best plant tip? [shares a detailed photo of urban street art showcasing graffiti and a creative urban landscape]",
+      "raw_text": "Accidentally leaned back, then spotted the sky contrast. Countless tries to get this distinct shot! What's Jasper's best plant tip? [shares a detailed photo of urban street art showcasing graffiti and a creative urban landscape]",
+      "speaker": "Alex",
+      "clean_text": "Oops, leaned back and saw the sky! Tried a bunch of times to get this cool shot. Got any plant tips, Jasper?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "That's an awesome painting, Alex! What mood were you aiming to capture with graffiti in city streets? Love intriguing urban art vibe.",
+      "raw_text": "That's an awesome painting, Alex! What mood were you aiming to capture with graffiti in city streets? Love intriguing urban art vibe.",
+      "speaker": "Luna",
+      "clean_text": "Cool painting, Alex! What vibe were you going for with the graffiti on city streets? Love the urban art feel.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "The graffiti captured city grit mixed with vibrant tales—symbolizing untold stories. Seeing it intrigues me every time. Your painting ideas?",
+      "raw_text": "The graffiti captured city grit mixed with vibrant tales—symbolizing untold stories. Seeing it intrigues me every time. Your painting ideas?",
+      "speaker": "Alex",
+      "clean_text": "The graffiti shows city life and colorful stories—always catches my eye. Got any painting ideas?",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "I've been feeling thrilled since my exhibition last month! The feedback inspired me to work on my coffee table book. Did your art find a way to embrace more nature, like you wanted? [shares a photo of cityscape at dawn from exhibition]",
+      "raw_text": "I've been feeling thrilled since my exhibition last month! The feedback inspired me to work on my coffee table book. Did your art find a way to embrace more nature, like you wanted? [shares a photo of cityscape at dawn from exhibition]",
+      "speaker": "Alex",
+      "clean_text": "I'm so excited about my exhibit last month! The feedback got me working on my coffee table book. Did you manage to add more nature to your art like you'd hoped?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Congrats on your exhibition success! I've started a vegan blog; it's exciting yet overwhelming. Have you always liked sunsets?[shares a photo of a vibrant island-themed painting]",
+      "raw_text": "Congrats on your exhibition success! I've started a vegan blog; it's exciting yet overwhelming. Have you always liked sunsets?[shares a photo of a vibrant island-themed painting]",
+      "speaker": "Luna",
+      "clean_text": "Congrats on your exhibition! I just started a vegan blog; it's exciting but kinda overwhelming. Have you always been into sunsets?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "I found sunsets mesmerizing, capturing urban sunsets feels magical. Here's a colorful sunset I captured from my window last Friday. [shares a photo of a vibrant sunset casting pink and orange hues over city buildings] Have you thought about painting a scene from your island photo? Your blog sounds inspiring; I'd love to hear more! How are you managing with the overwhelming feelings?",
+      "raw_text": "I found sunsets mesmerizing, capturing urban sunsets feels magical. Here's a colorful sunset I captured from my window last Friday. [shares a photo of a vibrant sunset casting pink and orange hues over city buildings] Have you thought about painting a scene from your island photo? Your blog sounds inspiring; I'd love to hear more! How are you managing with the overwhelming feelings?",
+      "speaker": "Alex",
+      "clean_text": "I love sunsets, especially the ones in the city. Check out this cool sunset pic I snagged from my window last Friday. Have you ever thought about painting one of your island pics? Your blog sounds awesome; I'd love to hear more about it! How are you handling all the feels?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "That sunset photo is stunning, Alex! Your image resonates with this idea of nostalgia in my paintings. Starting the vegan blog was intense yet rewarding. Exploring plant-based dishes fosters emotions like the depth and tranquility I feel from island vibes. Writing allows such expression without limitation. I'd gladly share both my travel art inspirations and blog challenges sometime. Painting island sunsets reminds me of breathtaking sea reflections. Do you find creating true narratives within city shots satisfying?[shares an old photo of Luna's painting canvas with serene island sunset in pastel colors]",
+      "raw_text": "That sunset photo is stunning, Alex! Your image resonates with this idea of nostalgia in my paintings. Starting the vegan blog was intense yet rewarding. Exploring plant-based dishes fosters emotions like the depth and tranquility I feel from island vibes. Writing allows such expression without limitation. I'd gladly share both my travel art inspirations and blog challenges sometime. Painting island sunsets reminds me of breathtaking sea reflections. Do you find creating true narratives within city shots satisfying?[shares an old photo of Luna's painting canvas with serene island sunset in pastel colors]",
+      "speaker": "Luna",
+      "clean_text": "Wow, Alex, that sunset pic is amazing! It really hits that nostalgic vibe I try to capture in my paintings. Starting the vegan blog was tough but worth it. Trying out plant-based recipes gives me the same chill island vibes. Writing lets me express freely. Let's chat sometime about my travel art and blog struggles. Painting island sunsets reminds me of stunning ocean views. Do you enjoy capturing the real stories in your city shots?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Thanks, Luna! Your painting really captures the essence of a serene beach sunset. I'm fascinated by how art can evoke such strong emotions. As for city shots, I find real stories often unfold in mundane moments of urban life. Have you ever considered incorporating cityscapes into your paintings? I'd love to hear more about your travel art and blog journey.",
+      "raw_text": "Thanks, Luna! Your painting really captures the essence of a serene beach sunset. I'm fascinated by how art can evoke such strong emotions. As for city shots, I find real stories often unfold in mundane moments of urban life. Have you ever considered incorporating cityscapes into your paintings? I'd love to hear more about your travel art and blog journey.",
+      "speaker": "Alex",
+      "clean_text": "Thanks, Luna! Your painting looks just like a peaceful beach sunset. It's cool how art can make us feel a lot. Have you thought about adding city scenes to your work? I'd love to hear about your travels and your blog!",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Island travels fuel my art, inspiring to blend nature with urban elements. I wish my blog made my cafe’s big deal. Do islands motivate your city narratives? [Shares a photo of another island, vibrant with colors of nature and distant waves.]",
+      "raw_text": "Island travels fuel my art, inspiring to blend nature with urban elements. I wish my blog made my cafe’s big deal. Do islands motivate your city narratives? [Shares a photo of another island, vibrant with colors of nature and distant waves.]",
+      "speaker": "Luna",
+      "clean_text": "I get art ideas from my island trips, mixing nature and city vibes. Wish my blog boosted my cafe's buzz. Do islands inspire your city stories?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Your island trips sound amazing, Luna! The blend of nature and urban life definitely sparks creativity for me too. I love capturing the city's hidden gems and quirky spots with my camera. Speaking of cafes, I'd love to hear more about yours. Do you have any vegan treats you recommend?",
+      "raw_text": "Your island trips sound amazing, Luna! The blend of nature and urban life definitely sparks creativity for me too. I love capturing the city's hidden gems and quirky spots with my camera. Speaking of cafes, I'd love to hear more about yours. Do you have any vegan treats you recommend?",
+      "speaker": "Alex",
+      "clean_text": "Wow, Luna, your island trips sound awesome! I totally get how the mix of nature and city vibes sparks creativity. I really enjoy snapping pics of unique spots around town. By the way, I'd love to hear about your favorite cafes. Any vegan treats you'd suggest?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "I recently tried baking vegan pumpkin bread—perfect to pair with a good herbal tea! Favorite cafe is Island Bliss, due to its serene vibe next to my art.^\"",
+      "raw_text": "I recently tried baking vegan pumpkin bread—perfect to pair with a good herbal tea! Favorite cafe is Island Bliss, due to its serene vibe next to my art.^\"",
+      "speaker": "Luna",
+      "clean_text": "Just baked some vegan pumpkin bread, great with herbal tea! Love chilling at Island Bliss for its chill vibe by my art.",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "Pumpkin bread sounds delicious! I actually visited Island Bliss this morning and loved the soothing environment. Any art pieces you'd recommend nearby?",
+      "raw_text": "Pumpkin bread sounds delicious! I actually visited Island Bliss this morning and loved the soothing environment. Any art pieces you'd recommend nearby?",
+      "speaker": "Alex",
+      "clean_text": "Pumpkin bread sounds yummy! I checked out Island Bliss this morning and loved the chill vibe. Got any art spots nearby you'd suggest?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "That art shop, Mosaic Gallery, hosts lovely island vibe exhibits near Island Bliss. Have you seen their tribal mask collection yet?",
+      "raw_text": "That art shop, Mosaic Gallery, hosts lovely island vibe exhibits near Island Bliss. Have you seen their tribal mask collection yet?",
+      "speaker": "Luna",
+      "clean_text": "Mosaic Gallery has cool island vibe art near Island Bliss. Have you checked out their tribal masks yet?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Luna, last Friday Gila accidentally got outside his habitat, spending hours searching. Did something similar with one of your cats ever happen? I still get worried, but here's his cute little ancient species look. ",
+      "raw_text": "Hey Luna, last Friday Gila accidentally got outside his habitat, spending hours searching. Did something similar with one of your cats ever happen? I still get worried, but here's his cute little ancient species look. ",
+      "speaker": "Alex",
+      "clean_text": "Hey Luna, Gila got loose last Friday and I spent ages looking for him. Have any of your cats ever done that? I still worry, but look how cute he is!",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "I'm glad I haven't lost any of my cats, but Muffin tends to wander. Curious little rascal! Feel free to visit next time; they bring joy and relaxation. 😊",
+      "raw_text": "I'm glad I haven't lost any of my cats, but Muffin tends to wander. Curious little rascal! Feel free to visit next time; they bring joy and relaxation. 😊",
+      "speaker": "Luna",
+      "clean_text": "Luckily, I haven't lost any cats, but Muffin likes to wander. Such a curious little rascal! Swing by next time; they’re a joy and super chill. 😊",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "I'd love to meet your cats one day. Here's Gila from last Friday when he got back home! ",
+      "raw_text": "I'd love to meet your cats one day. Here's Gila from last Friday when he got back home! ",
+      "speaker": "Alex",
+      "clean_text": "I'd love to meet your cats someday. Here's Gila from last Friday when he got home!",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Last night I had a mini exhibition and Muffin insisted on reclining by the paintings. ",
+      "raw_text": "Last night I had a mini exhibition and Muffin insisted on reclining by the paintings. ",
+      "speaker": "Luna",
+      "clean_text": "Had a mini art show last night, and Muffin just had to chill by the paintings.",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Muffin has good taste then! Here's a memory from Friday when I found Gila unexpectedly in my paint supplies. 😄",
+      "raw_text": "Muffin has good taste then! Here's a memory from Friday when I found Gila unexpectedly in my paint supplies. 😄",
+      "speaker": "Alex",
+      "clean_text": "Muffin's got a good eye! Here's a throwback to last Friday when I randomly found Gila in my paint stuff. 😄",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "That's funny! Muffin sniffed around new paint at my exhibit last night. Mia loved the colors. Do you enjoy putting art installations together, Alex?",
+      "raw_text": "That's funny! Muffin sniffed around new paint at my exhibit last night. Mia loved the colors. Do you enjoy putting art installations together, Alex?",
+      "speaker": "Luna",
+      "clean_text": "Haha, Muffin checked out some fresh paint at my show last night. Mia was into the colors. Do you like setting up art stuff, Alex?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Back when I set up Gila's habitat, organizing colors and elements became second nature. Here's its vibrant corner at home! Do you find it inspiring?",
+      "raw_text": "Back when I set up Gila's habitat, organizing colors and elements became second nature. Here's its vibrant corner at home! Do you find it inspiring?",
+      "speaker": "Alex",
+      "clean_text": "When I put together Gila's habitat, picking out colors and stuff was a breeze. Check out its cool spot at home! Does it spark any ideas for you?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Maybe! Creating nature-inspired paintings lately. Check my art exhibition from last night by Muffin. ",
+      "raw_text": "Maybe! Creating nature-inspired paintings lately. Check my art exhibition from last night by Muffin. ",
+      "speaker": "Luna",
+      "clean_text": "Sure thing! I've been painting stuff that's inspired by nature. Take a look at my art show from last night at Muffin!",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Muffin seems like quite the art enthusiast! I curated Gila's habitat with vivid colors myself, just like my art.  [shares photo of his lizard habitat, filled with vibrant plants and urban-inspired decor.] Have you considered painting Muffin next? Such intriguing creatures might spark unexpected creativity!",
+      "raw_text": "Muffin seems like quite the art enthusiast! I curated Gila's habitat with vivid colors myself, just like my art.  [shares photo of his lizard habitat, filled with vibrant plants and urban-inspired decor.] Have you considered painting Muffin next? Such intriguing creatures might spark unexpected creativity!",
+      "speaker": "Alex",
+      "clean_text": "Muffin's really into art! I picked out the bright colors for Gila's place, kinda like my art. Have you thought about painting Muffin next? They might really inspire you!",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Last night, Islands' hues from those delightful cat moments inspired a Muffin painting idea! Look down at this charming scene.",
+      "raw_text": "Last night, Islands' hues from those delightful cat moments inspired a Muffin painting idea! Look down at this charming scene.",
+      "speaker": "Luna",
+      "clean_text": "Last night, the cats' cute antics gave me a great idea for a Muffin painting. Check out this cute scene.",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Can you believe it, Luna? I adopted another rare lizard today to keep Gila company. He's already making me rethink their habitat! Do you want to see a picture? ",
+      "raw_text": "Can you believe it, Luna? I adopted another rare lizard today to keep Gila company. He's already making me rethink their habitat! Do you want to see a picture? ",
+      "speaker": "Alex",
+      "clean_text": "Guess what, Luna? I just got another rare lizard to hang out with Gila. He's already got me rethinking their setup! Wanna see a pic?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "I'd love to see the pic, Alex! By the way, hosting my art exhibit inspired me to merge art and veganism more creatively.",
+      "raw_text": "I'd love to see the pic, Alex! By the way, hosting my art exhibit inspired me to merge art and veganism more creatively.",
+      "speaker": "Luna",
+      "clean_text": "Can't wait to see the pic, Alex! Hosting my art show got me thinking about mixing art and veganism in fun ways.",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "I bet that'll be amazing, Luna! Here's my new lizard pal beside Gila, adjusting to his new, detailed habitat. [shares a photo of a terrarium with unique plants and the two lizards perched inside]. What new ideas has your art show inspired?",
+      "raw_text": "I bet that'll be amazing, Luna! Here's my new lizard pal beside Gila, adjusting to his new, detailed habitat. [shares a photo of a terrarium with unique plants and the two lizards perched inside]. What new ideas has your art show inspired?",
+      "speaker": "Alex",
+      "clean_text": "Can't wait to see it, Luna! Here's my new lizard buddy chillin' with Gila in his cool setup. Got any fresh ideas from your art show?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "That's amazing, Alex! Gila looks happy. Love the terrarium setup. Did you build it yourself? As for my art show, it's inspired me to experiment with more abstract nature themes—it's been quite a journey!",
+      "raw_text": "That's amazing, Alex! Gila looks happy. Love the terrarium setup. Did you build it yourself? As for my art show, it's inspired me to experiment with more abstract nature themes—it's been quite a journey!",
+      "speaker": "Luna",
+      "clean_text": "Wow, Alex, that's awesome! Gila seems happy, and I love the terrarium setup. Did you make it yourself? My art show got me trying out abstract nature themes—what a ride!",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "I did design the setup! Felt like art itself. Abstract nature themes sound incredible. Any piece you felt really connected to during the show?",
+      "raw_text": "I did design the setup! Felt like art itself. Abstract nature themes sound incredible. Any piece you felt really connected to during the show?",
+      "speaker": "Alex",
+      "clean_text": "I designed the setup! It felt like art. The nature themes were awesome. Did any piece really speak to you during the show?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Honestly, \"Tranquil Waves\" takes my breath away. Reminds me of my serene island trips. Wanna see it?",
+      "raw_text": "Honestly, \"Tranquil Waves\" takes my breath away. Reminds me of my serene island trips. Wanna see it?",
+      "speaker": "Luna",
+      "clean_text": "\"Tranquil Waves\" totally reminds me of chill island trips. Wanna check it out?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Absolutely, I'd love to see \"Tranquil Waves\". Island trips often inspire my urban photos too. Do you miss travel vibes?",
+      "raw_text": "Absolutely, I'd love to see \"Tranquil Waves\". Island trips often inspire my urban photos too. Do you miss travel vibes?",
+      "speaker": "Alex",
+      "clean_text": "Sure, I'd love to check out \"Tranquil Waves\". Island trips inspire my city photos. Do you miss traveling?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "I do. Islands have a magic I truly miss sometimes. Here's \"Tranquil Waves\", blending calm seas with colors from my vegan palette. [shares a photo of a painting with abstract waves and vibrant colors]",
+      "raw_text": "I do. Islands have a magic I truly miss sometimes. Here's \"Tranquil Waves\", blending calm seas with colors from my vegan palette. [shares a photo of a painting with abstract waves and vibrant colors]",
+      "speaker": "Luna",
+      "clean_text": "I get it. I really miss the magic of islands sometimes. Here's \"Tranquil Waves\", mixing chill vibes with colors from my vegan palette.",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "That's beautiful, Luna! How did you come up with the color palette for \"Tranquil Waves\"? Your blend of veganism and art impresses me.",
+      "raw_text": "That's beautiful, Luna! How did you come up with the color palette for \"Tranquil Waves\"? Your blend of veganism and art impresses me.",
+      "speaker": "Alex",
+      "clean_text": "Wow, Luna, that's awesome! How did you pick the colors for \"Tranquil Waves\"? I love how you mix vegan stuff with your art.",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "For \"Tranquil Waves,\" I picked colors reflecting serene, plant-based foods. Ever hear certain dishes inspire a painting? [Shares a photo of a vibrant vegan dish with leafy greens, carrots, and beets arranged like a small island].",
+      "raw_text": "For \"Tranquil Waves,\" I picked colors reflecting serene, plant-based foods. Ever hear certain dishes inspire a painting? [Shares a photo of a vibrant vegan dish with leafy greens, carrots, and beets arranged like a small island].",
+      "speaker": "Luna",
+      "clean_text": "For \"Tranquil Waves,\" I chose colors that vibe with chill, plant-based foods. Did you ever hear about dishes sparking a painting?",
+      "dia_id": "D5:10"
+    }
+  ]
+}

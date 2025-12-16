@@ -152,12 +152,12 @@ def evaulate_qa(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--conv_data_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\dynamic_win_conv_data", help="chunked data path")
-    parser.add_argument("--qa_data_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\eval_data", help="qa data path")
-    parser.add_argument("--diaId_content_map_path", type=str, default=r"D:\project\myproject\ChatSeeker\data\diaID_map_data", help="diaId content map path")
-    parser.add_argument("--results_path", type=str, default=r"D:\project\myproject\ChatSeeker\results", help="results path")
+    parser.add_argument("--conv_data_path", type=str, default="./data/dynamic_win_conv_data", help="chunked data path")
+    parser.add_argument("--qa_data_path", type=str, default="./data/eval_data", help="qa data path")
+    parser.add_argument("--diaId_content_map_path", type=str, default="./data/diaID_map_data", help="diaId content map path")
+    parser.add_argument("--results_path", type=str, default="./results_", help="results path")
     parser.add_argument("--win_size", type=int, default=0, help="length of hierarchical attention")
-    parser.add_argument("--model_path", type=str, default=r"C:\Users\鉴\.cache\huggingface\hub\models--BAAI--bge-m3\snapshots\5617a9f61b028005a4858fdac845db406aefb181", help="model path")
+    parser.add_argument("--model_path", type=str, default="/home/nijian/models/bge-m3", help="model path")
     base_args = parser.parse_args()
 
     

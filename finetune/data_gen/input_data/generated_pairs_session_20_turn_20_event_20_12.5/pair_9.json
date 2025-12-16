@@ -1,0 +1,1948 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Timothy, do you surf? Last Friday, the waves slammed harder than a Kill Switch song! [shares a photo of Jack riding a big wave]",
+      "raw_text": "Hey Timothy, do you surf? Last Friday, the waves slammed harder than a Kill Switch song! [shares a photo of Jack riding a big wave]",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim, do you surf? Last Friday, the waves were intense!",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "I tried surfing last June, but my board thought I was crazy! Say, did you catch Giants' game on 15th?",
+      "raw_text": "I tried surfing last June, but my board thought I was crazy! Say, did you catch Giants' game on 15th?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I tried surfing in June, but the board wasn't cooperating! By the way, did you see the Giants' game on the 15th?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Yeah, I caught some of it! They're intense players. How’d you end up with that board problem? Ever watch South Park?",
+      "raw_text": "Yeah, I caught some of it! They're intense players. How’d you end up with that board problem? Ever watch South Park?",
+      "speaker": "Jack",
+      "clean_text": "Yeah, I saw some of it! Those players are intense. How's the board problem going? Ever seen South Park?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "For sure, South Park is hilarious! Speaking of outdoor fun, the board needs professional rescue. ",
+      "raw_text": "For sure, South Park is hilarious! Speaking of outdoor fun, the board needs professional rescue. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "South Park's a riot! By the way, the board could use some expert help.",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Happy to help with the board next time. Trying to catch the waves past noon this Saturday though. Got any weekends free?",
+      "raw_text": "Happy to help with the board next time. Trying to catch the waves past noon this Saturday though. Got any weekends free?",
+      "speaker": "Jack",
+      "clean_text": "Happy to help with the board next time. I'm trying to catch some waves this Saturday afternoon. Are you free any weekends?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "I could do with some surf hints next Saturday - free till 2pm. Giants game hype!?",
+      "raw_text": "I could do with some surf hints next Saturday - free till 2pm. Giants game hype!?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Surf tips this Saturday? I'm free till 2pm. Excited for the Giants game!",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Great! Let's meet up around noon then. Which Giants players are you watching out for this season?",
+      "raw_text": "Great! Let's meet up around noon then. Which Giants players are you watching out for this season?",
+      "speaker": "Jack",
+      "clean_text": "Cool! Let's meet around noon. Which Giants players are you keeping an eye on this season?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Rodon's fierce pitching has me pumped! He stunned everyone on the 15th! [shares a photo of Rodon pitching during the recent game] When did you start surfing, Jack?",
+      "raw_text": "Rodon's fierce pitching has me pumped! He stunned everyone on the 15th! [shares a photo of Rodon pitching during the recent game] When did you start surfing, Jack?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Rodon's pitching got me hyped! He really shocked us all on the 15th! So, Jack, when did you start surfing?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "That was an incredible game! I can see why you're so excited—Rodon was on fire! I started surfing when I moved to Malibu a few years back, and now I can't imagine life without it. By the way, have you caught any good waves lately, or is the ballpark where all the action's at for you these days?",
+      "raw_text": "That was an incredible game! I can see why you're so excited—Rodon was on fire! I started surfing when I moved to Malibu a few years back, and now I can't imagine life without it. By the way, have you caught any good waves lately, or is the ballpark where all the action's at for you these days?",
+      "speaker": "Jack",
+      "clean_text": "That game was awesome! I get why you're so hyped—Rodon was killing it! I started surfing when I moved to Malibu a few years ago and now I can't live without it. Have you caught any good waves lately, or are you just all about baseball these days?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Honestly, I've been all about baseball lately! Anytime McDonald's and surfboards join games or concerts, count me in. So cool you lived in Malibu! Ever managed a photo of those epic waves over there?",
+      "raw_text": "Honestly, I've been all about baseball lately! Anytime McDonald's and surfboards join games or concerts, count me in. So cool you lived in Malibu! Ever managed a photo of those epic waves over there?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I've been super into baseball these days! If McDonald's and surfboards mix with games or concerts, I'm definitely there. It's awesome you lived in Malibu! Did you ever snap a pic of those amazing waves?",
+      "dia_id": "D1:10"
+    },
+    {
+      "text": "I'd love to share with you! The view from my place is stunning. [shares photo of ocean waves at sunset from his beachfront property] The waves here are mellow or wild, perfect anytime. Let's chat more at noon; we can catch a game after. You into any concerts recently?",
+      "raw_text": "I'd love to share with you! The view from my place is stunning. [shares photo of ocean waves at sunset from his beachfront property] The waves here are mellow or wild, perfect anytime. Let's chat more at noon; we can catch a game after. You into any concerts recently?",
+      "speaker": "Jack",
+      "clean_text": "I'd love to have you over! The view from my place is amazing. The waves are chill or crazy, so it's always a good time. Let's talk more around noon; maybe catch a game later. Seen any concerts lately?",
+      "dia_id": "D1:11"
+    },
+    {
+      "text": "Wow, your place looks dreamy, Jack! Avenged Sevenfold was fantastic live last year. Want to hear my concert story? [shares a photo of Timothy Johnson wearing an Avenged Sevenfold t-shirt at a crowded concert along with his fiancee]",
+      "raw_text": "Wow, your place looks dreamy, Jack! Avenged Sevenfold was fantastic live last year. Want to hear my concert story? [shares a photo of Timothy Johnson wearing an Avenged Sevenfold t-shirt at a crowded concert along with his fiancee]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, your place looks awesome, Jack! Avenged Sevenfold rocked live last year. Want to hear my concert story?",
+      "dia_id": "D1:12"
+    },
+    {
+      "text": "Thanks, Timothy! I'd love to hear about your concert experience. By the way, that shirt looks epic! Is it from their last tour?",
+      "raw_text": "Thanks, Timothy! I'd love to hear about your concert experience. By the way, that shirt looks epic! Is it from their last tour?",
+      "speaker": "Jack",
+      "clean_text": "Thanks, Timothy! Can't wait to hear about the concert. Nice shirt, is it from their last tour?",
+      "dia_id": "D1:13"
+    },
+    {
+      "text": "I actually got this shirt at one of their shows in 2021. Their energy is unmatched live! Ever caught them in concert?",
+      "raw_text": "I actually got this shirt at one of their shows in 2021. Their energy is unmatched live! Ever caught them in concert?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I grabbed this shirt at their 2021 gig. They totally rock live! Seen them in concert?",
+      "dia_id": "D1:14"
+    },
+    {
+      "text": "I haven't seen them live yet, but I'd love to. Their energy's wild, huh? Howard from Kill Switch sounds just as intense live, keeps me going with my playlist on lazy afternoons. Ever tried mixing their tracks into your surfing days?",
+      "raw_text": "I haven't seen them live yet, but I'd love to. Their energy's wild, huh? Howard from Kill Switch sounds just as intense live, keeps me going with my playlist on lazy afternoons. Ever tried mixing their tracks into your surfing days?",
+      "speaker": "Jack",
+      "clean_text": "I haven't seen them live yet, but I'd really like to. They've got crazy energy, right? Howard from Kill Switch is just as intense live and keeps me pumped during lazy afternoons. Ever tried adding their tracks to your surfing days?",
+      "dia_id": "D1:15"
+    },
+    {
+      "text": "Wow, Avenged Sevenfold and surfing are the perfect match! Which Killswitch song gets you amped the most on wild days? [END]",
+      "raw_text": "Wow, Avenged Sevenfold and surfing are the perfect match! Which Killswitch song gets you amped the most on wild days? [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, Avenged Sevenfold and surfing are the perfect match! Which Killswitch song gets you amped the most on wild days? ",
+      "dia_id": "D1:16"
+    },
+    {
+      "text": "\"Definitely 'The End of Heartache'! Howard's voice gives me chills. How about you? Any specific tunes for game hype?\" [END]",
+      "raw_text": "\"Definitely 'The End of Heartache'! Howard's voice gives me chills. How about you? Any specific tunes for game hype?\" [END]",
+      "speaker": "Jack",
+      "clean_text": "\"Definitely 'The End of Heartache'! Howard's voice gives me chills. How about you? Any specific tunes for game hype?\" ",
+      "dia_id": "D1:17"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Last weekend's Kill Switch concert on the beachfront was electrifying; their music was intense under the moonlight. ",
+      "raw_text": "Last weekend's Kill Switch concert on the beachfront was electrifying; their music was intense under the moonlight. ",
+      "speaker": "Jack",
+      "clean_text": "Last weekend's Kill Switch concert on the beach was super cool. Their music rocked under the moonlight.",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "Picturing Kill Switch under moonlight sounds electrifying! Reliving our casual meetup on Monday with friends, Giants memory wave hit hard. Why don't we catch another game together soon?",
+      "raw_text": "Picturing Kill Switch under moonlight sounds electrifying! Reliving our casual meetup on Monday with friends, Giants memory wave hit hard. Why don't we catch another game together soon?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Imagining Kill Switch under the moonlight sounds awesome! Monday's hangout and Giants memories hit hard. Let's catch another game soon!",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Imagine this, Timothy: after the concert, I connected with fellow fans and we've started a Malibu fan club. Let's see a Giants game together next!",
+      "raw_text": "Imagine this, Timothy: after the concert, I connected with fellow fans and we've started a Malibu fan club. Let's see a Giants game together next!",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim, after the concert, I met some other fans, and we started a Malibu fan club. Let's catch a Giants game next!",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Talking Giants game! Count me in! Wish I had a surf-like photo band moment from Monday. How about forming a mini Avenged Sevenfold club, too?",
+      "raw_text": "Talking Giants game! Count me in! Wish I had a surf-like photo band moment from Monday. How about forming a mini Avenged Sevenfold club, too?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Giants game? I'm in! Wish I had a cool photo from Monday. Let's start a mini Avenged Sevenfold club too!",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "That sounds fantastic, Tim! Our fan clubs could exchange concerts and music moments. I might have a cool Kill Switch photo. Wanna see?",
+      "raw_text": "That sounds fantastic, Tim! Our fan clubs could exchange concerts and music moments. I might have a cool Kill Switch photo. Wanna see?",
+      "speaker": "Jack",
+      "clean_text": "Sounds awesome, Tim! How about our fan clubs swap concerts and music pics? I have a cool Kill Switch photo. Interested?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Sharing music and concert photos sounds perfect! I have a great Avenged Sevenfold element to show off. ",
+      "raw_text": "Sharing music and concert photos sounds perfect! I have a great Avenged Sevenfold element to show off. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sharing music and concert pics sounds awesome! I've got some cool Avenged Sevenfold stuff to share.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "Surf's up! Starting my fan club reminded me of our first surf plan—I caught this wave last week! 🤙🏄‍♂️ ",
+      "raw_text": "Surf's up! Starting my fan club reminded me of our first surf plan—I caught this wave last week! 🤙🏄‍♂️ ",
+      "speaker": "Jack",
+      "clean_text": "Got my fan club going, and I found a sweet wave last week! 🤙🏄‍♂️",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Last week's sweet wave sounds epic, dude! Our next Giants trip? 🤘Also, here's a concert pic to relive Avenged Sevenfold magic! [sharing an Avenged Sevenfold concert photo, laser lights out in a perfect rhythm while band performs with energy].",
+      "raw_text": "Last week's sweet wave sounds epic, dude! Our next Giants trip? 🤘Also, here's a concert pic to relive Avenged Sevenfold magic! [sharing an Avenged Sevenfold concert photo, laser lights out in a perfect rhythm while band performs with energy].",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Last week was a killer surf session! When are we hitting Giants next? 🤘Plus, check out this concert pic from Avenged Sevenfold!",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "I'll get back to you with a Giant's game schedule soon. Here's a photo from Saturday's Kill Switch concert—such epic energy!",
+      "raw_text": "I'll get back to you with a Giant's game schedule soon. Here's a photo from Saturday's Kill Switch concert—such epic energy!",
+      "speaker": "Jack",
+      "clean_text": "I'll send you the Giants game schedule soon. Here's a pic from Saturday's Kill Switch concert—it was awesome!",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "That Kill Switch pic is epic! Here's one from the Avenged Sevenfold concert I went to in 2021. [A high-energy crowd shot with the bands elaborate stage set from 2021’s Avenged Sevenfold concert showing multicolored pyrotechnics behind the band] Can't wait to see you at the game!",
+      "raw_text": "That Kill Switch pic is epic! Here's one from the Avenged Sevenfold concert I went to in 2021. [A high-energy crowd shot with the bands elaborate stage set from 2021’s Avenged Sevenfold concert showing multicolored pyrotechnics behind the band] Can't wait to see you at the game!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That Kill Switch pic is awesome! Here's one from the Avenged Sevenfold concert I hit up in 2021. Catch you at the game soon!",
+      "dia_id": "D2:10"
+    },
+    {
+      "text": "Catch you soon too, Tim! Here's me during the fan club hangout yesterday wearing a Kill Switch tee. Genesis [Photo of Jack wearing a Kill Switch tee, amongst fellow fans at the meetup]",
+      "raw_text": "Catch you soon too, Tim! Here's me during the fan club hangout yesterday wearing a Kill Switch tee. Genesis [Photo of Jack wearing a Kill Switch tee, amongst fellow fans at the meetup]",
+      "speaker": "Jack",
+      "clean_text": "See you soon, Tim! This is me at the fan club hangout yesterday in my Kill Switch tee. - Genesis",
+      "dia_id": "D2:11"
+    },
+    {
+      "text": "I'll send you a photo from Monday's Giant hangout next game. Avenged Sevenfold club and concert tees ready!  Grab McDonald's post-game? 🍔😁",
+      "raw_text": "I'll send you a photo from Monday's Giant hangout next game. Avenged Sevenfold club and concert tees ready!  Grab McDonald's post-game? 🍔😁",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'll send you a pic from Monday's game hangout. Got my Avenged Sevenfold stuff ready! Wanna grab McDonald's after? 🍔😁",
+      "dia_id": "D2:12"
+    },
+    {
+      "text": "Got my double cheeseburger fix last Friday—nothing beats it! ",
+      "raw_text": "Got my double cheeseburger fix last Friday—nothing beats it! ",
+      "speaker": "Jack",
+      "clean_text": "Had a double cheeseburger last Friday—it was awesome!",
+      "dia_id": "D2:13"
+    },
+    {
+      "text": "Last Friday's double cheeseburger sounds delicious! Let's enjoy some McDonald's after our next outing. Fancy a late-night snack?",
+      "raw_text": "Last Friday's double cheeseburger sounds delicious! Let's enjoy some McDonald's after our next outing. Fancy a late-night snack?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "How about grabbing some McDonald's after we hang out next time? A double cheeseburger sounds awesome! Up for a late-night snack?",
+      "dia_id": "D2:14"
+    },
+    {
+      "text": "A late-night McDonald's snack sounds perfect, Tim! My Friday nights are free—let's make it happen then! 🍔✨",
+      "raw_text": "A late-night McDonald's snack sounds perfect, Tim! My Friday nights are free—let's make it happen then! 🍔✨",
+      "speaker": "Jack",
+      "clean_text": "How about grabbing some McDonald's late on Friday, Tim? 🍔",
+      "dia_id": "D2:15"
+    },
+    {
+      "text": "That's perfect! Friday night McDonald's is a tradition. Want to wear our fan tees? Giants game soon too! 🍔🎶",
+      "raw_text": "That's perfect! Friday night McDonald's is a tradition. Want to wear our fan tees? Giants game soon too! 🍔🎶",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sounds awesome! Friday night McDonald's is our thing. Want to wear our Giants tees? Game's coming up soon! 🍔🎶",
+      "dia_id": "D2:16"
+    },
+    {
+      "text": "Got my Giants tee ready, Tim! Let's make it a fun McDonald's and baseball night this Friday! 🍔⚾️ [END]",
+      "raw_text": "Got my Giants tee ready, Tim! Let's make it a fun McDonald's and baseball night this Friday! 🍔⚾️ [END]",
+      "speaker": "Jack",
+      "clean_text": "Got my Giants tee ready, Tim! Let's make it a fun McDonald's and baseball night this Friday! 🍔⚾️ ",
+      "dia_id": "D2:17"
+    },
+    {
+      "text": "When did you join the Kill Switch fan club? Share memories? [shares Avenged Sevenfold concert tee][Friday McDonald's hangouts are legendary for us – can't wait too!] 🍔🤘",
+      "raw_text": "When did you join the Kill Switch fan club? Share memories? [shares Avenged Sevenfold concert tee][Friday McDonald's hangouts are legendary for us – can't wait too!] 🍔🤘",
+      "speaker": "Timothy Johnson",
+      "clean_text": "When did you join the Kill Switch fan club? Got any stories to share? 🍔🤘",
+      "dia_id": "D2:18"
+    },
+    {
+      "text": "Oh man, that shirt is killer! 🎸🤘 I joined the fan club back in 2016 after catching them live at a festival. Howard's voice is just unreal! What was your first Kill Switch concert like?",
+      "raw_text": "Oh man, that shirt is killer! 🎸🤘 I joined the fan club back in 2016 after catching them live at a festival. Howard's voice is just unreal! What was your first Kill Switch concert like?",
+      "speaker": "Jack",
+      "clean_text": "That shirt rocks! 🤘 I joined the fan club in 2016 after seeing them live. Howard's voice is amazing! How was your first Kill Switch concert?",
+      "dia_id": "D2:19"
+    },
+    {
+      "text": "Unfortunately, I haven't attended a Kill Switch concert yet. If you have more concert stories, I'd love to hear them! 🤘",
+      "raw_text": "Unfortunately, I haven't attended a Kill Switch concert yet. If you have more concert stories, I'd love to hear them! 🤘",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Haven't been to a Kill Switch show yet, but hit me with your concert stories! 🤘",
+      "dia_id": "D2:20"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Hey Jack! Recently went on a spontaneous South Park marathon with my fiancée, reminiscing years together. Ever done a large rewatch? 📺",
+      "raw_text": "Hey Jack! Recently went on a spontaneous South Park marathon with my fiancée, reminiscing years together. Ever done a large rewatch? 📺",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! Just did a South Park binge with my fiancée. Have you ever rewatched a lot of it? 📺",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Absolutely! I rewatch South Park often, laughing instantly. You won't believe the Kill Switch vinyl lineup I snagged last Friday.  ",
+      "raw_text": "Absolutely! I rewatch South Park often, laughing instantly. You won't believe the Kill Switch vinyl lineup I snagged last Friday.  ",
+      "speaker": "Jack",
+      "clean_text": "Absolutely! I watch South Park a lot, always crack up. Guess what? I grabbed the Kill Switch vinyl last Friday!",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "That's awesome! I'd love to hear how it sounds. Have you compared it to their live shows? 🎵",
+      "raw_text": "That's awesome! I'd love to hear how it sounds. Have you compared it to their live shows? 🎵",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's cool! How does it sound? Have you checked out their live shows? 🎵",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "The vinyl brings Kill Switch alive through speakers. Adding more magic was the recent concert under the stars. Have a favorite song yet?",
+      "raw_text": "The vinyl brings Kill Switch alive through speakers. Adding more magic was the recent concert under the stars. Have a favorite song yet?",
+      "speaker": "Jack",
+      "clean_text": "Kill Switch sounds awesome on vinyl. The recent outdoor concert was super cool too. Got a favorite song yet?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Haven't been to a Kill Switch concert yet; they're on my list! When I was ten, I bought my first Avenged Sevenfold album. Any iconic concerts from your childhood? 🎸",
+      "raw_text": "Haven't been to a Kill Switch concert yet; they're on my list! When I was ten, I bought my first Avenged Sevenfold album. Any iconic concerts from your childhood? 🎸",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Haven't seen Kill Switch live yet, but I plan to! Got my first Avenged Sevenfold album when I was ten. Any cool concerts you went to as a kid? 🎸",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Went my first concert at 15—The Offspring! Totally rocking. Here's my fan club tee. [Shares a photo of a Kill Switch fan club tee from the recent concert.]\"",
+      "raw_text": "Went my first concert at 15—The Offspring! Totally rocking. Here's my fan club tee. [Shares a photo of a Kill Switch fan club tee from the recent concert.]\"",
+      "speaker": "Jack",
+      "clean_text": "Saw The Offspring when I was 15. It was awesome! Check out my fan club t-shirt.",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Wow, that must have been an incredible experience! Do you still have the t-shirt, and did you get a chance to meet the band or grab any cool merch like that poster? Have you heard any band stories? I'm curious. My Avenged Sevenfold concert last year was unforgettable, especially the shirt I bought there!",
+      "raw_text": "Wow, that must have been an incredible experience! Do you still have the t-shirt, and did you get a chance to meet the band or grab any cool merch like that poster? Have you heard any band stories? I'm curious. My Avenged Sevenfold concert last year was unforgettable, especially the shirt I bought there!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That sounds awesome! Do you still have the t-shirt? Did you meet the band or get any cool merch, like a poster? Got any band stories? My Avenged Sevenfold show last year was epic, especially the shirt I got!",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Last week, I shared my collection from the fan club. Found old concert posters! [shares photo of poster with illuminated Kill Switch logo] Does your fiancée have a favorite Avenged Sevenfold song?",
+      "raw_text": "Last week, I shared my collection from the fan club. Found old concert posters! [shares photo of poster with illuminated Kill Switch logo] Does your fiancée have a favorite Avenged Sevenfold song?",
+      "speaker": "Jack",
+      "clean_text": "Last week, I showed off my fan club stuff. Found some old concert posters! What's your fiancée's favorite Avenged Sevenfold song?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "That's awesome, Jack! Those old concert posters must be a real treasure. My fiancée's favorite Avenged Sevenfold song is probably \"Hail to the King\"—she always cranks up the volume when it comes on. By the way, is that poster for the action movie \"Gunfire Night\"? I've heard it's pretty intense!",
+      "raw_text": "That's awesome, Jack! Those old concert posters must be a real treasure. My fiancée's favorite Avenged Sevenfold song is probably \"Hail to the King\"—she always cranks up the volume when it comes on. By the way, is that poster for the action movie \"Gunfire Night\"? I've heard it's pretty intense!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome, Jack! Those old concert posters must be super cool. My fiancée's favorite Avenged Sevenfold song is probably \"Hail to the King\"—she always turns it up loud when it plays. Oh, and is that poster for the action movie \"Gunfire Night\"? I heard it's pretty intense!",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Mm yes, \"Gunfire Night\" indeed! Action-packed flicks might bounce around fun here. Next week can revisit my fan photos collection too! Mrs. Hail to the King herself? You mentioned part mentioned cute day nào! Our latest jam finales стрелка shotаньяהyo איך? 🎵",
+      "raw_text": "Mm yes, \"Gunfire Night\" indeed! Action-packed flicks might bounce around fun here. Next week can revisit my fan photos collection too! Mrs. Hail to the King herself? You mentioned part mentioned cute day nào! Our latest jam finales стрелка shotаньяהyo איך? 🎵",
+      "speaker": "Jack",
+      "clean_text": "Sure, \"Gunfire Night\" sounds fun! We can check out some action movies. Plus, we can look through my fan photos next week! Mrs. Hail to the King herself? You mentioned some cute moments! What about our latest jam finales? 🎵",
+      "dia_id": "D3:10"
+    },
+    {
+      "text": "Yes! She's a big fan! Speaking of finales, remember our plan to jam by the moonlight at your place next week? 🌔 I'm bringing along my favorite Avenged Sevenfold photo from the concert![shares a photo of him and his fiancée rocking out in A7X shirts at night under festoon lighting]",
+      "raw_text": "Yes! She's a big fan! Speaking of finales, remember our plan to jam by the moonlight at your place next week? 🌔 I'm bringing along my favorite Avenged Sevenfold photo from the concert![shares a photo of him and his fiancée rocking out in A7X shirts at night under festoon lighting]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Yes! She's totally into it! Hey, about next week's moonlight jam at your place—I'm bringing my fave Avenged Sevenfold pic from the concert! 🌔",
+      "dia_id": "D3:11"
+    },
+    {
+      "text": "Taking Kill Switch opinions to my fan club was thrilling. Vinyl reflections and unraveling waves remind me of vibrant Malibu moments under moonlight. 🌊💫",
+      "raw_text": "Taking Kill Switch opinions to my fan club was thrilling. Vinyl reflections and unraveling waves remind me of vibrant Malibu moments under moonlight. 🌊💫",
+      "speaker": "Jack",
+      "clean_text": "Sharing Kill Switch thoughts with my fan club was exciting. Listening to records takes me back to fun Malibu nights. 🌊💫",
+      "dia_id": "D3:12"
+    },
+    {
+      "text": "My favorite Avenged Sevenfold moments transported me too—like that epic 2021 concert memory. 🌙 Have you ever had a night that seemed like a dream? [shares the Avenged Sevenfold concert photo with lights and stage bursts]",
+      "raw_text": "My favorite Avenged Sevenfold moments transported me too—like that epic 2021 concert memory. 🌙 Have you ever had a night that seemed like a dream? [shares the Avenged Sevenfold concert photo with lights and stage bursts]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Loved my Avenged Sevenfold concert back in 2021—it was unreal. 🌙 Ever had a night like that?",
+      "dia_id": "D3:13"
+    },
+    {
+      "text": "That sounds epic! 🖤 I had a similar experience at a Kill Switch concert last summer—it was unforgettable. Do you have a favorite Avenged Sevenfold song that made the night extra special?[END]",
+      "raw_text": "That sounds epic! 🖤 I had a similar experience at a Kill Switch concert last summer—it was unforgettable. Do you have a favorite Avenged Sevenfold song that made the night extra special?[END]",
+      "speaker": "Jack",
+      "clean_text": "That sounds epic! 🖤 I had a similar experience at a Kill Switch concert last summer—it was unforgettable. Do you have a favorite Avenged Sevenfold song that made the night extra special?",
+      "dia_id": "D3:14"
+    },
+    {
+      "text": "Actually, \"Bat Country\" is one of my favorites—and they crushed it live. Your best Kill Switch song in concert moments?[shares a slightly blurry photo of a tattered old Avenged Sevenfold concert ticket from 2021 concert]",
+      "raw_text": "Actually, \"Bat Country\" is one of my favorites—and they crushed it live. Your best Kill Switch song in concert moments?[shares a slightly blurry photo of a tattered old Avenged Sevenfold concert ticket from 2021 concert]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "\"Bat Country\" is one of my faves—they killed it live. What’s your top Kill Switch song live?",
+      "dia_id": "D3:15"
+    },
+    {
+      "text": "\"End of Heartache is soul-captivating live—it sends shivers every time. Love spotting signature skeleton stylings! Share concert vibes?\" [END]",
+      "raw_text": "\"End of Heartache is soul-captivating live—it sends shivers every time. Love spotting signature skeleton stylings! Share concert vibes?\" [END]",
+      "speaker": "Jack",
+      "clean_text": "\"End of Heartache is soul-captivating live—it sends shivers every time. Love spotting signature skeleton stylings! Share concert vibes?\" ",
+      "dia_id": "D3:16"
+    },
+    {
+      "text": "Whoa, I've got to see them soon! \"End of Heartache\" on repeat. Here's a concert pic from 2021—such vibes!",
+      "raw_text": "Whoa, I've got to see them soon! \"End of Heartache\" on repeat. Here's a concert pic from 2021—such vibes!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, I need to see them ASAP! Been jamming to \"End of Heartache\" nonstop. Check out this concert pic from 2021—amazing vibes!",
+      "dia_id": "D3:17"
+    },
+    {
+      "text": "Seeing the energy during \"End of Heartache\" gives chills! Here's my inspired Malibu vinyl night with friends. 🌊🎶 [shares a photo of my beachfront setup with favorite Kill Switch album on vinyl, surfboards in the background] When did you first hear Avenged Sevenfold's \"Bat Country\"?",
+      "raw_text": "Seeing the energy during \"End of Heartache\" gives chills! Here's my inspired Malibu vinyl night with friends. 🌊🎶 [shares a photo of my beachfront setup with favorite Kill Switch album on vinyl, surfboards in the background] When did you first hear Avenged Sevenfold's \"Bat Country\"?",
+      "speaker": "Jack",
+      "clean_text": "\"End of Heartache\" gives me chills! Had a cool Malibu vinyl night with friends. 🌊🎶 When did you first hear \"Bat Country\" by Avenged Sevenfold?",
+      "dia_id": "D3:18"
+    },
+    {
+      "text": "Sounds like an awesome vinyl night, Jack! 🎶 I first heard 'Bat Country' back when I was in college, and it's been a favorite ever since. Nothing beats blasting Avenged Sevenfold while heading to a Giants game! 😊 By the way, that beach photo looks amazing—do you ever take your surfboard out during sunset? 🌊🏄‍♂️",
+      "raw_text": "Sounds like an awesome vinyl night, Jack! 🎶 I first heard 'Bat Country' back when I was in college, and it's been a favorite ever since. Nothing beats blasting Avenged Sevenfold while heading to a Giants game! 😊 By the way, that beach photo looks amazing—do you ever take your surfboard out during sunset? 🌊🏄‍♂️",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That vinyl night sounds cool, Jack! 🎶 I heard 'Bat Country' in college and still love it. Cranking Avenged Sevenfold on the way to a Giants game is the best! 😊 That beach photo is awesome—do you ever surf at sunset? 🌊🏄‍♂️",
+      "dia_id": "D3:19"
+    },
+    {
+      "text": "Your fan club vinyl night got me reminiscing; love playing Kill Switch while suns' out and clouds roll by. 🏄‍♂️ Gotta surf tomorrow?",
+      "raw_text": "Your fan club vinyl night got me reminiscing; love playing Kill Switch while suns' out and clouds roll by. 🏄‍♂️ Gotta surf tomorrow?",
+      "speaker": "Jack",
+      "clean_text": "Your vinyl night got me thinking; playing Kill Switch while the sun's out is awesome. 🏄‍♂️ Surf tomorrow?",
+      "dia_id": "D3:20"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Jack, remember that band Avenged Sevenfold we love? They just released a new album last Friday. It's mind-blowing! What's the latest music you've been rocking to?",
+      "raw_text": "Hey Jack, remember that band Avenged Sevenfold we love? They just released a new album last Friday. It's mind-blowing! What's the latest music you've been rocking to?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack, remember Avenged Sevenfold? They dropped a new album last Friday, and it's awesome! What tunes have you been into lately?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "I created a playlist with the fan club featuring Kill Switch hits and similar bands. Want to hear it? [shares photo of playlist, showing diverse album covers] What's your favorite from the new album?",
+      "raw_text": "I created a playlist with the fan club featuring Kill Switch hits and similar bands. Want to hear it? [shares photo of playlist, showing diverse album covers] What's your favorite from the new album?",
+      "speaker": "Jack",
+      "clean_text": "I made a playlist with the fan club of Kill Switch songs and similar stuff. Wanna check it out? Got a favorite from the new album?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Hey Jack! That sounds awesome, I'd love to check it out! I'm really digging 'As Sure as the Sun' from the new album. How about you? Which track resonates with you the most?",
+      "raw_text": "Hey Jack! That sounds awesome, I'd love to check it out! I'm really digging 'As Sure as the Sun' from the new album. How about you? Which track resonates with you the most?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! That sounds great, I'd love to listen too! I'm really into 'As Sure as the Sun' from the new album. What about you? Which track do you like the best?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "I'm really digging 'Shadow Cloud'—its energy resonates with me while surfing. Have you thrown another South Park marathon lately?",
+      "raw_text": "I'm really digging 'Shadow Cloud'—its energy resonates with me while surfing. Have you thrown another South Park marathon lately?",
+      "speaker": "Jack",
+      "clean_text": "I'm really into 'Shadow Cloud'—it's great for surfing. Have you done another South Park marathon lately?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Actually, yes! My fiancée and I caught up on season 23 last Saturday. What's your favorite South Park moment?",
+      "raw_text": "Actually, yes! My fiancée and I caught up on season 23 last Saturday. What's your favorite South Park moment?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Yeah, me and my fiancée watched season 23 last Saturday. Got a favorite South Park moment?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "My favorite is the episode with Whale Wars. Just hosted a South Park marathon for friends at my place recently, fun times!",
+      "raw_text": "My favorite is the episode with Whale Wars. Just hosted a South Park marathon for friends at my place recently, fun times!",
+      "speaker": "Jack",
+      "clean_text": "My favorite episode is the one from Whale Wars. Just had a South Park marathon with friends at my place recently, good times!",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "That sounds awesome! Isn’t the Whale Wars parody hilarious? My friends came over and loved the \"Imaginationland\" saga. What episode do you rewatch the most?",
+      "raw_text": "That sounds awesome! Isn’t the Whale Wars parody hilarious? My friends came over and loved the \"Imaginationland\" saga. What episode do you rewatch the most?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome! Isn't the Whale Wars parody hilarious? My friends loved the \"Imaginationland\" saga too. Which episode do you watch the most?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Lemmiwinks is the most captivating for me. Here's a pic from our marathon with homemade snacks. [shares a photo of a table with popcorn, chips and soft drinks with a South Park poster in the background]",
+      "raw_text": "Lemmiwinks is the most captivating for me. Here's a pic from our marathon with homemade snacks. [shares a photo of a table with popcorn, chips and soft drinks with a South Park poster in the background]",
+      "speaker": "Jack",
+      "clean_text": "Lemmiwinks is my fave. Check out a pic from our movie marathon with some homemade snacks!",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Looks awesome, man! What snacks did you make for your South Park movie marathon? Last time, we made cheesy nachos.",
+      "raw_text": "Looks awesome, man! What snacks did you make for your South Park movie marathon? Last time, we made cheesy nachos.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Looks great! What snacks did you whip up for your South Park marathon? Last time, we made nachos.",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I went with a cheesy spread—queso dip, spicy jalapeño poppers, and bite-sized sliders. Love any good snack ideas?",
+      "raw_text": "I went with a cheesy spread—queso dip, spicy jalapeño poppers, and bite-sized sliders. Love any good snack ideas?",
+      "speaker": "Jack",
+      "clean_text": "I put out some cheese dip, jalapeño poppers, and mini sliders. Got any snack suggestions?",
+      "dia_id": "D4:10"
+    },
+    {
+      "text": "You can't go wrong with some classic popcorn and hot wings, trust me. Here's our recent South Park marathon setup! [shares a photo of a cozy living room setup with a couch, a TV displaying South Park, and snack bowls filled with popcorn and hot wings] What's the most memorable concert moment you've experienced recently?",
+      "raw_text": "You can't go wrong with some classic popcorn and hot wings, trust me. Here's our recent South Park marathon setup! [shares a photo of a cozy living room setup with a couch, a TV displaying South Park, and snack bowls filled with popcorn and hot wings] What's the most memorable concert moment you've experienced recently?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Popcorn and hot wings are a killer combo for a South Park marathon! What's the coolest concert moment you've had lately?",
+      "dia_id": "D4:11"
+    },
+    {
+      "text": "Your snack suggestions sound perfect, Timothy! I hosted a Kill Switch music appreciation night; the vinyls set the atmosphere. What was your coolest concert experience lately? [shares a photo of a vintage turntable spinning a Kill Switch LP]",
+      "raw_text": "Your snack suggestions sound perfect, Timothy! I hosted a Kill Switch music appreciation night; the vinyls set the atmosphere. What was your coolest concert experience lately? [shares a photo of a vintage turntable spinning a Kill Switch LP]",
+      "speaker": "Jack",
+      "clean_text": "Those snack ideas are awesome, Tim! I had a Kill Switch music night with some vinyls—really set the mood. What was your best concert experience recently?",
+      "dia_id": "D4:12"
+    },
+    {
+      "text": "That sounds incredible, Jack! I've been wanting to dive into some vinyl myself. As for concerts, seeing Avenged Sevenfold live was an unreal experience—the energy was just electric! Have you ever seen them perform?",
+      "raw_text": "That sounds incredible, Jack! I've been wanting to dive into some vinyl myself. As for concerts, seeing Avenged Sevenfold live was an unreal experience—the energy was just electric! Have you ever seen them perform?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, that's awesome, Jack! I've been thinking about getting into vinyl too. Seeing Avenged Sevenfold live was crazy—the energy was electric! Have you ever seen them?",
+      "dia_id": "D4:13"
+    },
+    {
+      "text": "Unfortunately, I haven't seen them live yet. Hope to catch them next year! Any concert plans soon?",
+      "raw_text": "Unfortunately, I haven't seen them live yet. Hope to catch them next year! Any concert plans soon?",
+      "speaker": "Jack",
+      "clean_text": "Haven't seen them live yet, but hope to next year! Got any concert plans coming up?",
+      "dia_id": "D4:14"
+    },
+    {
+      "text": "I'll probably catch a Giants game soon, won't miss them live! Did you surf this weekend as planned at Malibu?",
+      "raw_text": "I'll probably catch a Giants game soon, won't miss them live! Did you surf this weekend as planned at Malibu?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm planning to catch a Giants game soon, can't miss it live! Did you end up surfing at Malibu this weekend?",
+      "dia_id": "D4:15"
+    },
+    {
+      "text": "Not yet, bro. Been jamming indoors with Kill Switch vinyl collections. Maybe next weekend. Feel like surfing soon?",
+      "raw_text": "Not yet, bro. Been jamming indoors with Kill Switch vinyl collections. Maybe next weekend. Feel like surfing soon?",
+      "speaker": "Jack",
+      "clean_text": "Not yet, man. Just chilling with some Kill Switch records. Maybe next weekend. Down for surfing soon?",
+      "dia_id": "D4:16"
+    },
+    {
+      "text": "That's perfect, let's aim for next weekend. Just had a killer surf session last week. Would love another one soon. ",
+      "raw_text": "That's perfect, let's aim for next weekend. Just had a killer surf session last week. Would love another one soon. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Perfect, let's shoot for next weekend. Had an awesome surf session last week. Can't wait for another one!",
+      "dia_id": "D4:17"
+    },
+    {
+      "text": "Let's do it, Tim! I'll bring that vibe playlist for our jam session afterward. Excited to hear your Avenged tales!",
+      "raw_text": "Let's do it, Tim! I'll bring that vibe playlist for our jam session afterward. Excited to hear your Avenged tales!",
+      "speaker": "Jack",
+      "clean_text": "Let's do it, Tim! I'll bring the playlist for our jam session later. Can't wait to hear your Avenged stories!",
+      "dia_id": "D4:18"
+    },
+    {
+      "text": "I can't wait for our surf and jam session! Found this cool Avenged tee from the 2021 tour. ",
+      "raw_text": "I can't wait for our surf and jam session! Found this cool Avenged tee from the 2021 tour. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Can't wait to surf and jam! Found a cool Avenged tee from 2021.",
+      "dia_id": "D4:19"
+    },
+    {
+      "text": "Planning a meet next Saturday sounds awesome. Have you worn that tee for any memorable occasion? [END]",
+      "raw_text": "Planning a meet next Saturday sounds awesome. Have you worn that tee for any memorable occasion? [END]",
+      "speaker": "Jack",
+      "clean_text": "Planning a meet next Saturday sounds awesome. Have you worn that tee for any memorable occasion? ",
+      "dia_id": "D4:20"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Tim, I signed up to learn tricks from a local surf pro last Wednesday. Can't wait to shred some waves like a pro. Have you ever wanted to up your surfing game?",
+      "raw_text": "Tim, I signed up to learn tricks from a local surf pro last Wednesday. Can't wait to shred some waves like a pro. Have you ever wanted to up your surfing game?",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim, I started surfing lessons with a local pro last week. Can't wait to catch some waves like a pro. Ever wanted to get better at surfing?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "That's awesome, Jack! Actually, last weekend was totally different for me—I went to the Avenged Sevenfold concert! Bought amazing merch too. [shares a picture of the cool Avenged Sevenfold merchandise with their signature skull logo from the concert] Ever experienced a concert that made your heart race?",
+      "raw_text": "That's awesome, Jack! Actually, last weekend was totally different for me—I went to the Avenged Sevenfold concert! Bought amazing merch too. [shares a picture of the cool Avenged Sevenfold merchandise with their signature skull logo from the concert] Ever experienced a concert that made your heart race?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's cool, Jack! I had a different weekend—I hit up the Avenged Sevenfold concert and got some sweet merch. Ever been to a concert that got your heart pumping?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "That shirt looks awesome, Timothy! Did Avenged Sevenfold play your favorite song at the concert? I've organized a beach cleanup day next month with my Kill Switch fans—gotta do our part.",
+      "raw_text": "That shirt looks awesome, Timothy! Did Avenged Sevenfold play your favorite song at the concert? I've organized a beach cleanup day next month with my Kill Switch fans—gotta do our part.",
+      "speaker": "Jack",
+      "clean_text": "That shirt rocks, Tim! Did A7X play your favorite song at the show? I'm setting up a beach cleanup next month with my Kill Switch crew—let's pitch in.",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "For sure, Jack! \"Bat Country\" sent chills down my spine last night—unforgettable fun. Count me in for the beach cleanup extravaganza!",
+      "raw_text": "For sure, Jack! \"Bat Country\" sent chills down my spine last night—unforgettable fun. Count me in for the beach cleanup extravaganza!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "No doubt, Jack! \"Bat Country\" was super thrilling last night—can't forget it. I'm in for the beach cleanup!",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Awesome! Let's make a difference. Catching waves last week inspired me to organize it. [shares a sunset beach photo taken on July 22, 2022]",
+      "raw_text": "Awesome! Let's make a difference. Catching waves last week inspired me to organize it. [shares a sunset beach photo taken on July 22, 2022]",
+      "speaker": "Jack",
+      "clean_text": "Awesome! Surfing last week got me pumped to plan this. Let's make a change!",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "That looks amazing, Jack! Are you planning another surfing trip soon or switching things up this time?",
+      "raw_text": "That looks amazing, Jack! Are you planning another surfing trip soon or switching things up this time?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, Jack, that looks awesome! Got another surf trip planned or trying something different?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "I'll stick to surfing this weekend, mastering some new tricks. Joining me for the waves?",
+      "raw_text": "I'll stick to surfing this weekend, mastering some new tricks. Joining me for the waves?",
+      "speaker": "Jack",
+      "clean_text": "I'm surfing this weekend and trying some new tricks. Want to join?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "I'd love to join, Jack! I'm pumped from the concert energy, and hitting the waves sounds perfect right now.",
+      "raw_text": "I'd love to join, Jack! I'm pumped from the concert energy, and hitting the waves sounds perfect right now.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Count me in, Jack! The concert was awesome, and surfing sounds great right now.",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Perfect, can't wait! Any music requests for our jam session afterward? [shares a photo of his vinyl collection, including Kill Switch \"End of Heartache\" album]",
+      "raw_text": "Perfect, can't wait! Any music requests for our jam session afterward? [shares a photo of his vinyl collection, including Kill Switch \"End of Heartache\" album]",
+      "speaker": "Jack",
+      "clean_text": "Awesome, eager for it! Any song ideas for our jam later?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Great photo, Jack! How about starting with \"My Curse\" by Killswitch Engage? It's always a crowd-pleaser!",
+      "raw_text": "Great photo, Jack! How about starting with \"My Curse\" by Killswitch Engage? It's always a crowd-pleaser!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Awesome pic, Jack! Wanna kick things off with \"My Curse\" by Killswitch Engage? Everybody loves it!",
+      "dia_id": "D5:10"
+    },
+    {
+      "text": "Let's do it—\"My Curse\" will set the vibe for Saturday's jam. Excited to ride waves with you![shares a photo of surfboards lined up at the beach]",
+      "raw_text": "Let's do it—\"My Curse\" will set the vibe for Saturday's jam. Excited to ride waves with you![shares a photo of surfboards lined up at the beach]",
+      "speaker": "Jack",
+      "clean_text": "Let's go with \"My Curse\" for Saturday's jam. Can't wait to ride the waves with you!",
+      "dia_id": "D5:11"
+    },
+    {
+      "text": "Sounds awesome, Jack! Do you ever blast your music while surfing, or is it all about the nature vibes out there? Cheers!",
+      "raw_text": "Sounds awesome, Jack! Do you ever blast your music while surfing, or is it all about the nature vibes out there? Cheers!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That sounds cool, Jack! Do you ever play your music while surfing, or just enjoying the nature vibes?",
+      "dia_id": "D5:12"
+    },
+    {
+      "text": "Honestly, both! I listen to riffs while surfing.Discovering a beach-cleanup playlist with music nestled here.",
+      "raw_text": "Honestly, both! I listen to riffs while surfing.Discovering a beach-cleanup playlist with music nestled here.",
+      "speaker": "Jack",
+      "clean_text": "I like both! I listen to tunes while surfing and found a cool beach-cleanup playlist.",
+      "dia_id": "D5:13"
+    },
+    {
+      "text": "Perfect combo, Jack! Let's add some \"Nightmare\" by A7X for our surf playlist—it's a real adrenaline booster!",
+      "raw_text": "Perfect combo, Jack! Let's add some \"Nightmare\" by A7X for our surf playlist—it's a real adrenaline booster!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Great combo, Jack! Let's throw in \"Nightmare\" by A7X for the surf playlist—gets the adrenaline going!",
+      "dia_id": "D5:14"
+    },
+    {
+      "text": "Last session on Friday I adjusted some tunes while volunteering at beach cleanup—even \"Nightmare.\". How was concert energy?",
+      "raw_text": "Last session on Friday I adjusted some tunes while volunteering at beach cleanup—even \"Nightmare.\". How was concert energy?",
+      "speaker": "Jack",
+      "clean_text": "Hey, on Friday I tweaked some tunes at the beach cleanup, even \"Nightmare.\" How was the concert vibe?",
+      "dia_id": "D5:15"
+    },
+    {
+      "text": "It was electric, Jack! The energy was sky-high with lights and guitars blaring. Which tunes did you tweak exactly?",
+      "raw_text": "It was electric, Jack! The energy was sky-high with lights and guitars blaring. Which tunes did you tweak exactly?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Jack, it was wild! The energy was crazy with the lights and guitars blasting. Which songs did you mess with?",
+      "dia_id": "D5:16"
+    },
+    {
+      "text": "Hey Tim, I mixed \"My Curse\" and \"Nightmare,\" adding waves sounds. Ideal vibes! Want my playlist? [shares a rippling ocean photo with headphones nearby]",
+      "raw_text": "Hey Tim, I mixed \"My Curse\" and \"Nightmare,\" adding waves sounds. Ideal vibes! Want my playlist? [shares a rippling ocean photo with headphones nearby]",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim, I mashed up \"My Curse\" and \"Nightmare\" with some wave sounds. It's got a chill vibe! Want to check out my playlist?",
+      "dia_id": "D5:17"
+    },
+    {
+      "text": "Hey Jack, that sounds awesome! I'd love to check out your playlist. Mixing 'My Curse' and 'Nightmare' with wave sounds seems like a cool idea for a chill vibe. Also, are those new earphones you're using? They look pretty neat!",
+      "raw_text": "Hey Jack, that sounds awesome! I'd love to check out your playlist. Mixing 'My Curse' and 'Nightmare' with wave sounds seems like a cool idea for a chill vibe. Also, are those new earphones you're using? They look pretty neat!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack, your playlist sounds cool! Mixing 'My Curse' and 'Nightmare' with wave sounds is a nice chill idea. Are those new earphones? They look great!",
+      "dia_id": "D5:18"
+    },
+    {
+      "text": "No, got these earphones last year from a Kill Switch tribute event. Isn't it fascinating how waves blend with music?[shares a photo of headphones and a concert ticket]",
+      "raw_text": "No, got these earphones last year from a Kill Switch tribute event. Isn't it fascinating how waves blend with music?[shares a photo of headphones and a concert ticket]",
+      "speaker": "Jack",
+      "clean_text": "Nah, I got these earphones last year at a Kill Switch tribute event. Crazy how waves mix with music, right?",
+      "dia_id": "D5:19"
+    },
+    {
+      "text": "Wow, those headphones are awesome! Do they actually enhance the music experience with the waves, or is it more for the vibe?",
+      "raw_text": "Wow, those headphones are awesome! Do they actually enhance the music experience with the waves, or is it more for the vibe?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Those headphones are cool! Do they really make the music sound better or are they just for the vibe?",
+      "dia_id": "D5:20"
+    }
+  ],
+  "session_6": [
+    {
+      "text": "Hey Timothy, last Wednesday's BBQ was unforgettable—epic sunset and music vibes gearing into our Malibu surf trip! Feel ready for \"My Curse\"?",
+      "raw_text": "Hey Timothy, last Wednesday's BBQ was unforgettable—epic sunset and music vibes gearing into our Malibu surf trip! Feel ready for \"My Curse\"?",
+      "speaker": "Jack",
+      "clean_text": "Hey Timothy, last Wednesday's BBQ was awesome—great sunset and tunes before our Malibu surf trip! Ready for \"My Curse\"?",
+      "dia_id": "D6:1"
+    },
+    {
+      "text": "Your BBQ reminded me of the awesome vibe I want to experience in our Malibu trip. I shared my thoughts online. ",
+      "raw_text": "Your BBQ reminded me of the awesome vibe I want to experience in our Malibu trip. I shared my thoughts online. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Your BBQ gave me the chill vibes I'm hoping for on our Malibu trip. I posted about it online.",
+      "dia_id": "D6:2"
+    },
+    {
+      "text": "That sounds fantastic, Timothy! I’m glad you enjoyed it. Speaking of chill vibes, [shares a photo of the beachfront BBQ night with friends gathered around the fire], I'm setting up this new playlist combining both sea and melody. It's called \"Waves & Vibes.\" What kind of tunes upload du seek—more energetic or laid-back tracks?",
+      "raw_text": "That sounds fantastic, Timothy! I’m glad you enjoyed it. Speaking of chill vibes, [shares a photo of the beachfront BBQ night with friends gathered around the fire], I'm setting up this new playlist combining both sea and melody. It's called \"Waves & Vibes.\" What kind of tunes upload du seek—more energetic or laid-back tracks?",
+      "speaker": "Jack",
+      "clean_text": "Sounds awesome, Timothy! I'm glad you liked it. I'm making a playlist called \"Waves & Vibes\" with chill and ocean vibes. Do you want more upbeat or relaxed songs in it?",
+      "dia_id": "D6:3"
+    },
+    {
+      "text": "Sounds like a great playlist idea, Jack! I'd love to hear more relaxed songs in it. By the way, that fire looks so cozy; is that at your place in Malibu?",
+      "raw_text": "Sounds like a great playlist idea, Jack! I'd love to hear more relaxed songs in it. By the way, that fire looks so cozy; is that at your place in Malibu?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sounds like an awesome playlist, Jack! Would love to hear some chill songs in there. By the way, is that cozy fire at your Malibu place?",
+      "dia_id": "D6:4"
+    },
+    {
+      "text": "Yes, that snapshot is indeed from my Malibu haven last Wednesday. Here's a wider shot of our setup! [shares a photo of a beachfront BBQ setup with lounge chairs, a grill, and surfboards in the background] We wrapped up the evening with Howard's 'Rose of Sharyn' playing softly as the waves did their gentle dance. I've been experimenting with my sound system, adapting my vinyl's ambient richness with ocean melodies then creating those playlists. Navigating between playful tunes and introspective sounds, influenced by South Park too--they’re great for spotlighting satirical humor aligned with deep harmonies. What's a tune that stirs up memories and reminds you of the times perhaps growing up when music deeply resonated with you too?",
+      "raw_text": "Yes, that snapshot is indeed from my Malibu haven last Wednesday. Here's a wider shot of our setup! [shares a photo of a beachfront BBQ setup with lounge chairs, a grill, and surfboards in the background] We wrapped up the evening with Howard's 'Rose of Sharyn' playing softly as the waves did their gentle dance. I've been experimenting with my sound system, adapting my vinyl's ambient richness with ocean melodies then creating those playlists. Navigating between playful tunes and introspective sounds, influenced by South Park too--they’re great for spotlighting satirical humor aligned with deep harmonies. What's a tune that stirs up memories and reminds you of the times perhaps growing up when music deeply resonated with you too?",
+      "speaker": "Jack",
+      "clean_text": "Yes, that pic is from my Malibu spot last Wednesday. Here's a wider shot of our setup! We ended the night with Howard's 'Rose of Sharyn' playing as the waves crashed. I've been mixing my vinyl sound with ocean vibes and making playlists. I love blending fun tracks and deep tunes, inspired by South Park's humor too. What's a song that brings back memories for you?",
+      "dia_id": "D6:5"
+    },
+    {
+      "text": "My go-to memory lane song is \"Nightmare\" by Avenged Sevenfold. It's fantastic when played during dramatic t.v. show episodes. Last week, I got an Avenged Sevenfold-themed phone case as a memento from the concert. [shares a photo of a phone with a custom Avenged Sevenfold case, featuring their iconic Deathbat logo] That's an awesome setup, Jack! Blending vinyl with ocean vibes sounds amazing. Do you ever find a certain song or playlist enhances your surfing sessions?",
+      "raw_text": "My go-to memory lane song is \"Nightmare\" by Avenged Sevenfold. It's fantastic when played during dramatic t.v. show episodes. Last week, I got an Avenged Sevenfold-themed phone case as a memento from the concert. [shares a photo of a phone with a custom Avenged Sevenfold case, featuring their iconic Deathbat logo] That's an awesome setup, Jack! Blending vinyl with ocean vibes sounds amazing. Do you ever find a certain song or playlist enhances your surfing sessions?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "\"Nightmare\" by Avenged Sevenfold is my fave nostalgia track, perfect for those intense TV scenes. Just got a phone case from their concert, super cool! Jack, your setup with vinyl and ocean vibes sounds sweet. Does music pump up your surfing?",
+      "dia_id": "D6:6"
+    },
+    {
+      "text": "That phone case is killer, Timothy! 'Nightmare' definitely sets the mood for some epic moments. I'm curious, have you ever thought about playing some Avenged Sevenfold while you're at a Giants game? It could add an extra layer of intensity to the experience! Also, music totally amps up my surfing—I synced some beats with ocean sounds last month, Howard's vocals echoing with each wave.",
+      "raw_text": "That phone case is killer, Timothy! 'Nightmare' definitely sets the mood for some epic moments. I'm curious, have you ever thought about playing some Avenged Sevenfold while you're at a Giants game? It could add an extra layer of intensity to the experience! Also, music totally amps up my surfing—I synced some beats with ocean sounds last month, Howard's vocals echoing with each wave.",
+      "speaker": "Jack",
+      "clean_text": "Tim, that phone case rocks! \"Nightmare\" really nails those epic vibes. Ever thought about blasting Avenged Sevenfold at a Giants game? Would be intense! Music pumps me up for surfing too; did a mashup with ocean sounds and Howard's vocals last month.",
+      "dia_id": "D6:7"
+    },
+    {
+      "text": "Blasting Avenged Sevenfold at a Giants game would be epic, imagine! Your mashup sounds brilliant. Do you take requests for the playlist?",
+      "raw_text": "Blasting Avenged Sevenfold at a Giants game would be epic, imagine! Your mashup sounds brilliant. Do you take requests for the playlist?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Playing Avenged Sevenfold at a Giants game would be awesome! Your mix sounds great. Can I request songs for the playlist?",
+      "dia_id": "D6:8"
+    },
+    {
+      "text": "Sure, Tim! I'd love your input. Share some go-to songs that bring the ocean and surf's thrill to life, please!",
+      "raw_text": "Sure, Tim! I'd love your input. Share some go-to songs that bring the ocean and surf's thrill to life, please!",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim! I'd love to hear your fave songs that capture the ocean vibes and surf excitement!",
+      "dia_id": "D6:9"
+    },
+    {
+      "text": "Hey Jack, how about adding \"Bat Country\"? It's electric and reminds me of our surfing energy last Friday!",
+      "raw_text": "Hey Jack, how about adding \"Bat Country\"? It's electric and reminds me of our surfing energy last Friday!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack, let's add \"Bat Country.\" It hits hard and feels like our surf vibes from last Friday!",
+      "dia_id": "D6:10"
+    },
+    {
+      "text": "I updated our Waves & Vibes playlist to include \"Bat Country.\" Riding those waves last Friday with that track was electrifying! [shares an image of a Killswitch Engage vinyl collection and surfboard fin nearby, vibe reminder]. What was the best track you heard last Friday at the surf session? [END]",
+      "raw_text": "I updated our Waves & Vibes playlist to include \"Bat Country.\" Riding those waves last Friday with that track was electrifying! [shares an image of a Killswitch Engage vinyl collection and surfboard fin nearby, vibe reminder]. What was the best track you heard last Friday at the surf session? [END]",
+      "speaker": "Jack",
+      "clean_text": "I updated our Waves & Vibes playlist to include \"Bat Country.\" Riding those waves last Friday with that track was electrifying! . What was the best track you heard last Friday at the surf session? ",
+      "dia_id": "D6:11"
+    },
+    {
+      "text": "Hey Jack! \"Bat Country\" is such an awesome choice for a surf session playlist. I can totally imagine the energy it brings to riding the waves. Last Friday, I was really vibing to \"Shepherd of Fire\" during a game break; it just pumped me up! By the way, what’s the story behind the wood-cutting photo? Are you working on any cool projects? 🏄‍♂️🎶",
+      "raw_text": "Hey Jack! \"Bat Country\" is such an awesome choice for a surf session playlist. I can totally imagine the energy it brings to riding the waves. Last Friday, I was really vibing to \"Shepherd of Fire\" during a game break; it just pumped me up! By the way, what’s the story behind the wood-cutting photo? Are you working on any cool projects? 🏄‍♂️🎶",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! \"Bat Country\" rocks for surfing toons, totally amps up the wave ride! Last Friday, \"Shepherd of Fire\" had me hyped during a game break. What's up with the wood-cutting pic? Got any cool projects going on? 🏄‍♂️🎶",
+      "dia_id": "D6:12"
+    },
+    {
+      "text": "Certainly! That wood-cutting photo? It's from when I had to rebuild the beach BBQ pit—it taught me patience and DIY tricks! 🏖🔥 Have any projects inspired by past gigs or trips yourself? [END]",
+      "raw_text": "Certainly! That wood-cutting photo? It's from when I had to rebuild the beach BBQ pit—it taught me patience and DIY tricks! 🏖🔥 Have any projects inspired by past gigs or trips yourself? [END]",
+      "speaker": "Jack",
+      "clean_text": "Certainly! That wood-cutting photo? It's from when I had to rebuild the beach BBQ pit—it taught me patience and DIY tricks! 🏖🔥 Have any projects inspired by past gigs or trips yourself? ",
+      "dia_id": "D6:13"
+    },
+    {
+      "text": "I've started documenting my concert experiences in a Zine project, diving into those epic Avenged Sevenfold memories. Got DIY tips for that? 🎸✍️",
+      "raw_text": "I've started documenting my concert experiences in a Zine project, diving into those epic Avenged Sevenfold memories. Got DIY tips for that? 🎸✍️",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I've been putting my concert memories into a Zine, especially my awesome Avenged Sevenfold moments. Any DIY advice? 🎸✍️",
+      "dia_id": "D6:14"
+    },
+    {
+      "text": "My advice? Detail each moment vividly with tactile elements, just like I design BBQ setups. Maybe include some \"Hail to the King\" references for an energetic touch! Ever thought of adding critical thoughts inspired by South Park in your Zine? [shares a photo of a sketch notebook with doodles of palm trees and wave patterns]",
+      "raw_text": "My advice? Detail each moment vividly with tactile elements, just like I design BBQ setups. Maybe include some \"Hail to the King\" references for an energetic touch! Ever thought of adding critical thoughts inspired by South Park in your Zine? [shares a photo of a sketch notebook with doodles of palm trees and wave patterns]",
+      "speaker": "Jack",
+      "clean_text": "Here's a tip: Make each moment feel real with sensory details, like when I set up a BBQ. Toss in some \"Hail to the King\" vibes for extra energy! Ever considered throwing in some South Park-style critique in your Zine?",
+      "dia_id": "D6:15"
+    },
+    {
+      "text": "Wow, Jack! That BBQ suggestion sounds like a blast, especially with 'Hail to the King' setting the mood. Your spot in Malibu sounds perfect for it! Speaking of South Park, have you caught the latest episode? I'd love to hear your take on it, maybe even incorporate some of that satirical flair into the Zine!",
+      "raw_text": "Wow, Jack! That BBQ suggestion sounds like a blast, especially with 'Hail to the King' setting the mood. Your spot in Malibu sounds perfect for it! Speaking of South Park, have you caught the latest episode? I'd love to hear your take on it, maybe even incorporate some of that satirical flair into the Zine!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! That BBQ idea sounds awesome, especially with 'Hail to the King' playing. Your place in Malibu is perfect! By the way, have you seen the latest South Park episode? Let me know what you think—we could add some of that humor to the Zine!",
+      "dia_id": "D6:16"
+    },
+    {
+      "text": "\"Yeah, loved it—highlighted reality hilariously! I'm thinking we mash gig moments with sarcasm like 'Imaginationland.' Thoughts? [shares a candid photo of friends laughing during a South Park marathon at Jack's place]\"",
+      "raw_text": "\"Yeah, loved it—highlighted reality hilariously! I'm thinking we mash gig moments with sarcasm like 'Imaginationland.' Thoughts? [shares a candid photo of friends laughing during a South Park marathon at Jack's place]\"",
+      "speaker": "Jack",
+      "clean_text": "\"Yeah, it was awesome—funny take on reality! How about we mix gig moments with sarcasm, kinda like 'Imaginationland'? What do you think?\"",
+      "dia_id": "D6:17"
+    },
+    {
+      "text": "That's a great idea, Jack! Highlighting those gig moments with a twist of sarcasm sounds like it could be hilarious. And 'Imaginationland' was such a classic! Who's your favorite character from that storyline?",
+      "raw_text": "That's a great idea, Jack! Highlighting those gig moments with a twist of sarcasm sounds like it could be hilarious. And 'Imaginationland' was such a classic! Who's your favorite character from that storyline?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome, Jack! Adding sarcasm to those gig moments sounds funny. And 'Imaginationland' was a classic! Who's your favorite character from it?",
+      "dia_id": "D6:18"
+    },
+    {
+      "text": "Lemmiwinks, for sure! His journey was unexpectedly epic. Who's yours, Tim? Think we'll include him in our Zine's satire?",
+      "raw_text": "Lemmiwinks, for sure! His journey was unexpectedly epic. Who's yours, Tim? Think we'll include him in our Zine's satire?",
+      "speaker": "Jack",
+      "clean_text": "Lemmiwinks, definitely! His adventure was a surprise hit. Who's your pick, Tim? Should we sneak him into the Zine's satire?",
+      "dia_id": "D6:19"
+    },
+    {
+      "text": "Definitely \"ManBearPig,\" the embodiment of chaos like in concerts! Would fit right into our Zine's lively character mix! What's next session's nostalgia track? [shares a photo of a Avenged Sevenfold autograph book]",
+      "raw_text": "Definitely \"ManBearPig,\" the embodiment of chaos like in concerts! Would fit right into our Zine's lively character mix! What's next session's nostalgia track? [shares a photo of a Avenged Sevenfold autograph book]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "ManBearPig is perfect for our Zine's wild vibe! What's the next throwback song for the session?",
+      "dia_id": "D6:20"
+    }
+  ],
+  "session_7": [
+    {
+      "text": "Hey Jack, guess what? My concert review got amazing feedback! Inspired me to write more about music. What should I cover next?",
+      "raw_text": "Hey Jack, guess what? My concert review got amazing feedback! Inspired me to write more about music. What should I cover next?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack, guess what? People loved my concert review! Now I want to write more about music. Any ideas on what I should cover next?",
+      "dia_id": "D7:1"
+    },
+    {
+      "text": "How about exploring music and environmental change? Coordinate with my recent eco-friendly initiatives and concert-inspired fan club!  ",
+      "raw_text": "How about exploring music and environmental change? Coordinate with my recent eco-friendly initiatives and concert-inspired fan club!  ",
+      "speaker": "Jack",
+      "clean_text": "What do you think about mixing music with eco-friendly stuff? It could go great with my new green projects and fan club!",
+      "dia_id": "D7:2"
+    },
+    {
+      "text": "I'd love to explore that angle! Maybe write about Avenged Sevenfold's impact on eco-friendly practices. Any recent green initiative you admire?",
+      "raw_text": "I'd love to explore that angle! Maybe write about Avenged Sevenfold's impact on eco-friendly practices. Any recent green initiative you admire?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Let's dive into that idea! How about looking into Avenged Sevenfold's eco-friendly moves? Got any recent green projects you like?",
+      "dia_id": "D7:3"
+    },
+    {
+      "text": "Last Friday, we organized a beach cleanup with Killswitch fans, blending music love and coastal care. Got any green stories too?",
+      "raw_text": "Last Friday, we organized a beach cleanup with Killswitch fans, blending music love and coastal care. Got any green stories too?",
+      "speaker": "Jack",
+      "clean_text": "Last Friday, we did a beach cleanup with Killswitch fans, mixing our love for music with care for the coast. Got any eco-friendly stories?",
+      "dia_id": "D7:4"
+    },
+    {
+      "text": "That sounds inspiring! At last Saturday's gathering, we discussed music and sustainability, agreeing art can spotlight issues. [shares a photo of several people at the gathering wearing Avenged Sevenfold-themed eco-friendly shirts] How did your cleanup impact everyone's view on sustainability?",
+      "raw_text": "That sounds inspiring! At last Saturday's gathering, we discussed music and sustainability, agreeing art can spotlight issues. [shares a photo of several people at the gathering wearing Avenged Sevenfold-themed eco-friendly shirts] How did your cleanup impact everyone's view on sustainability?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome! We talked about music and going green at last Saturday's hangout, saying art can shine a light on stuff. How did your cleanup change how people feel about being eco-friendly?",
+      "dia_id": "D7:5"
+    },
+    {
+      "text": "That's a cool shirt, Tim! Music and art can really shape views. Our cleanup inspired people to plan more green events. Have you guys done anything eco-friendly recently?",
+      "raw_text": "That's a cool shirt, Tim! Music and art can really shape views. Our cleanup inspired people to plan more green events. Have you guys done anything eco-friendly recently?",
+      "speaker": "Jack",
+      "clean_text": "Nice shirt, Tim! Music and art really change how we see things. Our cleanup got others to plan green events too. Done anything eco-friendly lately?",
+      "dia_id": "D7:6"
+    },
+    {
+      "text": "At the music gathering last Monday, we unplugged electronics, talked conservation! Do concerts inspire green thinking for you? [shares a photo of unplugged speaker wrapped with plant vines]",
+      "raw_text": "At the music gathering last Monday, we unplugged electronics, talked conservation! Do concerts inspire green thinking for you? [shares a photo of unplugged speaker wrapped with plant vines]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Last Monday’s music event had no electronics, just conservation chats! Do concerts make you think green?",
+      "dia_id": "D7:7"
+    },
+    {
+      "text": "Concerts can totally make me think green! That zero-electronics show sounded intriguing! How was the atmosphere different?",
+      "raw_text": "Concerts can totally make me think green! That zero-electronics show sounded intriguing! How was the atmosphere different?",
+      "speaker": "Jack",
+      "clean_text": "Concerts really get me into green vibes! That unplugged gig sounded cool. What was the vibe like?",
+      "dia_id": "D7:8"
+    },
+    {
+      "text": "At the music-themed gathering, vibes were intimate and introspective. Discussing conserving our stage: nature. Which green plans inspire your adventures next?",
+      "raw_text": "At the music-themed gathering, vibes were intimate and introspective. Discussing conserving our stage: nature. Which green plans inspire your adventures next?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "At the music get-together, it was chill and thoughtful. Talking about saving nature. What eco-friendly plans are you into next?",
+      "dia_id": "D7:9"
+    },
+    {
+      "text": "Next month, I plan an artist workshop focusing on creative recycling. It's inspired by last Friday's beach cleanup. Interested?",
+      "raw_text": "Next month, I plan an artist workshop focusing on creative recycling. It's inspired by last Friday's beach cleanup. Interested?",
+      "speaker": "Jack",
+      "clean_text": "I'm hosting a creative recycling workshop next month, inspired by last week's beach cleanup. Want to join?",
+      "dia_id": "D7:10"
+    },
+    {
+      "text": "I'd love to join and get hands-on with creative recycling! Can't wait to contribute to planet-saving art projects. Keep me posted!",
+      "raw_text": "I'd love to join and get hands-on with creative recycling! Can't wait to contribute to planet-saving art projects. Keep me posted!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Count me in for creative recycling! Excited to help with eco-friendly art. Let me know the updates!",
+      "dia_id": "D7:11"
+    },
+    {
+      "text": "I'll send you details closer to the date. Inspired by Killswitch's last show, will create upcycled music projects. Can't wait!",
+      "raw_text": "I'll send you details closer to the date. Inspired by Killswitch's last show, will create upcycled music projects. Can't wait!",
+      "speaker": "Jack",
+      "clean_text": "I'll send the details soon. Inspired by Killswitch's last show, I'm gonna make some upcycled music projects. Can't wait!",
+      "dia_id": "D7:12"
+    },
+    {
+      "text": "Can't wait to see your projects! Their blending of music and sustainability is inspiration. Have you decided on materials yet?",
+      "raw_text": "Can't wait to see your projects! Their blending of music and sustainability is inspiration. Have you decided on materials yet?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Can't wait to see your projects! Mixing music and eco-friendly stuff is awesome. Picked your materials yet?",
+      "dia_id": "D7:13"
+    },
+    {
+      "text": "I've started collecting old vinyl records to repurpose them. [shares a photo of a box full of used vinyl records next to a surfboard] Any creative thoughts?",
+      "raw_text": "I've started collecting old vinyl records to repurpose them. [shares a photo of a box full of used vinyl records next to a surfboard] Any creative thoughts?",
+      "speaker": "Jack",
+      "clean_text": "I'm collecting old vinyl records to repurpose. Got any fun ideas?",
+      "dia_id": "D7:14"
+    },
+    {
+      "text": "That's awesome, Jack! Maybe you could make some cool wall art or funky coasters out of the records. By the way, that wave looks incredible – did you manage to catch it?",
+      "raw_text": "That's awesome, Jack! Maybe you could make some cool wall art or funky coasters out of the records. By the way, that wave looks incredible – did you manage to catch it?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, Jack! You could totally turn those records into some cool art or coasters. And that wave looks epic—did you catch it?",
+      "dia_id": "D7:15"
+    },
+    {
+      "text": "Caught that wave last weekend! Turned it into some killer art. It's all about riding both the waves and creativity!",
+      "raw_text": "Caught that wave last weekend! Turned it into some killer art. It's all about riding both the waves and creativity!",
+      "speaker": "Jack",
+      "clean_text": "Surfed last weekend and made some cool art from it. It's all about surfing and being creative!",
+      "dia_id": "D7:16"
+    },
+    {
+      "text": "Amazing combination! I'm inspired to do a surf-art series mixing music memories. Attending that freight train of thought. ",
+      "raw_text": "Amazing combination! I'm inspired to do a surf-art series mixing music memories. Attending that freight train of thought. ",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Awesome combo! I'm itching to make a surf-art series with music vibes. Riding that thought train.",
+      "dia_id": "D7:17"
+    },
+    {
+      "text": "Last weekend's surf was majestic and inspiring. Your series sounds rad! Any artists you'd bring in to jam on this project?",
+      "raw_text": "Last weekend's surf was majestic and inspiring. Your series sounds rad! Any artists you'd bring in to jam on this project?",
+      "speaker": "Jack",
+      "clean_text": "The surf last weekend was awesome! Your series sounds cool. Got any artists in mind to join in?",
+      "dia_id": "D7:18"
+    },
+    {
+      "text": "I'm thinking of collaborating with Taylor, who mixes waves and music art. Can you connect us? Let's create magic!",
+      "raw_text": "I'm thinking of collaborating with Taylor, who mixes waves and music art. Can you connect us? Let's create magic!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I want to work with Taylor on mixing waves and music art. Can you introduce us? Let's make something awesome!",
+      "dia_id": "D7:19"
+    },
+    {
+      "text": "Definitely! Taylor's art style blends with your cool concepts. I'll connect you with her this Saturday. Looking forward to this collaboration!",
+      "raw_text": "Definitely! Taylor's art style blends with your cool concepts. I'll connect you with her this Saturday. Looking forward to this collaboration!",
+      "speaker": "Jack",
+      "clean_text": "Sure thing! Taylor's art style matches your cool ideas. I'll link you up with her this Saturday. Can't wait to see what you guys create!",
+      "dia_id": "D7:20"
+    }
+  ],
+  "session_8": [
+    {
+      "text": "\"Hey Timothy, you'll be stoked! I nailed my first 360 surf trick last Friday. Totally electrifying, like Kill Switch's vibes!\"",
+      "raw_text": "\"Hey Timothy, you'll be stoked! I nailed my first 360 surf trick last Friday. Totally electrifying, like Kill Switch's vibes!\"",
+      "speaker": "Jack",
+      "clean_text": "Hey Timothy, you'll be pumped! I pulled off my first 360 surf trick last Friday. Super exciting, just like Kill Switch's vibes!",
+      "dia_id": "D8:1"
+    },
+    {
+      "text": "That's awesome, Jack! Surfing reminds me of how music fuels my soul. I've started learning guitar! Planning an Avenged Sevenfold jam soon.",
+      "raw_text": "That's awesome, Jack! Surfing reminds me of how music fuels my soul. I've started learning guitar! Planning an Avenged Sevenfold jam soon.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's great, Jack! Surfing makes me think of how music fires me up. I just started learning guitar and plan to jam to some Avenged Sevenfold soon.",
+      "dia_id": "D8:2"
+    },
+    {
+      "text": "Sounds awesome, Timothy! Guitar is a great choice. I wrote a conservation-themed song last Friday too. Want to collaborate?",
+      "raw_text": "Sounds awesome, Timothy! Guitar is a great choice. I wrote a conservation-themed song last Friday too. Want to collaborate?",
+      "speaker": "Jack",
+      "clean_text": "That's awesome, Timothy! Guitar rocks. I wrote an eco-song last Friday. Want to team up?",
+      "dia_id": "D8:3"
+    },
+    {
+      "text": "Absolutely, Jack! Let's combine our music passions for a powerful eco-song. [shares a photo of beginner guitar practice with sheet music of Avenged Sevenfold]",
+      "raw_text": "Absolutely, Jack! Let's combine our music passions for a powerful eco-song. [shares a photo of beginner guitar practice with sheet music of Avenged Sevenfold]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sure thing, Jack! Let's team up to make a cool eco-song.",
+      "dia_id": "D8:4"
+    },
+    {
+      "text": "Sounds awesome, Timothy! Love the idea of an eco-song. Do you have any particular theme or message in mind for the lyrics? Maybe we can incorporate some surf vibes!",
+      "raw_text": "Sounds awesome, Timothy! Love the idea of an eco-song. Do you have any particular theme or message in mind for the lyrics? Maybe we can incorporate some surf vibes!",
+      "speaker": "Jack",
+      "clean_text": "That's cool, Timothy! I love the idea of an eco-song. Any themes or messages you're thinking about for the lyrics? We could add some surf vibes too!",
+      "dia_id": "D8:5"
+    },
+    {
+      "text": "Thinking about environmental connection. Music fueling change, reminds me of the surf art ideas too. Let's blend both for impact.",
+      "raw_text": "Thinking about environmental connection. Music fueling change, reminds me of the surf art ideas too. Let's blend both for impact.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Thinking about the environment and music sparking change reminds me of surf art. Let's mix them for impact.",
+      "dia_id": "D8:6"
+    },
+    {
+      "text": "That sounds like a perfect blend, Timothy! I've been writing lyrics about waves reflecting hope. Got plans to collaborate with Taylor soon?",
+      "raw_text": "That sounds like a perfect blend, Timothy! I've been writing lyrics about waves reflecting hope. Got plans to collaborate with Taylor soon?",
+      "speaker": "Jack",
+      "clean_text": "Sounds like a great mix, Tim! Been writing songs about waves and hope. Planning to work with Taylor soon?",
+      "dia_id": "D8:7"
+    },
+    {
+      "text": "Hoping Taylor and I can start collaborating soon! Her creativity blends perfectly with my surf-art ideas. Want to join?",
+      "raw_text": "Hoping Taylor and I can start collaborating soon! Her creativity blends perfectly with my surf-art ideas. Want to join?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Can't wait to team up with Taylor! Her creative vibe totally clicks with my surf-art ideas. You in?",
+      "dia_id": "D8:8"
+    },
+    {
+      "text": "Of course, count me in! I can connect with Taylor this week. Also, got inspired after the beach cleanup. [shares a photo of the ocean with surfers, taken during the recent beach cleanup]",
+      "raw_text": "Of course, count me in! I can connect with Taylor this week. Also, got inspired after the beach cleanup. [shares a photo of the ocean with surfers, taken during the recent beach cleanup]",
+      "speaker": "Jack",
+      "clean_text": "Sure thing! I'll reach out to Taylor this week. The beach cleanup really inspired me.",
+      "dia_id": "D8:9"
+    },
+    {
+      "text": "That sounds awesome, Jack! What inspired you most about the beach cleanup? Maybe we can echo its themes in our song.",
+      "raw_text": "That sounds awesome, Jack! What inspired you most about the beach cleanup? Maybe we can echo its themes in our song.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome, Jack! What inspired you most about the beach cleanup? Maybe we can use it in our song.",
+      "dia_id": "D8:10"
+    },
+    {
+      "text": "The beach cleanup's unity and collective effort moved me. It's a testament to community-driven change, perfect for a song verse.",
+      "raw_text": "The beach cleanup's unity and collective effort moved me. It's a testament to community-driven change, perfect for a song verse.",
+      "speaker": "Jack",
+      "clean_text": "Seeing everyone come together to clean the beach was inspiring. It would make a great song verse about community change.",
+      "dia_id": "D8:11"
+    },
+    {
+      "text": "Last week's music gathering had a similar vibe; everyone was so united! Can't wait to capture that spirit in our song.",
+      "raw_text": "Last week's music gathering had a similar vibe; everyone was so united! Can't wait to capture that spirit in our song.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Last week's music jam had that same vibe; everyone was so together! Can't wait to get that feeling in our song.",
+      "dia_id": "D8:12"
+    },
+    {
+      "text": "Remember that jam session we planned for the weekend after July 17th? Let’s bring that energy to the studio with our new project! [shares a photo of guitar and surfboard on sand from the jam session day]",
+      "raw_text": "Remember that jam session we planned for the weekend after July 17th? Let’s bring that energy to the studio with our new project! [shares a photo of guitar and surfboard on sand from the jam session day]",
+      "speaker": "Jack",
+      "clean_text": "Remember the jam session we talked about for the weekend after July 17th? Let's take that vibe to the studio for our new project!",
+      "dia_id": "D8:13"
+    },
+    {
+      "text": "Absolutely, man! That blue guitar looks killer! Are you thinking we'll come up with some new riffs or try to recreate some of our favorite jams? I remember you talked about bringing a playlist during the surf session in July. Maybe it's time to put those jams to great use in the studio for this new project we've been discussing. [END]",
+      "raw_text": "Absolutely, man! That blue guitar looks killer! Are you thinking we'll come up with some new riffs or try to recreate some of our favorite jams? I remember you talked about bringing a playlist during the surf session in July. Maybe it's time to put those jams to great use in the studio for this new project we've been discussing. [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Absolutely, man! That blue guitar looks killer! Are you thinking we'll come up with some new riffs or try to recreate some of our favorite jams? I remember you talked about bringing a playlist during the surf session in July. Maybe it's time to put those jams to great use in the studio for this new project we've been discussing. ",
+      "dia_id": "D8:14"
+    },
+    {
+      "text": "Yes! I’ve got some killer riffs inspired by those summer playlists. Let's infuse them into our eco-song and create something unique. How's next weekend for studio time with Taylor?",
+      "raw_text": "Yes! I’ve got some killer riffs inspired by those summer playlists. Let's infuse them into our eco-song and create something unique. How's next weekend for studio time with Taylor?",
+      "speaker": "Jack",
+      "clean_text": "I’ve got some awesome riffs from summer playlists. Let's mix them into our eco-song and make it cool. How about studio time with Taylor next weekend?",
+      "dia_id": "D8:15"
+    },
+    {
+      "text": "That sounds perfect! I'll check in with Taylor for collaboration next weekend. Excited to infuse those riffs into our eco-song! [END]",
+      "raw_text": "That sounds perfect! I'll check in with Taylor for collaboration next weekend. Excited to infuse those riffs into our eco-song! [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That sounds perfect! I'll check in with Taylor for collaboration next weekend. Excited to infuse those riffs into our eco-song! ",
+      "dia_id": "D8:16"
+    },
+    {
+      "text": "I'm sure Taylor will be thrilled! Joining her creative side will pump up our song. Let's lock in the weekend. Do you have any specific parts of our eco-music song set up to experiment with? Maybe Howard's vocals for a Kill Switch inspiration? ",
+      "raw_text": "I'm sure Taylor will be thrilled! Joining her creative side will pump up our song. Let's lock in the weekend. Do you have any specific parts of our eco-music song set up to experiment with? Maybe Howard's vocals for a Kill Switch inspiration? ",
+      "speaker": "Jack",
+      "clean_text": "Taylor's gonna be stoked! Her creative vibe will amp up our track. How about the weekend? Any ideas on parts to tweak, like Howard's vocals for a Kill Switch vibe?",
+      "dia_id": "D8:17"
+    },
+    {
+      "text": "Absolutely, let's channel Howard's intense, soulful vocals. The eco-message should ride that powerful wave of energy! When refining these parts, we can let the raw emotion from the surf inspire expression in riffs and chorus sections—as if Killswitch plotted this musical journey itself.",
+      "raw_text": "Absolutely, let's channel Howard's intense, soulful vocals. The eco-message should ride that powerful wave of energy! When refining these parts, we can let the raw emotion from the surf inspire expression in riffs and chorus sections—as if Killswitch plotted this musical journey itself.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sure, let's focus on Howard's strong, soulful voice. We'll use that energy for the eco-message! When we're tweaking parts, let the raw feeling from the surf guide us in riffs and chorus, just like Killswitch would.",
+      "dia_id": "D8:18"
+    },
+    {
+      "text": "Epic idea, Timothy! Surf energy mixed with Howard-like intensity sounds spot-on. We'll create something transformative. And BTW, who's your go-to surf partner lately? [END]",
+      "raw_text": "Epic idea, Timothy! Surf energy mixed with Howard-like intensity sounds spot-on. We'll create something transformative. And BTW, who's your go-to surf partner lately? [END]",
+      "speaker": "Jack",
+      "clean_text": "Epic idea, Timothy! Surf energy mixed with Howard-like intensity sounds spot-on. We'll create something transformative. And BTW, who's your go-to surf partner lately? ",
+      "dia_id": "D8:19"
+    }
+  ],
+  "session_9": [
+    {
+      "text": "Hey Jack! I enrolled in a guitar workshop last week, it's already been an amazing experience. [shares a photo of the guitar workshop group with guitars held proudly]",
+      "raw_text": "Hey Jack! I enrolled in a guitar workshop last week, it's already been an amazing experience. [shares a photo of the guitar workshop group with guitars held proudly]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! I joined a guitar workshop last week, and it's been awesome so far.",
+      "dia_id": "D9:1"
+    },
+    {
+      "text": "That sounds amazing, man! I created a music video for our ocean song last week. [shares a photo from the beach cleanup with lyrics visible on screen] How's the guitar workshop going?",
+      "raw_text": "That sounds amazing, man! I created a music video for our ocean song last week. [shares a photo from the beach cleanup with lyrics visible on screen] How's the guitar workshop going?",
+      "speaker": "Jack",
+      "clean_text": "That's awesome! I made a music video for our ocean song last week. How's the guitar workshop going?",
+      "dia_id": "D9:2"
+    },
+    {
+      "text": "The guitar workshop is going great—learning some killer riffs from Avenged Sevenfold! That sunset photo is epic, Jack! The ocean definitely adds a special vibe to your music. Have you had any new inspirations from the waves lately?",
+      "raw_text": "The guitar workshop is going great—learning some killer riffs from Avenged Sevenfold! That sunset photo is epic, Jack! The ocean definitely adds a special vibe to your music. Have you had any new inspirations from the waves lately?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "The guitar workshop's awesome—learning cool riffs from Avenged Sevenfold! That sunset pic is rad, Jack! The ocean totally adds a cool vibe to your music. Got any new ideas from the waves lately?",
+      "dia_id": "D9:3"
+    },
+    {
+      "text": "Absolutely! I discovered a killer band with a similar vibe to Kill Switch last Friday. [shares a photo of vinyl records including Kill Switch's album alongside the new find] Still obsessing over how their energy might inspire our songwriting.",
+      "raw_text": "Absolutely! I discovered a killer band with a similar vibe to Kill Switch last Friday. [shares a photo of vinyl records including Kill Switch's album alongside the new find] Still obsessing over how their energy might inspire our songwriting.",
+      "speaker": "Jack",
+      "clean_text": "Totally! Found an awesome band like Kill Switch last Friday. Can't stop thinking about how their vibe could spark our songwriting.",
+      "dia_id": "D9:4"
+    },
+    {
+      "text": "That sounds awesome, Jack! What’s the name of the band, and how would you describe their vibe? I'm always on the lookout for new music to jam to, especially if it can add some spark to our playlist! Do you think it could mesh well with Avenged Sevenfold's style?",
+      "raw_text": "That sounds awesome, Jack! What’s the name of the band, and how would you describe their vibe? I'm always on the lookout for new music to jam to, especially if it can add some spark to our playlist! Do you think it could mesh well with Avenged Sevenfold's style?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That sounds cool, Jack! What's the band's name and vibe? I'm always up for new tunes, especially if they'll spice up our playlist! Do you think they'd fit with Avenged Sevenfold's style?",
+      "dia_id": "D9:5"
+    },
+    {
+      "text": "Last Friday, I discovered 'Reverb Echo' — gritty yet melodic, reminiscent of Kill Switch. Perfect for meshing with Avenged's energy. [shares a photo of the band's album cover]",
+      "raw_text": "Last Friday, I discovered 'Reverb Echo' — gritty yet melodic, reminiscent of Kill Switch. Perfect for meshing with Avenged's energy. [shares a photo of the band's album cover]",
+      "speaker": "Jack",
+      "clean_text": "Last Friday, I found 'Reverb Echo'—it's gritty and melodic, kind of like Kill Switch. Great match for Avenged's vibe.",
+      "dia_id": "D9:6"
+    },
+    {
+      "text": "That sounds awesome, Jack! I love discovering new bands with a similar vibe to Avenged Sevenfold. Do you have any other recommendations from 'Reverb Echo' that I should check out?",
+      "raw_text": "That sounds awesome, Jack! I love discovering new bands with a similar vibe to Avenged Sevenfold. Do you have any other recommendations from 'Reverb Echo' that I should check out?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Sounds cool, Jack! I like finding bands like Avenged Sevenfold. Got other 'Reverb Echo' suggestions?",
+      "dia_id": "D9:7"
+    },
+    {
+      "text": "Have a blast at the workshop! Let's mirror 'Reverb Echo's edginess in one of our Gan's riffs. Exciting, right?",
+      "raw_text": "Have a blast at the workshop! Let's mirror 'Reverb Echo's edginess in one of our Gan's riffs. Exciting, right?",
+      "speaker": "Jack",
+      "clean_text": "Enjoy the workshop! Let's copy Reverb Echo's cool vibe in one of our riffs. Pretty exciting, huh?",
+      "dia_id": "D9:8"
+    },
+    {
+      "text": "Let's do it! Sounds exciting to mix their gritty vibe. Inspired me last week with fan-made Avenged music video—could blend styles.",
+      "raw_text": "Let's do it! Sounds exciting to mix their gritty vibe. Inspired me last week with fan-made Avenged music video—could blend styles.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Let's go for it! Mixing their gritty vibe sounds fun. I got inspired by a fan-made Avenged music video last week, so maybe we can blend styles.",
+      "dia_id": "D9:9"
+    },
+    {
+      "text": "Definitely! Let's experiment with these sounds next month. By the way, which Avenged video inspired you? Sounds intriguing.",
+      "raw_text": "Definitely! Let's experiment with these sounds next month. By the way, which Avenged video inspired you? Sounds intriguing.",
+      "speaker": "Jack",
+      "clean_text": "Sure! Let's try out those sounds next month. Which Avenged video got you hooked?",
+      "dia_id": "D9:10"
+    },
+    {
+      "text": "That's great, Jack! I collaborated with friends to create a fan-made music video for \"Bat Country.\" It rekindled my love for blending visual excitement with music. Let’s get inspired by that energy next month![shares a photo of an Avenged Sevenfold poster with Tim holding a vintage camera]",
+      "raw_text": "That's great, Jack! I collaborated with friends to create a fan-made music video for \"Bat Country.\" It rekindled my love for blending visual excitement with music. Let’s get inspired by that energy next month![shares a photo of an Avenged Sevenfold poster with Tim holding a vintage camera]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Awesome, Jack! I teamed up with some buddies to make a \"Bat Country\" fan music video. It got me pumped to mix cool visuals with tunes again. Let's vibe off that next month!",
+      "dia_id": "D9:11"
+    },
+    {
+      "text": "We'll definitely incorporate your creative touches! Your \"Bat Country\" vibe has me pumped for our project merging styles. I can bring surf visuals.",
+      "raw_text": "We'll definitely incorporate your creative touches! Your \"Bat Country\" vibe has me pumped for our project merging styles. I can bring surf visuals.",
+      "speaker": "Jack",
+      "clean_text": "Love your \"Bat Country\" vibe for our project! Can't wait to mix styles, and I'll add some surf visuals.",
+      "dia_id": "D9:12"
+    },
+    {
+      "text": "Planning to integrate surf visuals sounds amazing! Living here fuels creativity—surfboard fusion completes the picture effortlessly. 🏄‍♂️🎶 Ready to create echo vibes together? [END]",
+      "raw_text": "Planning to integrate surf visuals sounds amazing! Living here fuels creativity—surfboard fusion completes the picture effortlessly. 🏄‍♂️🎶 Ready to create echo vibes together? [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Planning to integrate surf visuals sounds amazing! Living here fuels creativity—surfboard fusion completes the picture effortlessly. 🏄‍♂️🎶 Ready to create echo vibes together? ",
+      "dia_id": "D9:13"
+    },
+    {
+      "text": "Let's weave those echoing waves into your project and our music! Remember our lively jam from July? The vibes have only strengthened. Looking forward to when we capture that again next month!🌊[shares a photo of our July jam session guitar 'napes peeking out of the trunk of a classic VW bus. lt's labeled 'Call Music Journey!']",
+      "raw_text": "Let's weave those echoing waves into your project and our music! Remember our lively jam from July? The vibes have only strengthened. Looking forward to when we capture that again next month!🌊[shares a photo of our July jam session guitar 'napes peeking out of the trunk of a classic VW bus. lt's labeled 'Call Music Journey!']",
+      "speaker": "Jack",
+      "clean_text": "Let's bring those cool wave sounds into your project and our music! Remember our awesome jam in July? The vibes are even stronger now. Can't wait to do it again next month! 🌊",
+      "dia_id": "D9:14"
+    },
+    {
+      "text": "Sounds like it's going to be another epic jam session, Jack! 🎸🌊 Is the little girl in your photo a family member or someone special? The picture has such a heartwarming vibe!",
+      "raw_text": "Sounds like it's going to be another epic jam session, Jack! 🎸🌊 Is the little girl in your photo a family member or someone special? The picture has such a heartwarming vibe!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Looks like another awesome jam, Jack! 🎸🌊 Is the girl in your photo family or someone close? It's such a sweet pic!",
+      "dia_id": "D9:15"
+    },
+    {
+      "text": "When I was ten, that's my cousin Leah. Remembering days of innocence and joy. 🤘How about your childhood memories, Timothy? [shares an old photo of a smiling little girl holding a flag and wearing a dress]",
+      "raw_text": "When I was ten, that's my cousin Leah. Remembering days of innocence and joy. 🤘How about your childhood memories, Timothy? [shares an old photo of a smiling little girl holding a flag and wearing a dress]",
+      "speaker": "Jack",
+      "clean_text": "When I was ten, my cousin Leah and I had the best times. What about your childhood, Timothy? 🌟",
+      "dia_id": "D9:16"
+    },
+    {
+      "text": "Those sound like such great memories, Jack! 🌊 When I was a kid, my younger brother and I used to spend summer afternoons pretending we were sports commentators at the ballpark we set up in our backyard. It was endless fun! Do you still keep in touch with Leah?",
+      "raw_text": "Those sound like such great memories, Jack! 🌊 When I was a kid, my younger brother and I used to spend summer afternoons pretending we were sports commentators at the ballpark we set up in our backyard. It was endless fun! Do you still keep in touch with Leah?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome, Jack! 🌊 My brother and I used to pretend we were sports commentators in our backyard during summer. Good times! Do you still talk to Leah?",
+      "dia_id": "D9:17"
+    },
+    {
+      "text": "Oh, definitely. Leah and I chat often about beach memories and music concerts. Got any recent backyard chats? 🎤[END]",
+      "raw_text": "Oh, definitely. Leah and I chat often about beach memories and music concerts. Got any recent backyard chats? 🎤[END]",
+      "speaker": "Jack",
+      "clean_text": "Oh, definitely. Leah and I chat often about beach memories and music concerts. Got any recent backyard chats? 🎤",
+      "dia_id": "D9:18"
+    }
+  ],
+  "session_10": [
+    {
+      "text": "Hey Timothy! Got the community award last Monday for my conservation song. Decibels of pride surged through me that day.",
+      "raw_text": "Hey Timothy! Got the community award last Monday for my conservation song. Decibels of pride surged through me that day.",
+      "speaker": "Jack",
+      "clean_text": "Hey Timothy! I won an award for my conservation song last Monday. I was really proud.",
+      "dia_id": "D10:1"
+    },
+    {
+      "text": "Congrats, Jack! That's awesome news. Checking it reminds me, my fan-made Avenged Sevenfold video grabbed a local radio station's attention—I've got an interview soon!",
+      "raw_text": "Congrats, Jack! That's awesome news. Checking it reminds me, my fan-made Avenged Sevenfold video grabbed a local radio station's attention—I've got an interview soon!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Congrats, Jack! That's amazing news. Speaking of which, my Avenged Sevenfold fan video caught a local radio station's eye—I have an interview coming up soon!",
+      "dia_id": "D10:2"
+    },
+    {
+      "text": "That's fantastic! Can you tell me about the fan video and your passion for the band? I'm so intrigued.",
+      "raw_text": "That's fantastic! Can you tell me about the fan video and your passion for the band? I'm so intrigued.",
+      "speaker": "Jack",
+      "clean_text": "That's awesome! Can you tell me about the fan video and why you love the band? I'm super curious.",
+      "dia_id": "D10:3"
+    },
+    {
+      "text": "Sure, Jack! I love Avenged Sevenfold's intense energy, captivating riffs, and lyrical depth. Plus, my fan video has a unique combo of narrative and unique artwork by our friends. Perhaps I'll share a pic of a piece really soon! When's your next conservation project?",
+      "raw_text": "Sure, Jack! I love Avenged Sevenfold's intense energy, captivating riffs, and lyrical depth. Plus, my fan video has a unique combo of narrative and unique artwork by our friends. Perhaps I'll share a pic of a piece really soon! When's your next conservation project?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! I'm really into Avenged Sevenfold, their music's awesome. My fan video has cool, unique art and a story too. I might post a pic soon! When's your next conservation gig?",
+      "dia_id": "D10:4"
+    },
+    {
+      "text": "\"That's incredible, Tim! The next conservation gig is next month, promoting through another video project too. How are you preparing for the interview? ",
+      "raw_text": "\"That's incredible, Tim! The next conservation gig is next month, promoting through another video project too. How are you preparing for the interview? ",
+      "speaker": "Jack",
+      "clean_text": "\"Wow, Tim! The next conservation event is next month and they're doing another video project for it. How are you getting ready for the interview?\"",
+      "dia_id": "D10:5"
+    },
+    {
+      "text": "I'm practicing with my guitar daily, focusing on improved commentary. I filmed a vlog about my workshop experience.",
+      "raw_text": "I'm practicing with my guitar daily, focusing on improved commentary. I filmed a vlog about my workshop experience.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm jamming on my guitar every day and getting better at explaining stuff. Just made a vlog about my workshop.",
+      "dia_id": "D10:6"
+    },
+    {
+      "text": "That's fantastic, Tim! I'd love to see your vlog. Here's a pic from the award ceremony. [shares photo of Jack holding the award with a backdrop of ocean waves]. Seeing myself as a part of conservation pushes me further; who knew it could be so rewarding? Reflecting nature's beat through music keeps me inspired, how's your guitar journey shaping your perspective?",
+      "raw_text": "That's fantastic, Tim! I'd love to see your vlog. Here's a pic from the award ceremony. [shares photo of Jack holding the award with a backdrop of ocean waves]. Seeing myself as a part of conservation pushes me further; who knew it could be so rewarding? Reflecting nature's beat through music keeps me inspired, how's your guitar journey shaping your perspective?",
+      "speaker": "Jack",
+      "clean_text": "That's awesome, Tim! I'd love to check out your vlog. Here's a photo from the award ceremony. Being involved in conservation is more rewarding than I expected. Playing music inspired by nature keeps me going. How's playing guitar changing your view on things?",
+      "dia_id": "D10:7"
+    },
+    {
+      "text": "Playing guitar makes me appreciate music's deeper emotions more. I'm now linking creativity with my surf-art discussions. Here's my guitar session snap!",
+      "raw_text": "Playing guitar makes me appreciate music's deeper emotions more. I'm now linking creativity with my surf-art discussions. Here's my guitar session snap!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Guitar helps me feel music's emotions. Now I mix it with my surf-art chats. Check out my guitar pic!",
+      "dia_id": "D10:8"
+    },
+    {
+      "text": "On guitar, I channel the ocean's ebb and flow into melodies. Surf-art synergy felt last Friday during a practice session.",
+      "raw_text": "On guitar, I channel the ocean's ebb and flow into melodies. Surf-art synergy felt last Friday during a practice session.",
+      "speaker": "Jack",
+      "clean_text": "I turned ocean waves into guitar tunes during band practice last Friday.",
+      "dia_id": "D10:9"
+    },
+    {
+      "text": "That's amazing, Jack! I feel ocean vibes blend beautifully with guitar strums. [shares a scenic photo of ocean waves crashing along a beach with my guitar at the shoreline.] How's that next conservation project shaping up for the event next month?",
+      "raw_text": "That's amazing, Jack! I feel ocean vibes blend beautifully with guitar strums. [shares a scenic photo of ocean waves crashing along a beach with my guitar at the shoreline.] How's that next conservation project shaping up for the event next month?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, Jack! The ocean vibes and guitar sounds go so well together! How's the new conservation project coming for next month's event?",
+      "dia_id": "D10:10"
+    },
+    {
+      "text": "\"When I heard the waves while strumming, it felt pure and inspiring. Next month, we'll use my award-winner song's video and focus even more on raising awareness and preserving our natural beauty. Your sunlight dappled guitar pic speaks volumes. Are there new art projects connected to your music coming along?\"",
+      "raw_text": "\"When I heard the waves while strumming, it felt pure and inspiring. Next month, we'll use my award-winner song's video and focus even more on raising awareness and preserving our natural beauty. Your sunlight dappled guitar pic speaks volumes. Are there new art projects connected to your music coming along?\"",
+      "speaker": "Jack",
+      "clean_text": "Playing music by the ocean was amazing. Next month, we'll use my hit song's video to boost attention on saving nature. Your sunny guitar shot says a lot. Got any new music and art projects in the works?",
+      "dia_id": "D10:11"
+    },
+    {
+      "text": "Recently, I've been blending guitar practice with song ideas inspired by last Friday's beach visit. Thinking art for next month's sea event.",
+      "raw_text": "Recently, I've been blending guitar practice with song ideas inspired by last Friday's beach visit. Thinking art for next month's sea event.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I've been mixing guitar practice with some song ideas from last Friday's beach trip. Planning some stuff for next month's sea event.",
+      "dia_id": "D10:12"
+    },
+    {
+      "text": "That's fantastic, Tim! Excited to see what you create. Bridge art and ocean together if you can. Share a sneak peek soon!",
+      "raw_text": "That's fantastic, Tim! Excited to see what you create. Bridge art and ocean together if you can. Share a sneak peek soon!",
+      "speaker": "Jack",
+      "clean_text": "Awesome, Tim! Can't wait to see what you come up with. Try mixing art and ocean. Send a preview soon!",
+      "dia_id": "D10:13"
+    },
+    {
+      "text": "Had the idea to incorporate seashell sounds with acoustic guitar strumming for next month's project. Excited to share snippets soon!",
+      "raw_text": "Had the idea to incorporate seashell sounds with acoustic guitar strumming for next month's project. Excited to share snippets soon!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Thinking about adding seashell sounds to acoustic guitar for my next project. Can't wait to share some clips soon!",
+      "dia_id": "D10:14"
+    },
+    {
+      "text": "Hey Tim! Seashell sounds and guitar together would be magical. Here's my latest beach session photo. Love to see your clips. How's planning going? [shares a photo of Jack sitting on the beach, holding a guitar, with the ocean in the background]",
+      "raw_text": "Hey Tim! Seashell sounds and guitar together would be magical. Here's my latest beach session photo. Love to see your clips. How's planning going? [shares a photo of Jack sitting on the beach, holding a guitar, with the ocean in the background]",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim! Seashells and guitar are awesome together. Check out my latest beach pic. Would love to see your clips. How's the planning?",
+      "dia_id": "D10:15"
+    },
+    {
+      "text": "Last night's Giants game was intense! Planning for our next project is challenging but fun. Any inspiring moments lately?[shares a pic of Giants cap and guitar]",
+      "raw_text": "Last night's Giants game was intense! Planning for our next project is challenging but fun. Any inspiring moments lately?[shares a pic of Giants cap and guitar]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Last night's Giants game was wild! Working on our next project is tough but exciting. Had any cool moments lately?",
+      "dia_id": "D10:16"
+    },
+    {
+      "text": "\"That cap looks awesome, Timothy! I caught some highlights from the game—what a finish! As for cool moments, I hit some epic waves yesterday, which was a blast. Any plans for the weekend?\"",
+      "raw_text": "\"That cap looks awesome, Timothy! I caught some highlights from the game—what a finish! As for cool moments, I hit some epic waves yesterday, which was a blast. Any plans for the weekend?\"",
+      "speaker": "Jack",
+      "clean_text": "\"Hey Timothy, love the cap! Saw some game highlights—crazy ending! I rode some awesome waves yesterday, it was so fun. Got any weekend plans?\"",
+      "dia_id": "D10:17"
+    },
+    {
+      "text": "I plan to relax, work on my music, and watch old South Park episodes with snacks. Got any plans for the week?",
+      "raw_text": "I plan to relax, work on my music, and watch old South Park episodes with snacks. Got any plans for the week?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm gonna chill, make some music, and binge South Park with snacks. What about you?",
+      "dia_id": "D10:18"
+    },
+    {
+      "text": "My weekend sounds like yours—relaxing with music and South Park snacks. Check this beach pic; wow, waves were perfect! ",
+      "raw_text": "My weekend sounds like yours—relaxing with music and South Park snacks. Check this beach pic; wow, waves were perfect! ",
+      "speaker": "Jack",
+      "clean_text": "My weekend was chill like yours—listening to music and munching on snacks watching South Park. Look at this beach pic; the waves were amazing!",
+      "dia_id": "D10:19"
+    },
+    {
+      "text": "Wow, the waves look fantastic! I'm feeling refreshed after my vlog about guitar workshops got positive feedback. Do you surf often? [shares a photo of signaling a thumbs up on the screen, guitar bearing the Avenged Sevenfold logo in the background]",
+      "raw_text": "Wow, the waves look fantastic! I'm feeling refreshed after my vlog about guitar workshops got positive feedback. Do you surf often? [shares a photo of signaling a thumbs up on the screen, guitar bearing the Avenged Sevenfold logo in the background]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, those waves look amazing! I'm stoked my guitar workshop vlog got good feedback. Do you hit the surf often?",
+      "dia_id": "D10:20"
+    }
+  ],
+  "session_11": [
+    {
+      "text": "Last Sunday, I felt so inspired at the beach recording waves for our eco song video. What's your project status?",
+      "raw_text": "Last Sunday, I felt so inspired at the beach recording waves for our eco song video. What's your project status?",
+      "speaker": "Jack",
+      "clean_text": "Last Sunday, I had a blast at the beach recording waves for our eco song video. How's your project going?",
+      "dia_id": "D11:1"
+    },
+    {
+      "text": "Creating the Avenged Sevenfold fan-made music video was thrilling, especially as it got me a radio interview! [shares a photo of the fan event, featuring friends and Timothy with Avenged Sevenfold merchandise]",
+      "raw_text": "Creating the Avenged Sevenfold fan-made music video was thrilling, especially as it got me a radio interview! [shares a photo of the fan event, featuring friends and Timothy with Avenged Sevenfold merchandise]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Making the Avenged Sevenfold fan music video was awesome, especially since it scored me a radio interview!",
+      "dia_id": "D11:2"
+    },
+    {
+      "text": "That’s amazing, Timothy! Congrats! What inspired you for the music video creation and how has it led you here?",
+      "raw_text": "That’s amazing, Timothy! Congrats! What inspired you for the music video creation and how has it led you here?",
+      "speaker": "Jack",
+      "clean_text": "Wow, Timothy, that's awesome! What made you come up with the idea for the music video, and how did you end up here?",
+      "dia_id": "D11:3"
+    },
+    {
+      "text": "Recently, I organized a get-together screening the video. It was fantastic seeing everyone's excitement and support!",
+      "raw_text": "Recently, I organized a get-together screening the video. It was fantastic seeing everyone's excitement and support!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I recently set up a video hangout, and it was awesome seeing everyone pumped and on board!",
+      "dia_id": "D11:4"
+    },
+    {
+      "text": "That sounds like such a fun time! Let's chat more about the video hangout. Can you send some clips?",
+      "raw_text": "That sounds like such a fun time! Let's chat more about the video hangout. Can you send some clips?",
+      "speaker": "Jack",
+      "clean_text": "Sounds fun! Let's talk about the video hangout. Can you send some clips?",
+      "dia_id": "D11:5"
+    },
+    {
+      "text": "Creating the video hangout was about sharing Avenged Sevenfold's impact on me. Here's a clip from the night! [shares a clip of enthusiastic reactions during Avenged Sevenfold fan-made video screening].",
+      "raw_text": "Creating the video hangout was about sharing Avenged Sevenfold's impact on me. Here's a clip from the night! [shares a clip of enthusiastic reactions during Avenged Sevenfold fan-made video screening].",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I made a video hangout to show how Avenged Sevenfold has influenced me. Check out this clip from the night!",
+      "dia_id": "D11:6"
+    },
+    {
+      "text": "It looks like quite the gathering, Timothy! That's awesome, Timothy! How did Avenged Sevenfold first become such a big influence for you?",
+      "raw_text": "It looks like quite the gathering, Timothy! That's awesome, Timothy! How did Avenged Sevenfold first become such a big influence for you?",
+      "speaker": "Jack",
+      "clean_text": "Wow, that's a big group, Tim! How did Avenged Sevenfold first get you hooked?",
+      "dia_id": "D11:7"
+    },
+    {
+      "text": "Their live energy got me hooked. Remembering the concert on 17th July still gives me chills. Got any new projects?",
+      "raw_text": "Their live energy got me hooked. Remembering the concert on 17th July still gives me chills. Got any new projects?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "The band's energy totally amazed me. That July concert was unforgettable. Got any new stuff coming up?",
+      "dia_id": "D11:8"
+    },
+    {
+      "text": "Absolutely, Timothy! Inspired by my wave recordings, I'm planning a creative music project that integrates them with acoustic tracks next month. What are your thoughts?",
+      "raw_text": "Absolutely, Timothy! Inspired by my wave recordings, I'm planning a creative music project that integrates them with acoustic tracks next month. What are your thoughts?",
+      "speaker": "Jack",
+      "clean_text": "Sure thing, Timothy! I'm thinking of mixing my wave recordings with acoustic tunes for a music project next month. What do you think?",
+      "dia_id": "D11:9"
+    },
+    {
+      "text": "That sounds incredible, Jack! Seashell guitar sounds tie perfectly with wave recordings. Maybe we should collab on that project!",
+      "raw_text": "That sounds incredible, Jack! Seashell guitar sounds tie perfectly with wave recordings. Maybe we should collab on that project!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, Jack! Seashell guitar sound and wave recordings go great together. Let's team up on it!",
+      "dia_id": "D11:10"
+    },
+    {
+      "text": "Awesome idea, Timothy! Have you set a date for your concert or recordings? I love seeing our work come to life!",
+      "raw_text": "Awesome idea, Timothy! Have you set a date for your concert or recordings? I love seeing our work come to life!",
+      "speaker": "Jack",
+      "clean_text": "Great idea, Tim! Have you picked a date for the concert or recording yet? Can't wait to see it happen!",
+      "dia_id": "D11:11"
+    },
+    {
+      "text": "We'll aim for early next month. My diary notes vibe on the 7th as a potential date. Want to join then?",
+      "raw_text": "We'll aim for early next month. My diary notes vibe on the 7th as a potential date. Want to join then?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Let's shoot for early next month. How about the 7th? Want to join then?",
+      "dia_id": "D11:12"
+    },
+    {
+      "text": "That's perfect timing with the concert! I’d love to join. By the way, have you mapped out the studio times yet?",
+      "raw_text": "That's perfect timing with the concert! I’d love to join. By the way, have you mapped out the studio times yet?",
+      "speaker": "Jack",
+      "clean_text": "Perfect timing for the concert! I'd love to come. Have you set up the studio times yet?",
+      "dia_id": "D11:13"
+    },
+    {
+      "text": "I've reserved studio time for recording tech, should be final soon. Any tracks you'd like to highlight?",
+      "raw_text": "I've reserved studio time for recording tech, should be final soon. Any tracks you'd like to highlight?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Got studio time booked for recording tech, almost done. Any tracks you want to spotlight?",
+      "dia_id": "D11:14"
+    },
+    {
+      "text": "I'd love to focus on \"Tide Turn\" and bring in those seashell waves. Think this combination could create some real magic.",
+      "raw_text": "I'd love to focus on \"Tide Turn\" and bring in those seashell waves. Think this combination could create some real magic.",
+      "speaker": "Jack",
+      "clean_text": "I really want to work on \"Tide Turn\" and add those seashell waves—I think it could really be awesome.",
+      "dia_id": "D11:15"
+    },
+    {
+      "text": "Let's nail \"Tide Turn\" with those sounds! I just launched a YouTube channel. Think it'll enhance our projects?",
+      "raw_text": "Let's nail \"Tide Turn\" with those sounds! I just launched a YouTube channel. Think it'll enhance our projects?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Let's rock \"Tide Turn\" with those sounds! I just started a YouTube channel. Think it'll boost our stuff?",
+      "dia_id": "D11:16"
+    },
+    {
+      "text": "It totally will, Timothy! Let’s brainstorm video ideas. Our concert last Friday gave me inspiration for unique visuals. Always love your creativity.",
+      "raw_text": "It totally will, Timothy! Let’s brainstorm video ideas. Our concert last Friday gave me inspiration for unique visuals. Always love your creativity.",
+      "speaker": "Jack",
+      "clean_text": "For sure, Tim! Let's come up with some video ideas. Last Friday's concert got me thinking about cool visuals. Your creativity is awesome!",
+      "dia_id": "D11:17"
+    },
+    {
+      "text": "Thanks, Jack! Collaborating on bold visuals for 'Tide Turn' could really enhance our impact together. Have you sketched any ideas?",
+      "raw_text": "Thanks, Jack! Collaborating on bold visuals for 'Tide Turn' could really enhance our impact together. Have you sketched any ideas?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Thanks, Jack! Teaming up on some cool visuals for 'Tide Turn' could really make a difference. Got any sketches?",
+      "dia_id": "D11:18"
+    },
+    {
+      "text": "Last week's beach visit inspired a few sketches blending surf art with tides. Want to check them out? ",
+      "raw_text": "Last week's beach visit inspired a few sketches blending surf art with tides. Want to check them out? ",
+      "speaker": "Jack",
+      "clean_text": "Last week's beach trip sparked some surf art sketches with tides. Wanna take a look?",
+      "dia_id": "D11:19"
+    },
+    {
+      "text": "I'd love to see them! Drawing always sparks my creativity. Got photos to share?",
+      "raw_text": "I'd love to see them! Drawing always sparks my creativity. Got photos to share?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I’d love to check them out! Drawing gets my creativity going. Do you have any pics?",
+      "dia_id": "D11:20"
+    }
+  ],
+  "session_12": [
+    {
+      "text": "Hey Timothy, I've turned our ocean conservation song into a professional recording with a local producer on the 25th. ",
+      "raw_text": "Hey Timothy, I've turned our ocean conservation song into a professional recording with a local producer on the 25th. ",
+      "speaker": "Jack",
+      "clean_text": "Hey Timothy, I got our ocean song recorded with a local producer on the 25th.",
+      "dia_id": "D12:1"
+    },
+    {
+      "text": "That's fantastic, Jack! On the same day, I got offered to write a South Park blog post. Excited but a bit nervous. Do you want to see my latest sketches?",
+      "raw_text": "That's fantastic, Jack! On the same day, I got offered to write a South Park blog post. Excited but a bit nervous. Do you want to see my latest sketches?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's awesome, Jack! I got invited to write a South Park blog post on the same day. I'm pumped but kinda nervous. Want to check out my latest sketches?",
+      "dia_id": "D12:2"
+    },
+    {
+      "text": "Your sketch invited email came just the day after I received that award! Let's dive into your sketches now.",
+      "raw_text": "Your sketch invited email came just the day after I received that award! Let's dive into your sketches now.",
+      "speaker": "Jack",
+      "clean_text": "Crazy timing! I got your sketches right after getting that award. Let’s check them out now!",
+      "dia_id": "D12:3"
+    },
+    {
+      "text": "Honestly, congrats on the award, Jack! Let's swap. *nods* Here are the sketches [Andy, a raccoon mascot and a fierce basketball battle between him and lovable zombies. I did a walkthrough for quick runs. Skipped. One Goodman Mall bear \\ postuosious hserv safnd \\ mesaθος lo. Unfortunately Madhsทqueered dos igual disper∫ing.]* I'm equally excited to explore both our pieces of creativity!",
+      "raw_text": "Honestly, congrats on the award, Jack! Let's swap. *nods* Here are the sketches [Andy, a raccoon mascot and a fierce basketball battle between him and lovable zombies. I did a walkthrough for quick runs. Skipped. One Goodman Mall bear \\ postuosious hserv safnd \\ mesaθος lo. Unfortunately Madhsทqueered dos igual disper∫ing.]* I'm equally excited to explore both our pieces of creativity!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Congrats on the award, Jack! Let's trade sketches. Can't wait to dive into each other's work!",
+      "dia_id": "D12:4"
+    },
+    {
+      "text": "I feel extremely grateful for the award, Timothy. It's reaffirming my passion for ocean conservation. How did the South Park blog post develop your writing skills?",
+      "raw_text": "I feel extremely grateful for the award, Timothy. It's reaffirming my passion for ocean conservation. How did the South Park blog post develop your writing skills?",
+      "speaker": "Jack",
+      "clean_text": "Thanks a lot for the award, Timothy. It really fires up my love for saving the oceans. How did writing that South Park blog post help you get better at writing?",
+      "dia_id": "D12:5"
+    },
+    {
+      "text": "Writing the blog post boosted my confidence after the concert review. Emotions flowed freely. [Share a notebook photo where I've jotted ideas for blog and music]",
+      "raw_text": "Writing the blog post boosted my confidence after the concert review. Emotions flowed freely. [Share a notebook photo where I've jotted ideas for blog and music]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Writing the blog post after the concert review totally boosted my confidence. I just let my emotions out.",
+      "dia_id": "D12:6"
+    },
+    {
+      "text": "That's awesome, Timothy! How was the concert? Did Avenged Sevenfold play any of your favorite songs? Your book reminds me to add musical notes to our upcycled tunes!",
+      "raw_text": "That's awesome, Timothy! How was the concert? Did Avenged Sevenfold play any of your favorite songs? Your book reminds me to add musical notes to our upcycled tunes!",
+      "speaker": "Jack",
+      "clean_text": "That's awesome, Tim! How was the concert? Did Avenged Sevenfold play any of your favorite songs? Your book reminds me to add musical notes to our upcycled tunes!",
+      "dia_id": "D12:7"
+    },
+    {
+      "text": "The concert was legendary; they played 'Hail to the King,' my favorite! Inspiring, like adding emotions to our projects.[shares a photo of Avenged Sevenfold's concert]",
+      "raw_text": "The concert was legendary; they played 'Hail to the King,' my favorite! Inspiring, like adding emotions to our projects.[shares a photo of Avenged Sevenfold's concert]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "The concert was awesome; they played 'Hail to the King,' my fave! Totally inspiring for our work.",
+      "dia_id": "D12:8"
+    },
+    {
+      "text": "That's awesome, Timothy! I love 'Hail to the King' too. Did they play any other of your favorite tracks from Avenged Sevenfold?",
+      "raw_text": "That's awesome, Timothy! I love 'Hail to the King' too. Did they play any other of your favorite tracks from Avenged Sevenfold?",
+      "speaker": "Jack",
+      "clean_text": "That's so cool, Timothy! I love 'Hail to the King' too. Did they play any other of your favorite Avenged Sevenfold songs?",
+      "dia_id": "D12:9"
+    },
+    {
+      "text": "They also played \"Nightmare\"! It was electrifying. The crowd went wild. Let's use that energy for our project! [shares a photo of the concert stage, bathed in red lights during 'Nightmare']",
+      "raw_text": "They also played \"Nightmare\"! It was electrifying. The crowd went wild. Let's use that energy for our project! [shares a photo of the concert stage, bathed in red lights during 'Nightmare']",
+      "speaker": "Timothy Johnson",
+      "clean_text": "They played \"Nightmare\"! It was awesome. The crowd loved it. Let's use that energy for our project!",
+      "dia_id": "D12:10"
+    },
+    {
+      "text": "The crowd energy from 'Nightmare' is infectious! We can blend that vibe with ocean sounds for an explosive track.[shares a photo of studio headphones perched atop a surfboard]",
+      "raw_text": "The crowd energy from 'Nightmare' is infectious! We can blend that vibe with ocean sounds for an explosive track.[shares a photo of studio headphones perched atop a surfboard]",
+      "speaker": "Jack",
+      "clean_text": "The crowd vibes from 'Nightmare' are awesome! Mix that with ocean sounds and the track will be epic.",
+      "dia_id": "D12:11"
+    },
+    {
+      "text": "Wow, that sounds like an amazing idea! Are you thinking of creating a mix with those sounds, or just imagining how it would be? By the way, I love the photo—are they recording something special?",
+      "raw_text": "Wow, that sounds like an amazing idea! Are you thinking of creating a mix with those sounds, or just imagining how it would be? By the way, I love the photo—are they recording something special?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's a cool idea! Are you gonna mix those sounds or just picture it? Love the photo—are they recording something cool?",
+      "dia_id": "D12:12"
+    },
+    {
+      "text": "We used that studio setup to finalize vocals for the ocean track. Felt surreal capturing every note![shares a photo of sandy shorelines sprinkled with seashells]",
+      "raw_text": "We used that studio setup to finalize vocals for the ocean track. Felt surreal capturing every note![shares a photo of sandy shorelines sprinkled with seashells]",
+      "speaker": "Jack",
+      "clean_text": "We used that studio to finish up the vocals for the ocean track. It was amazing capturing every note!",
+      "dia_id": "D12:13"
+    },
+    {
+      "text": "That sounds incredible! Did the ocean waves influence the vibe of the track? Also, those shells look awesome—did you find them all locally?",
+      "raw_text": "That sounds incredible! Did the ocean waves influence the vibe of the track? Also, those shells look awesome—did you find them all locally?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Wow, that's awesome! Did the ocean vibes inspire the track? And those shells are so cool—did you collect them nearby?",
+      "dia_id": "D12:14"
+    },
+    {
+      "text": "Yeah, I collected the shells at a cleanup. They inspired the song's peaceful tone, like the calm before the storm. Do you collect?",
+      "raw_text": "Yeah, I collected the shells at a cleanup. They inspired the song's peaceful tone, like the calm before the storm. Do you collect?",
+      "speaker": "Jack",
+      "clean_text": "I got the shells at a cleanup and that's what gave the song its chill vibe. Do you collect them too?",
+      "dia_id": "D12:15"
+    },
+    {
+      "text": "I've collected shells since childhood; each has a story of a memory. Your cleanup inspired our collaboration even more! [shares a photo of a jar filled with various seashells]",
+      "raw_text": "I've collected shells since childhood; each has a story of a memory. Your cleanup inspired our collaboration even more! [shares a photo of a jar filled with various seashells]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I've been collecting shells since I was a kid; each one reminds me of something special. Your cleanup made us want to work together even more!",
+      "dia_id": "D12:16"
+    },
+    {
+      "text": "That's awesome, Timothy! What's the story behind your favorite shell in the jar? I bet it's special! [END]",
+      "raw_text": "That's awesome, Timothy! What's the story behind your favorite shell in the jar? I bet it's special! [END]",
+      "speaker": "Jack",
+      "clean_text": "That's awesome, Timothy! What's the story behind your favorite shell in the jar? I bet it's special! ",
+      "dia_id": "D12:17"
+    },
+    {
+      "text": "When I was ten, I found this sparkly blue shell—made me fall in love with the ocean.",
+      "raw_text": "When I was ten, I found this sparkly blue shell—made me fall in love with the ocean.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "When I was ten, I found a shiny blue shell and fell in love with the ocean.",
+      "dia_id": "D12:18"
+    },
+    {
+      "text": "[shares a photo of a bright blue shell resting on a white sandy beach] Wow, that's similar to the one I found during the beach cleanup, Timothy! Finding these shells is like collecting pieces of sea memories. What did discovering your shell spark in you emotionally as a kid?",
+      "raw_text": "[shares a photo of a bright blue shell resting on a white sandy beach] Wow, that's similar to the one I found during the beach cleanup, Timothy! Finding these shells is like collecting pieces of sea memories. What did discovering your shell spark in you emotionally as a kid?",
+      "speaker": "Jack",
+      "clean_text": "Wow, that's like the one I got at the beach cleanup, Timothy! Picking up shells feels like gathering sea memories. How did finding yours make you feel as a kid?",
+      "dia_id": "D12:19"
+    },
+    {
+      "text": "Finding shells when I was ten felt magical, like unearthing hidden treasures. Your field photo looks tranquil—is it creatively inspiring for you? [END]",
+      "raw_text": "Finding shells when I was ten felt magical, like unearthing hidden treasures. Your field photo looks tranquil—is it creatively inspiring for you? [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Finding shells when I was ten felt magical, like unearthing hidden treasures. Your field photo looks tranquil—is it creatively inspiring for you? ",
+      "dia_id": "D12:20"
+    }
+  ],
+  "session_13": [
+    {
+      "text": "Yesterday was mind-blowing! My new band's documentary on surf culture aired. Inspired by ocean conservation, it truly reflects my passion. How's your South Park blog post going?",
+      "raw_text": "Yesterday was mind-blowing! My new band's documentary on surf culture aired. Inspired by ocean conservation, it truly reflects my passion. How's your South Park blog post going?",
+      "speaker": "Jack",
+      "clean_text": "Yesterday was awesome! Our band’s surf doc aired, super stoked about it. Inspired by ocean stuff, really shows what I'm into. How’s that South Park blog post coming along?",
+      "dia_id": "D13:1"
+    },
+    {
+      "text": "Wow, that's awesome about your band’s doc! The South Park blog's done; was fun. When's your next performance?",
+      "raw_text": "Wow, that's awesome about your band’s doc! The South Park blog's done; was fun. When's your next performance?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That's so cool about your band's doc! The South Park blog is finished; had a blast. When are you playing next?",
+      "dia_id": "D13:2"
+    },
+    {
+      "text": "We might have a gig next month; I'll figure out details soon. Wanna join a planning sesh? ",
+      "raw_text": "We might have a gig next month; I'll figure out details soon. Wanna join a planning sesh? ",
+      "speaker": "Jack",
+      "clean_text": "We're planning a show next month; let's sort it out soon. Want to help plan?",
+      "dia_id": "D13:3"
+    },
+    {
+      "text": "Oh, I'd love to help plan! Speaking of events, I threw a surprise Giants-themed party for my fiancée last Wednesday, it was a blast! We incorporated Avenged Sevenfold in the mix, potentially trialing it for our wedding playlist. How did your creative recycling workshop plan going?",
+      "raw_text": "Oh, I'd love to help plan! Speaking of events, I threw a surprise Giants-themed party for my fiancée last Wednesday, it was a blast! We incorporated Avenged Sevenfold in the mix, potentially trialing it for our wedding playlist. How did your creative recycling workshop plan going?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'd love to help plan! Last Wednesday, I threw a surprise Giants party for my fiancée — it was awesome! We even had some Avenged Sevenfold for the vibe; might add it to the wedding playlist. How's your recycling workshop going?",
+      "dia_id": "D13:4"
+    },
+    {
+      "text": "The workshop is shaping up nicely, got some creative ideas brewing! Was last Friday's party at the Giants' pre-game? [\"From fiancée's surprise party\"]",
+      "raw_text": "The workshop is shaping up nicely, got some creative ideas brewing! Was last Friday's party at the Giants' pre-game? [\"From fiancée's surprise party\"]",
+      "speaker": "Jack",
+      "clean_text": "The workshop's coming together well with some cool ideas! Was last Friday's party before the Giants' game?",
+      "dia_id": "D13:5"
+    },
+    {
+      "text": "No, it was after the Giants game. My play-by-play commentary entertained everyone! I was thrilled. Here's a photo of the setup. [shares a photo of a room decorated with Giants memorabilia and streamers, a table filled with snacks and drinks] How about making a playlist with band vibes for your workshop?",
+      "raw_text": "No, it was after the Giants game. My play-by-play commentary entertained everyone! I was thrilled. Here's a photo of the setup. [shares a photo of a room decorated with Giants memorabilia and streamers, a table filled with snacks and drinks] How about making a playlist with band vibes for your workshop?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "After the Giants game, I did play-by-play and it was a hit! Here's a pic of the setup. Want to make a cool playlist for your workshop?",
+      "dia_id": "D13:6"
+    },
+    {
+      "text": "Hey Timothy, that sounds awesome! I'd love to hear your play-by-play commentary sometime. Super cool setup, too! I'm always up for curating a playlist—what kind of vibe are you going for in the workshop? Maybe something with Avenged Sevenfold energy to amp things up a bit?",
+      "raw_text": "Hey Timothy, that sounds awesome! I'd love to hear your play-by-play commentary sometime. Super cool setup, too! I'm always up for curating a playlist—what kind of vibe are you going for in the workshop? Maybe something with Avenged Sevenfold energy to amp things up a bit?",
+      "speaker": "Jack",
+      "clean_text": "Hey Timothy, that sounds awesome! I'd love to hear your commentary sometime. Cool setup! I'm always down to make a playlist—what vibe do you want for the workshop? Maybe something with Avenged Sevenfold energy to pump things up?",
+      "dia_id": "D13:7"
+    },
+    {
+      "text": "I'd say Avenged Sevenfold's 'Hail to the King' would be sick for the workshop! Excited for their concert feel-infusion?",
+      "raw_text": "I'd say Avenged Sevenfold's 'Hail to the King' would be sick for the workshop! Excited for their concert feel-infusion?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Avenged Sevenfold's 'Hail to the King' would be awesome for the workshop! Pumped for that concert vibe?",
+      "dia_id": "D13:8"
+    },
+    {
+      "text": "\"A mix of 'Hail to the King' and Reverb Echo can boost the mood. Got playlist suggestions? 🏄‍♂️ [Shares a photo of Reverb Echo album car ride listening].\"",
+      "raw_text": "\"A mix of 'Hail to the King' and Reverb Echo can boost the mood. Got playlist suggestions? 🏄‍♂️ [Shares a photo of Reverb Echo album car ride listening].\"",
+      "speaker": "Jack",
+      "clean_text": "\"'Hail to the King' mixed with Reverb Echo can really amp things up. Any playlist ideas? 🏄‍♂️\"",
+      "dia_id": "D13:9"
+    },
+    {
+      "text": "Hey Jack! Mixing Kill Switch Engage with A7X would elevate the playlist! 🎶 Also, are you DJing these days? That setup is pristine!",
+      "raw_text": "Hey Jack! Mixing Kill Switch Engage with A7X would elevate the playlist! 🎶 Also, are you DJing these days? That setup is pristine!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack! Adding Kill Switch Engage to A7X would definitely boost the playlist! 🎶 By the way, are you DJing lately? Your setup looks awesome!",
+      "dia_id": "D13:10"
+    },
+    {
+      "text": "Actually, I ventured into DJing a bit last weekend, experimenting by combining surf-themed tracks. Seeing how it complements the waves sounds fun. 🎶 Got plans this weekend?",
+      "raw_text": "Actually, I ventured into DJing a bit last weekend, experimenting by combining surf-themed tracks. Seeing how it complements the waves sounds fun. 🎶 Got plans this weekend?",
+      "speaker": "Jack",
+      "clean_text": "I tried some DJing last weekend by mixing surf tunes. It was fun! 🎶 Got any plans this weekend?",
+      "dia_id": "D13:11"
+    },
+    {
+      "text": "Planning a quiet weekend at home, rewatching South Park, and working on songs. Family engagement next weekend though—always busy, right?",
+      "raw_text": "Planning a quiet weekend at home, rewatching South Park, and working on songs. Family engagement next weekend though—always busy, right?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Planning a chill weekend at home, watching South Park and working on some songs. Got family stuff next weekend—always something going on, right?",
+      "dia_id": "D13:12"
+    },
+    {
+      "text": "Don't I know it! Last Sunday was downtime day, surfed then crashed with South Park episodes. Happily mundane moments matter, agree?",
+      "raw_text": "Don't I know it! Last Sunday was downtime day, surfed then crashed with South Park episodes. Happily mundane moments matter, agree?",
+      "speaker": "Jack",
+      "clean_text": "Totally! Last Sunday was all about chilling—surfing and binging South Park. Simple days like that are the best, right?",
+      "dia_id": "D13:13"
+    },
+    {
+      "text": "Can't agree more; simple days bring much-needed relaxation, though missing the seaside. Got a favorite South Park episode recently?",
+      "raw_text": "Can't agree more; simple days bring much-needed relaxation, though missing the seaside. Got a favorite South Park episode recently?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I totally agree; chill days are great, but I miss the beach. Have a favorite South Park episode lately?",
+      "dia_id": "D13:14"
+    },
+    {
+      "text": "The last episode that really resonated was the one where they tackle climate change. You've likely seen it, considering our conversations!",
+      "raw_text": "The last episode that really resonated was the one where they tackle climate change. You've likely seen it, considering our conversations!",
+      "speaker": "Jack",
+      "clean_text": "The last episode that hit home was the one about climate change. You probably saw it since we’ve talked about it!",
+      "dia_id": "D13:15"
+    },
+    {
+      "text": "I loved that episode, so relatable! My fiancée also enjoyed it; we discussed its impact. How's your band prepping for next month?",
+      "raw_text": "I loved that episode, so relatable! My fiancée also enjoyed it; we discussed its impact. How's your band prepping for next month?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Loved that episode, super relatable! My fiancée liked it too; we talked about it. How's your band getting ready for next month?",
+      "dia_id": "D13:16"
+    },
+    {
+      "text": "It's exciting! Bandmates are brainstorming ideas; they loved surf scenes. Here's a concept shot from yesterday.🧐",
+      "raw_text": "It's exciting! Bandmates are brainstorming ideas; they loved surf scenes. Here's a concept shot from yesterday.🧐",
+      "speaker": "Jack",
+      "clean_text": "Exciting stuff! The band loved the surf scene idea. Here's a shot from yesterday. 🧐",
+      "dia_id": "D13:17"
+    },
+    {
+      "text": "That's a killer shot, Jack. Can't wait to see what you guys do next! Have you got your setlist sorted?",
+      "raw_text": "That's a killer shot, Jack. Can't wait to see what you guys do next! Have you got your setlist sorted?",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Great shot, Jack! Excited to see what's next. Do you have your setlist ready?",
+      "dia_id": "D13:18"
+    },
+    {
+      "text": "Our setlist is in progress, trying to weave in our ocean conservation song. Think it'd captivate the audience? 🌊 [shares a photo of the beach during sunset, with a band on stage setup in silhouette]",
+      "raw_text": "Our setlist is in progress, trying to weave in our ocean conservation song. Think it'd captivate the audience? 🌊 [shares a photo of the beach during sunset, with a band on stage setup in silhouette]",
+      "speaker": "Jack",
+      "clean_text": "We're working on our setlist and might add our ocean conservation song. Do you think people will dig it? 🌊",
+      "dia_id": "D13:19"
+    },
+    {
+      "text": "That sounds awesome, Jack! 🌊 How does the new song capture the ocean vibe? I'm sure the sunset view you've got there is a perfect inspiration! Also, are you planning on performing it at any local gigs soon? [END]",
+      "raw_text": "That sounds awesome, Jack! 🌊 How does the new song capture the ocean vibe? I'm sure the sunset view you've got there is a perfect inspiration! Also, are you planning on performing it at any local gigs soon? [END]",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That sounds awesome, Jack! 🌊 How does the new song capture the ocean vibe? I'm sure the sunset view you've got there is a perfect inspiration! Also, are you planning on performing it at any local gigs soon? ",
+      "dia_id": "D13:20"
+    }
+  ],
+  "session_14": [
+    {
+      "text": "You won't believe this, Jack! My fiancee surprised me with Giants game tickets after our Giants-themed party! It was amazing!",
+      "raw_text": "You won't believe this, Jack! My fiancee surprised me with Giants game tickets after our Giants-themed party! It was amazing!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Jack, guess what? My fiancee got me tickets to a Giants game after our party! So cool!",
+      "dia_id": "D14:1"
+    },
+    {
+      "text": "That's awesome, Tim! Sound like we'll be able to catch another game together soon. By the way, discovered a band that's as epic as Kill Switch in August. [shares a photo of a record collection including the new band album] I'd love to chat with you about its sound!",
+      "raw_text": "That's awesome, Tim! Sound like we'll be able to catch another game together soon. By the way, discovered a band that's as epic as Kill Switch in August. [shares a photo of a record collection including the new band album] I'd love to chat with you about its sound!",
+      "speaker": "Jack",
+      "clean_text": "That's cool, Tim! Looks like we'll catch another game soon. Also, found a band as awesome as Kill Switch. Let's talk about it!",
+      "dia_id": "D14:2"
+    },
+    {
+      "text": "I'm thrilled, Jack! That band sounds promising, can't wait for the next rave! Your turntable seems rad. What’s playing? 📻",
+      "raw_text": "I'm thrilled, Jack! That band sounds promising, can't wait for the next rave! Your turntable seems rad. What’s playing? 📻",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm pumped, Jack! That band's awesome, can't wait for the next party! Your turntable looks cool. What's playing? 🎶",
+      "dia_id": "D14:3"
+    },
+    {
+      "text": "Last Friday, I explored their sound during a beachside gathering. I feel it blends perfectly with mine. Interested? ⛵🎵",
+      "raw_text": "Last Friday, I explored their sound during a beachside gathering. I feel it blends perfectly with mine. Interested? ⛵🎵",
+      "speaker": "Jack",
+      "clean_text": "Checked out their music last Friday at a beach hangout. It mixes great with mine. Wanna listen? ⛵🎵",
+      "dia_id": "D14:4"
+    },
+    {
+      "text": "Wish I could've been there last Friday, my friend! Let's listen while planning our workshop playlist. Surf vibes! 🌊😄",
+      "raw_text": "Wish I could've been there last Friday, my friend! Let's listen while planning our workshop playlist. Surf vibes! 🌊😄",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I wish I was there last Friday, dude! Let's plan our workshop playlist with some surf vibes! 🌊😄",
+      "dia_id": "D14:5"
+    },
+    {
+      "text": "For sure! We'll meet at the studio next week. Have some fresh tracks specially blended for max chill vibes! 🌞🎸",
+      "raw_text": "For sure! We'll meet at the studio next week. Have some fresh tracks specially blended for max chill vibes! 🌞🎸",
+      "speaker": "Jack",
+      "clean_text": "Sounds good! Let's hit the studio next week. Got some cool tracks just for chillin'! 🌞🎸",
+      "dia_id": "D14:6"
+    },
+    {
+      "text": "We could blend some Avenged Sevenfold into this mix too, their music always lights up my evenings!",
+      "raw_text": "We could blend some Avenged Sevenfold into this mix too, their music always lights up my evenings!",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Let's throw in some Avenged Sevenfold; their music always makes my evenings better!",
+      "dia_id": "D14:7"
+    },
+    {
+      "text": "Absolutely, Tim! Their energy will hype up the workshop! Speaking of evenings, got music plans this Friday? 🎶🌊",
+      "raw_text": "Absolutely, Tim! Their energy will hype up the workshop! Speaking of evenings, got music plans this Friday? 🎶🌊",
+      "speaker": "Jack",
+      "clean_text": "Definitely, Tim! Their energy will make the workshop awesome! Got any music plans this Friday evening? 🎶🌊",
+      "dia_id": "D14:8"
+    },
+    {
+      "text": "I’m free Friday! Let’s bond over music after we jam. Oh, check this out! [shares a vibrant photo of a San Francisco sports poster collection on the wall] These always boost my mood! Can inspire our playlist.",
+      "raw_text": "I’m free Friday! Let’s bond over music after we jam. Oh, check this out! [shares a vibrant photo of a San Francisco sports poster collection on the wall] These always boost my mood! Can inspire our playlist.",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm free Friday! Let's hang out and jam to some tunes. I found something cool that can pump up our playlist!",
+      "dia_id": "D14:9"
+    },
+    {
+      "text": "Hey Timothy, sounds awesome! Are we sticking with Avenged Sevenfold, or mixing in some Kill Switch? Also, are you throwing in some basketball vibes with the Warriors banner? 🏀🎶",
+      "raw_text": "Hey Timothy, sounds awesome! Are we sticking with Avenged Sevenfold, or mixing in some Kill Switch? Also, are you throwing in some basketball vibes with the Warriors banner? 🏀🎶",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim, cool! Are we going with Avenged Sevenfold or adding some Kill Switch? And are you adding a Warriors banner for some basketball vibes? 🏀🎶",
+      "dia_id": "D14:10"
+    },
+    {
+      "text": "I'm adding Avenged Sevenfold and a Warriors banner for that lively spirit. Do you have similar basketball memorabilia? 🏀🎵",
+      "raw_text": "I'm adding Avenged Sevenfold and a Warriors banner for that lively spirit. Do you have similar basketball memorabilia? 🏀🎵",
+      "speaker": "Timothy Johnson",
+      "clean_text": "I'm putting up some Avenged Sevenfold stuff and a Warriors banner for some good vibes. Got any basketball stuff? 🏀🎵",
+      "dia_id": "D14:11"
+    },
+    {
+      "text": "That's awesome! Right now I don't, but maybe I'll grab a Warriors cap before our hangout! How about Avenged Sevenfold vinyl next? 🏀🎶[shares an old photo of the Giants cap with sunset in the background]",
+      "raw_text": "That's awesome! Right now I don't, but maybe I'll grab a Warriors cap before our hangout! How about Avenged Sevenfold vinyl next? 🏀🎶[shares an old photo of the Giants cap with sunset in the background]",
+      "speaker": "Jack",
+      "clean_text": "That's cool! I don't have one yet, but I might get a Warriors cap before we meet up. How about grabbing an Avenged Sevenfold record next? 🏀🎶",
+      "dia_id": "D14:12"
+    },
+    {
+      "text": "Dude, loving the Giants hat! I'll grab my Avenged Sevenfold collection and let's have a listening session! Got a favorite album? 🎸😊",
+      "raw_text": "Dude, loving the Giants hat! I'll grab my Avenged Sevenfold collection and let's have a listening session! Got a favorite album? 🎸😊",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey, nice Giants hat! I've got my Avenged Sevenfold stuff—wanna chill and listen? What's your favorite album? 🤘😄",
+      "dia_id": "D14:13"
+    },
+    {
+      "text": "Thanks, Tim! My favorite? 'Nightmare' stands out. Crank it up next Friday? 😊🎶[shares a photo of an old Avenged Sevenfold 'Nightmare' album cover on a shelf]",
+      "raw_text": "Thanks, Tim! My favorite? 'Nightmare' stands out. Crank it up next Friday? 😊🎶[shares a photo of an old Avenged Sevenfold 'Nightmare' album cover on a shelf]",
+      "speaker": "Jack",
+      "clean_text": "",
+      "dia_id": "D14:14"
+    },
+    {
+      "text": "Hey Jack, love the spooky vibe in that photo! Just curious, any favorite South Park episodes that you'd say fit the mood? 🎃🍺",
+      "raw_text": "Hey Jack, love the spooky vibe in that photo! Just curious, any favorite South Park episodes that you'd say fit the mood? 🎃🍺",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Hey Jack, cool spooky pic! Got any South Park episodes that match the vibe? 🎃🍺",
+      "dia_id": "D14:15"
+    },
+    {
+      "text": "Sure thing, Tim! 'Pinkeye' from Season 1 would be perfect. Remember this classic zombie twist? 😄 Are you bringing any snacks for Friday's hangout? 🎶🧃",
+      "raw_text": "Sure thing, Tim! 'Pinkeye' from Season 1 would be perfect. Remember this classic zombie twist? 😄 Are you bringing any snacks for Friday's hangout? 🎶🧃",
+      "speaker": "Jack",
+      "clean_text": "Hey Tim! \"Pinkeye\" from Season 1 will be awesome. Remember that zombie twist? 😄 Bringing any snacks for Friday? 🎶🧃",
+      "dia_id": "D14:16"
+    },
+    {
+      "text": "Sure, bringing snacks for Friday! Maybe some McDonald's classics for a comfy hangout. What can you bring? 🍔🎶",
+      "raw_text": "Sure, bringing snacks for Friday! Maybe some McDonald's classics for a comfy hangout. What can you bring? 🍔🎶",
+      "speaker": "Timothy Johnson",
+      "clean_text": "Bringing snacks on Friday! Thinking about some McDonald's favorites. What are you bringing? 🍔🎶",
+      "dia_id": "D14:17"
+    },
+    {
+      "text": "Will bring chips and dips! Last month I hosted a bonfire and brought that dinosaur pic. More laughs await! 🚀🍿[END]",
+      "raw_text": "Will bring chips and dips! Last month I hosted a bonfire and brought that dinosaur pic. More laughs await! 🚀🍿[END]",
+      "speaker": "Jack",
+      "clean_text": "Will bring chips and dips! Last month I hosted a bonfire and brought that dinosaur pic. More laughs await! 🚀🍿",
+      "dia_id": "D14:18"
+    },
+    {
+      "text": "That bonfire sounds epic! Such moments are priceless. Let's boost our playlist mood—feel a skeleton theme is fitting! 🎶🔥",
+      "raw_text": "That bonfire sounds epic! Such moments are priceless. Let's boost our playlist mood—feel a skeleton theme is fitting! 🎶🔥",
+      "speaker": "Timothy Johnson",
+      "clean_text": "That bonfire sounds awesome! These moments are the best. Let's add some skeleton-themed tunes! 🎶🔥",
+      "dia_id": "D14:19"
+    },
+    {
+      "text": "Hosting that bonfire was a blast. Skeleton-themed tunes will add such a spooky vibe next Friday! 🍂🍬[shares photo of friends around a beach bonfire under string lights] Let's catch up on surf chat too! 🌊",
+      "raw_text": "Hosting that bonfire was a blast. Skeleton-themed tunes will add such a spooky vibe next Friday! 🍂🍬[shares photo of friends around a beach bonfire under string lights] Let's catch up on surf chat too! 🌊",
+      "speaker": "Jack",
+      "clean_text": "Hosting the bonfire was awesome! Skeleton tunes will totally up the spooky vibe next Friday! 🎃🍬 Let's also chat about surfing! 🌊",
+      "dia_id": "D14:20"
+    }
+  ]
+}

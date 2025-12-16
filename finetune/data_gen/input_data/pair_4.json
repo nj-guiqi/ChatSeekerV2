@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hi Emily! Last month, I attended a virtual leadership workshop, which inspired me immensely. What about you? Any recent successes?",
+      "raw_text": "Hi Emily! Last month, I attended a virtual leadership workshop, which inspired me immensely. What about you? Any recent successes?",
+      "speaker": "Liz",
+      "clean_text": "Hey Emily! I went to an online leadership workshop last month and it was super inspiring. How's stuff going for you? Any cool wins lately?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Hey Liz! I met someone at the bookstore yesterday who loves romance novels like I do. It was unexpected! Do you enjoy romance stories too?",
+      "raw_text": "Hey Liz! I met someone at the bookstore yesterday who loves romance novels like I do. It was unexpected! Do you enjoy romance stories too?",
+      "speaker": "Emily",
+      "clean_text": "Hey Liz! I bumped into someone at the bookstore who also digs romance novels. It was a cool surprise! Are you into romance stories too?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "That's great Emily! I've never been much into romance novels. Last Friday, I found an amazing business book though! ",
+      "raw_text": "That's great Emily! I've never been much into romance novels. Last Friday, I found an amazing business book though! ",
+      "speaker": "Liz",
+      "clean_text": "That's cool, Emily! I'm not really into romance novels, but I did find a great business book last Friday!",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Which business book caught your eye last Friday? Maybe I'll add it to my reading list!",
+      "raw_text": "Which business book caught your eye last Friday? Maybe I'll add it to my reading list!",
+      "speaker": "Emily",
+      "clean_text": "What business book grabbed your attention last Friday? I might add it to my reading list!",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "\"The book is 'The Lean Startup'. It fundamentally changed my approach to projects! Here's a pic. [shares a photo of the book cover on a wooden coffee table]\"",
+      "raw_text": "\"The book is 'The Lean Startup'. It fundamentally changed my approach to projects! Here's a pic. [shares a photo of the book cover on a wooden coffee table]\"",
+      "speaker": "Liz",
+      "clean_text": "Check out 'The Lean Startup'. It totally changed how I tackle projects! Here's a pic.",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "That's awesome, Liz! I love discovering impactful reads. Have you considered applying any strategies from 'The Lean Startup' to your projects?",
+      "raw_text": "That's awesome, Liz! I love discovering impactful reads. Have you considered applying any strategies from 'The Lean Startup' to your projects?",
+      "speaker": "Emily",
+      "clean_text": "That's cool, Liz! I love finding good reads. Have you thought about using anything from 'The Lean Startup' for your projects?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "The lean principles helped streamline our new campaign this month. Have any book club meetings to go to this month?",
+      "raw_text": "The lean principles helped streamline our new campaign this month. Have any book club meetings to go to this month?",
+      "speaker": "Liz",
+      "clean_text": "Lean methods helped simplify our campaign this month. Got any book club meetings to attend?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Yes, I have a book club meeting soon. We’re discussing \"Pride and Prejudice\"! ",
+      "raw_text": "Yes, I have a book club meeting soon. We’re discussing \"Pride and Prejudice\"! ",
+      "speaker": "Emily",
+      "clean_text": "Yeah, I've got a book club meeting soon. We're chatting about \"Pride and Prejudice\"!",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "I can't make the meeting, but 'Pride and Prejudice' is a classic! Emily and Grace enjoyed last month's audiobook adventure. Does your club prefer audiobooks or e-readers?",
+      "raw_text": "I can't make the meeting, but 'Pride and Prejudice' is a classic! Emily and Grace enjoyed last month's audiobook adventure. Does your club prefer audiobooks or e-readers?",
+      "speaker": "Liz",
+      "clean_text": "I can't join the meeting, but 'Pride and Prejudice' is awesome! Emily and Grace liked last month's audiobook. Does your club like audiobooks or e-readers better?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "We enjoy both audiobooks and e-readers. Last month, I listened to an audiobook of \"Persuasion\" and loved it! What was Grace and Emily’s favorite part about the audiobook?",
+      "raw_text": "We enjoy both audiobooks and e-readers. Last month, I listened to an audiobook of \"Persuasion\" and loved it! What was Grace and Emily’s favorite part about the audiobook?",
+      "speaker": "Emily",
+      "clean_text": "We love audiobooks and e-readers. I checked out an audiobook of \"Persuasion\" last month and really liked it! What part did Grace and Emily like best?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "On October 10th, I began drafting my romance novel ideas. Have you ever considered writing a book? ",
+      "raw_text": "On October 10th, I began drafting my romance novel ideas. Have you ever considered writing a book? ",
+      "speaker": "Emily",
+      "clean_text": "I started jotting down ideas for a romance novel on October 10th. Ever thought about writing a book?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "On my mind more often now. Inspired by \"The Lean Startup,\" maybe a guide for balancing motherhood and career. ",
+      "raw_text": "On my mind more often now. Inspired by \"The Lean Startup,\" maybe a guide for balancing motherhood and career. ",
+      "speaker": "Liz",
+      "clean_text": "Thinking about it a lot lately. Maybe a guide on juggling motherhood and work, inspired by \"The Lean Startup.\"",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "That's amazing, Liz! I bet your insights would resonate well with others in similar situations. What title do you have in mind?",
+      "raw_text": "That's amazing, Liz! I bet your insights would resonate well with others in similar situations. What title do you have in mind?",
+      "speaker": "Emily",
+      "clean_text": "Wow, that's awesome, Liz! I'm sure people in the same boat would totally get it. Got any ideas for the title?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I thought of \"Balancing Act: Navigating Parenthood in a Fast-Paced World.\" Hoping it resonates with fellow working mothers.",
+      "raw_text": "I thought of \"Balancing Act: Navigating Parenthood in a Fast-Paced World.\" Hoping it resonates with fellow working mothers.",
+      "speaker": "Liz",
+      "clean_text": "I came up with \"Balancing Act: Juggling Parenthood in a Busy World.\" Hope other working moms vibe with it.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "That's a captivating title, Liz! I shared my romance novel idea with my professor—curious if you shared yours?",
+      "raw_text": "That's a captivating title, Liz! I shared my romance novel idea with my professor—curious if you shared yours?",
+      "speaker": "Emily",
+      "clean_text": "Nice title, Liz! I told my professor about my romance book idea—did you tell them yours?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Yes, I shared \"Balancing Act\" with Paul last month over dinner. He supports it wholeheartedly. How did your professor react?",
+      "raw_text": "Yes, I shared \"Balancing Act\" with Paul last month over dinner. He supports it wholeheartedly. How did your professor react?",
+      "speaker": "Liz",
+      "clean_text": "Yeah, I showed \"Balancing Act\" to Paul last month at dinner. He's totally on board. How did your professor take it?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "She was enthusiastic and said it must reflect authentic emotions. I compiled a mood board of my inspirations. [Shares a photo of a board filled with pictures of romantic places, classic book covers, and emotional prompts.]",
+      "raw_text": "She was enthusiastic and said it must reflect authentic emotions. I compiled a mood board of my inspirations. [Shares a photo of a board filled with pictures of romantic places, classic book covers, and emotional prompts.]",
+      "speaker": "Emily",
+      "clean_text": "She was excited and said it should show real feelings. So, I put together a mood board with my ideas.",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "That sounds intriguing, Emily! What inspired you to include the dress and the bird cage in your mood board?",
+      "raw_text": "That sounds intriguing, Emily! What inspired you to include the dress and the bird cage in your mood board?",
+      "speaker": "Liz",
+      "clean_text": "Sounds cool, Emily! What made you add the dress and bird cage to your mood board?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "The dress embodies freedom through the character's journey, while the bird cage symbolizes emotional constraints she must overcome.",
+      "raw_text": "The dress embodies freedom through the character's journey, while the bird cage symbolizes emotional constraints she must overcome.",
+      "speaker": "Emily",
+      "clean_text": "The dress shows her journey to freedom, while the bird cage shows the emotional stuff she needs to get past.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "I love that symbolism! It reminds me of times I felt stuck too. Last summer was challenging finding balance while leading a project.",
+      "raw_text": "I love that symbolism! It reminds me of times I felt stuck too. Last summer was challenging finding balance while leading a project.",
+      "speaker": "Liz",
+      "clean_text": "I totally get that symbolism! It takes me back to when I felt stuck too. Last summer was tough juggling a project.",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Emily, I finished a big project last Saturday! It feels rewarding, but I caught myself missing more family moments recently. Do you ever find balancing writing and life's responsibilities challenging?",
+      "raw_text": "Emily, I finished a big project last Saturday! It feels rewarding, but I caught myself missing more family moments recently. Do you ever find balancing writing and life's responsibilities challenging?",
+      "speaker": "Liz",
+      "clean_text": "Hey Emily, I wrapped up a big project last Saturday! It feels good, but I've been missing out on family time lately. Do you ever struggle with balancing writing and life stuff?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Last Saturday, I went to a literature club meeting, and we talked about a captivating love story. It inspired me deeply! Be sure to manage time to still enjoy non-bookstore life too. Would love to share more book recommendations if you're interested.",
+      "raw_text": "Last Saturday, I went to a literature club meeting, and we talked about a captivating love story. It inspired me deeply! Be sure to manage time to still enjoy non-bookstore life too. Would love to share more book recommendations if you're interested.",
+      "speaker": "Emily",
+      "clean_text": "Last Saturday, I went to a book club and we discussed a really cool love story. It totally inspired me! Make sure to take breaks from reading and enjoy other stuff too. Let me know if you want more book recs!",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Yes, I struggle too! Love breaks like family drives. Here's a pic of us from yesterday.",
+      "raw_text": "Yes, I struggle too! Love breaks like family drives. Here's a pic of us from yesterday.",
+      "speaker": "Liz",
+      "clean_text": "Yeah, I get it! Family stuff can be crazy. Check out our pic from yesterday.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "Oh, that photo looks heartwarming! 📷 I love sharing these moments. Here’s a pic of the book I discussed.  ",
+      "raw_text": "Oh, that photo looks heartwarming! 📷 I love sharing these moments. Here’s a pic of the book I discussed.  ",
+      "speaker": "Emily",
+      "clean_text": "That photo's so nice! Here's the book I talked about. 🏷️",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Balancing is tricky, but I'm trying. Sharing our great editorial meeting vibe last Friday. How do you keep inspiration fresh? ",
+      "raw_text": "Balancing is tricky, but I'm trying. Sharing our great editorial meeting vibe last Friday. How do you keep inspiration fresh? ",
+      "speaker": "Liz",
+      "clean_text": "Balancing is tough, but I'm giving it a shot. Here's a little taste of our awesome editorial meeting last Friday. How do you keep the inspiration flowing?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Inspiration strikes at surprising moments. I had a similar experience on the 15th in my literature club meeting. Have you read anything intriguing lately? Always helps keep the creative spirit alive!",
+      "raw_text": "Inspiration strikes at surprising moments. I had a similar experience on the 15th in my literature club meeting. Have you read anything intriguing lately? Always helps keep the creative spirit alive!",
+      "speaker": "Emily",
+      "clean_text": "Inspiration pops up outta nowhere. Like at my lit club meeting on the 15th. Read anything cool lately? Keeps the creative vibes flowing!",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "I've been enjoying \"The Lean Startup\" lately—even re-reading parts to keep project efficiency fresh. What sparked your inspiration at the book club on the 15th?",
+      "raw_text": "I've been enjoying \"The Lean Startup\" lately—even re-reading parts to keep project efficiency fresh. What sparked your inspiration at the book club on the 15th?",
+      "speaker": "Liz",
+      "clean_text": "I've been really into \"The Lean Startup\" lately—even going over some parts again to keep my project on track. What got you inspired at the book club on the 15th?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Your book club-inspired meeting made me realize how emotions connect us. Last Friday's discussion fiercely captivated me; romance novels evoke true passion. Any heart-touching lessons from projects recently?",
+      "raw_text": "Your book club-inspired meeting made me realize how emotions connect us. Last Friday's discussion fiercely captivated me; romance novels evoke true passion. Any heart-touching lessons from projects recently?",
+      "speaker": "Emily",
+      "clean_text": "Your book club meeting last Friday was really eye-opening. Romance novels really hit hard with emotions. Learned anything cool from projects lately?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "[Photo of my project presentation from October 15th: Slides with graphs, team notes.]",
+      "raw_text": "[Photo of my project presentation from October 15th: Slides with graphs, team notes.]",
+      "speaker": "Liz",
+      "clean_text": "Here's a pic of my project presentation from October 15th. You can see the slides with graphs and some team notes we talked about!",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "My lit club explored unseen layers of emotion in romance stories, truly challenging my narrative view. Any tips to manage overwhelming tasks?",
+      "raw_text": "My lit club explored unseen layers of emotion in romance stories, truly challenging my narrative view. Any tips to manage overwhelming tasks?",
+      "speaker": "Emily",
+      "clean_text": "My book club dug deep into romance stories and it changed how I see them. Got tips for handling tons of tasks?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "I found an old classic romance novel at the bookstore on the 20th. It's called \"Pride and Prejudice\"! ",
+      "raw_text": "I found an old classic romance novel at the bookstore on the 20th. It's called \"Pride and Prejudice\"! ",
+      "speaker": "Emily",
+      "clean_text": "I picked up \"Pride and Prejudice,\" an old romance novel, at the bookstore on the 20th.",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "That novel's timelessness is wonderful. On the 20th, I redecorated my home office; [shares a photo of a cozy corner with a new desk and comfy chair]. This change makes the workspace more inspiring. Considering your workload, how does your writing space affect you?",
+      "raw_text": "That novel's timelessness is wonderful. On the 20th, I redecorated my home office; [shares a photo of a cozy corner with a new desk and comfy chair]. This change makes the workspace more inspiring. Considering your workload, how does your writing space affect you?",
+      "speaker": "Liz",
+      "clean_text": "That novel is so great. On the 20th, I refreshed my home office; it feels more motivating now. With your busy schedule, does your writing space impact you?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "I adore your office setup, Liz; it feels serene and creative. Does your refreshed space help your writing? I'm inspired by reading classics.",
+      "raw_text": "I adore your office setup, Liz; it feels serene and creative. Does your refreshed space help your writing? I'm inspired by reading classics.",
+      "speaker": "Emily",
+      "clean_text": "Love your office vibe, Liz! Does the new setup help with your writing? Classics inspire me too.",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Yes, my office refresh has boosted my creativity for \"Balancing Act.\" Organizing the space was mindful, like careful startup planning. [shares a photo of 'The Lean Startup' next to a notebook with 'Balancing Act' brainstorming notes]",
+      "raw_text": "Yes, my office refresh has boosted my creativity for \"Balancing Act.\" Organizing the space was mindful, like careful startup planning. [shares a photo of 'The Lean Startup' next to a notebook with 'Balancing Act' brainstorming notes]",
+      "speaker": "Liz",
+      "clean_text": "Refreshing my office really sparked my creativity for \"Balancing Act.\" Setting it up felt like planning a startup carefully.",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Liz, the transformation sounds nurturing! That's wonderful, Mom! How do you plan to incorporate the ideas from \"Balancing Act\" into both your work and family life?",
+      "raw_text": "Liz, the transformation sounds nurturing! That's wonderful, Mom! How do you plan to incorporate the ideas from \"Balancing Act\" into both your work and family life?",
+      "speaker": "Emily",
+      "clean_text": "Sounds awesome, Liz! How are you going to use those \"Balancing Act\" ideas in your work and family life?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Utilizing those ideas, I'm prioritizing quality family time and diving into opportunities at work selectively. I'm striving for true harmony. What are your next creative ideas?",
+      "raw_text": "Utilizing those ideas, I'm prioritizing quality family time and diving into opportunities at work selectively. I'm striving for true harmony. What are your next creative ideas?",
+      "speaker": "Liz",
+      "clean_text": "Using those ideas, I'm making family time a priority and picking work opportunities carefully. I'm aiming for real balance. What are your next creative thoughts?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Next month, I'm diving into writing my romance novel with inspiration from \"Pride and Prejudice.\" Developing authentic connections excites me.[shares a photo of a desk with \"Pride and Prejudice\" and a notebook] How do balance changes affect your routine now?",
+      "raw_text": "Next month, I'm diving into writing my romance novel with inspiration from \"Pride and Prejudice.\" Developing authentic connections excites me.[shares a photo of a desk with \"Pride and Prejudice\" and a notebook] How do balance changes affect your routine now?",
+      "speaker": "Emily",
+      "clean_text": "Next month, I'm starting my romance novel inspired by \"Pride and Prejudice.\" I love creating real connections. How do changes shake up your routine now?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "It's inspiring you're starting your novel soon, Emily. Redecorating my office enhances discipline and clarity. How are you crafting deep connections? [shares a photo of a shelf full of business books]",
+      "raw_text": "It's inspiring you're starting your novel soon, Emily. Redecorating my office enhances discipline and clarity. How are you crafting deep connections? [shares a photo of a shelf full of business books]",
+      "speaker": "Liz",
+      "clean_text": "Great to hear you're starting your novel soon, Emily! Sprucing up my office helps me focus. How's your writing going?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Since I found \"Pride and Prejudice\", my writing ideas expanded. It's so inspiring. Any tips for creating vivid characters or plots?",
+      "raw_text": "Since I found \"Pride and Prejudice\", my writing ideas expanded. It's so inspiring. Any tips for creating vivid characters or plots?",
+      "speaker": "Emily",
+      "clean_text": "\"Pride and Prejudice\" got me thinking about new writing ideas. It's super inspiring! Got any advice for making great characters or stories?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Consider keeping them relatable and multi-dimensional like a startup; their growth journey is key. Do childhood events influence them?[shares a childhood photo taken with a stuffed animal, capturing a curious expression on a little girl's face]",
+      "raw_text": "Consider keeping them relatable and multi-dimensional like a startup; their growth journey is key. Do childhood events influence them?[shares a childhood photo taken with a stuffed animal, capturing a curious expression on a little girl's face]",
+      "speaker": "Liz",
+      "clean_text": "Think of them like a startup: keep them relatable and multidimensional. Do childhood events shape them?",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "\"Emily, I had this amazing dinner with Paul and the girls last Friday, something I've dreamed of balancing perfectly. I was just so happy seeing Paul more engaged and attentively listening to Emily's new hobby, which Grace kept vocalizing her sweetness throughout it! Have you ever felt your dreams align so beautifully with real moments?\"",
+      "raw_text": "\"Emily, I had this amazing dinner with Paul and the girls last Friday, something I've dreamed of balancing perfectly. I was just so happy seeing Paul more engaged and attentively listening to Emily's new hobby, which Grace kept vocalizing her sweetness throughout it! Have you ever felt your dreams align so beautifully with real moments?\"",
+      "speaker": "Liz",
+      "clean_text": "\"Hey Emily, I had a great dinner with Paul and the girls last Friday. It was awesome seeing Paul really into Emily's new hobby and Grace was super sweet about it. Ever had one of those moments where everything just clicks?\"",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "I'm thrilled to hear about your lovely evening. I felt a similar click when blending elements from a classic romance novel into my draft. Has that ever inspired you? [shares a photo of the romance novel with a note featuring brainstorming ideas]",
+      "raw_text": "I'm thrilled to hear about your lovely evening. I felt a similar click when blending elements from a classic romance novel into my draft. Has that ever inspired you? [shares a photo of the romance novel with a note featuring brainstorming ideas]",
+      "speaker": "Emily",
+      "clean_text": "That's awesome about your nice evening! I totally got the same vibe when I mixed some romance novel bits into my draft. Ever feel inspired by that?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Emily, that sounds so inspiring! I've just re-decorated my office as a cozy café style to ignite creativity! [shares photo of the corner of Liz's home office, styled with a comfy chair, warm light lamps and cozy cushions]. Do quieter settings inspire you too, Emily?",
+      "raw_text": "Emily, that sounds so inspiring! I've just re-decorated my office as a cozy café style to ignite creativity! [shares photo of the corner of Liz's home office, styled with a comfy chair, warm light lamps and cozy cushions]. Do quieter settings inspire you too, Emily?",
+      "speaker": "Liz",
+      "clean_text": "Wow, Emily, that sounds great! I just turned my office into a chill café vibe to spark some creative ideas. Do quiet places get you inspired too, Emily?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Your office looks stunning, Liz! Natural light works wonders for inspiration. Engaging Emily’s hobby sounds fulfilling. What's her latest interest?",
+      "raw_text": "Your office looks stunning, Liz! Natural light works wonders for inspiration. Engaging Emily’s hobby sounds fulfilling. What's her latest interest?",
+      "speaker": "Emily",
+      "clean_text": "Your office looks great, Liz! Natural light is really inspiring. Emily’s hobby sounds fun. What's she into lately?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Emily's getting into music, playing guitar. It's heartwarming hearing her progress. Family moments and passions blend beautifully! What's your draft aiming for?",
+      "raw_text": "Emily's getting into music, playing guitar. It's heartwarming hearing her progress. Family moments and passions blend beautifully! What's your draft aiming for?",
+      "speaker": "Liz",
+      "clean_text": "Emily's digging music and playing guitar. It's awesome hearing her get better. Family time and hobbies mix perfectly! What's your draft about?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "My draft explores timeless themes from old romance novels, combining poetic language with modern love. Enhancing harmony fuels great ideas.",
+      "raw_text": "My draft explores timeless themes from old romance novels, combining poetic language with modern love. Enhancing harmony fuels great ideas.",
+      "speaker": "Emily",
+      "clean_text": "My draft mixes classic romance themes with poetic language and modern love to spark creative ideas.",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "I love how you weave emotions with timeless themes! Emily's guitar practice reminds me of when I encouraged her to pursue music at ten. Do your characters reflect personal growth and challenges?",
+      "raw_text": "I love how you weave emotions with timeless themes! Emily's guitar practice reminds me of when I encouraged her to pursue music at ten. Do your characters reflect personal growth and challenges?",
+      "speaker": "Liz",
+      "clean_text": "I love how you mix feelings with classic themes! Emily’s guitar practice takes me back to when I pushed her to stick with music at ten. Are your characters about growing and facing challenges?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Absolutely, they do! My characters reflect how resilience shapes individuals—essentially it's about genuineness amid obstacles. What's Grace inspired by lately?",
+      "raw_text": "Absolutely, they do! My characters reflect how resilience shapes individuals—essentially it's about genuineness amid obstacles. What's Grace inspired by lately?",
+      "speaker": "Emily",
+      "clean_text": "Sure! My characters show how being strong can shape people—it's really about being true when things get tough. What's Grace into these days?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Grace is obsessed with drawing and art right now, constantly filling sketchbooks! She loves expressing herself creatively. What hobbies are taking up your time?",
+      "raw_text": "Grace is obsessed with drawing and art right now, constantly filling sketchbooks! She loves expressing herself creatively. What hobbies are taking up your time?",
+      "speaker": "Liz",
+      "clean_text": "Grace is super into drawing and art these days, always filling up sketchbooks! She loves being creative. What hobbies are you into right now?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "While I dream of writing, I've recently found ideas from the bookstore. Romance drafts capture my thoughts. Any new art pieces Grace has made?",
+      "raw_text": "While I dream of writing, I've recently found ideas from the bookstore. Romance drafts capture my thoughts. Any new art pieces Grace has made?",
+      "speaker": "Emily",
+      "clean_text": "I've been dreaming of writing, but lately, I've been getting ideas from the bookstore. I've been really into romance drafts. Has Grace made any new art pieces?",
+      "dia_id": "D5:10"
+    }
+  ]
+}

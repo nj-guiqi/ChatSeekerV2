@@ -1,0 +1,63 @@
+# BGE-M3 微调配置示例
+# ===========================
+
+# 模型配置
+model:
+  model_name_or_path: "/home/nijian/share_nijian/nijian/models/bge-m3"  # 预训练模型路径或名称
+  pooling_method: "cls"              # 池化方式: cls, mean, last
+  normalize_embeddings: true         # 是否L2归一化
+
+# 数据配置
+data:
+  train_file: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/12.6_train_data_test/train_all.jsonl"   # 训练数据文件 (json或jsonl格式)
+  val_file: null                     # 验证数据文件，null则从训练集划分
+  max_length: 512                    # 最大序列长度
+  query_max_length: 512              # Query最大长度
+  passage_max_length: 512            # Passage最大长度
+
+# 训练配置
+training:
+  output_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/models/12.6_train_data_test"  # 输出目录
+  
+  # 基础训练参数
+  epochs: 3                          # 训练轮数
+  batch_size: 16                       # 批次大小（BGE-M3较大，建议4-8）
+  learning_rate: 1.0e-5              # 学习率
+  weight_decay: 0.01                 # 权重衰减
+  
+  # Warmup 配置
+  warmup_enabled: true               # 是否启用warmup
+  warmup_ratio: 0.1                  # warmup占比 (0.1 = 10%)
+  warmup_steps: null                 # 指定warmup步数 (优先于warmup_ratio)
+  
+  # LR Decay 配置
+  lr_scheduler_type: "cosine"        # 调度器类型: linear, cosine, constant
+  
+  # 早停配置
+  early_stopping_enabled: true       # 是否启用早停
+  early_stopping_patience: 3         # 早停耐心值
+  early_stopping_min_delta: 0.0001   # 最小改善幅度
+  
+  # 梯度配置
+  gradient_checkpointing: false        # 梯度检查点 (节省显存但降低速度)
+  gradient_clipping: 1.0             # 梯度裁剪阈值, null表示不裁剪
+  gradient_accumulation_steps: 8     # 梯度累积步数（等效batch_size=4*8=32）
+  
+  # 日志配置
+  logging_steps: 1                  # 日志记录间隔
+  log_gradients: false               # 是否记录梯度信息
+  log_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/logs/12.6_train_all"  # 日志目录
+  
+  # 保存配置
+  save_steps: 30                    # 检查点保存间隔
+  save_total_limit: 3                # 最多保留检查点数量
+  eval_steps: 30                    # 验证间隔
+  
+  # 设备配置
+  device: "npu:0"                    # 设备: npu:0, cuda:0, cpu (ASCEND_RT_VISIBLE_DEVICES映射后的逻辑设备)
+  fp16: false                        # 混合精度训练
+  
+  # 损失函数配置
+  temperature: 0.02                  # InfoNCE温度参数
+  loss_type: "infonce"               # 损失类型: infonce, triplet, cosine, mnrl
+

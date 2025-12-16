@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "\"Hello Ryan, nice to meet you. How are you settling in? ",
+      "raw_text": "\"Hello Ryan, nice to meet you. How are you settling in? ",
+      "speaker": "Daniel Carter",
+      "clean_text": "Hey Ryan, great to meet you! How’s it going?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "It's great to meet you, Daniel! Yesterday, I placed second at the state debate championship. Do you enjoy debating?",
+      "raw_text": "It's great to meet you, Daniel! Yesterday, I placed second at the state debate championship. Do you enjoy debating?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Hey, nice to meet you, Daniel! I got second place at the state debate championship yesterday. Do you like debating?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Congratulations, Ryan! That's impressive. I used to enjoy debating in college. How did you find the experience?",
+      "raw_text": "Congratulations, Ryan! That's impressive. I used to enjoy debating in college. How did you find the experience?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Nice job, Ryan! I loved debating in college. How was it for you?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "It was exhilarating! Debating the opposition on immigration worth a challenge. Did you have a memorable debate session back in college?",
+      "raw_text": "It was exhilarating! Debating the opposition on immigration worth a challenge. Did you have a memorable debate session back in college?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "It was so much fun! Debating the other side on immigration was quite the challenge. Did you ever have a memorable debate in college?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Certainly! Yes, I debated on economic policies way back when I was about twenty. It was enlightening. Do you still find debating challenging?",
+      "raw_text": "Certainly! Yes, I debated on economic policies way back when I was about twenty. It was enlightening. Do you still find debating challenging?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Sure! I used to debate economic stuff when I was around 20. It was eye-opening. Do you still find debating tough?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "I thrive on the challenge! You learn so much. I also organized a parish service day with friends. Ever done something similar?",
+      "raw_text": "I thrive on the challenge! You learn so much. I also organized a parish service day with friends. Ever done something similar?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "I love a good challenge. You learn a lot. I also set up a parish service day with friends. Have you ever tried something like that?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "I volunteered back in Chicago. Speaking of challenges, we're settling in Tokyo. Here’s Lucas at the Meiji Shrine last month. ",
+      "raw_text": "I volunteered back in Chicago. Speaking of challenges, we're settling in Tokyo. Here’s Lucas at the Meiji Shrine last month. ",
+      "speaker": "Daniel Carter",
+      "clean_text": "I helped out in Chicago. We're getting used to life in Tokyo now. Here's Lucas at the Meiji Shrine a month ago.",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "That's amazing, Tokyo must be quite the experience! [shares a photo of his parish group at the service day downtown, helping at a shelter two weeks ago. Everyone is smiling, holding food boxes.] Ever volunteered with your family like that?",
+      "raw_text": "That's amazing, Tokyo must be quite the experience! [shares a photo of his parish group at the service day downtown, helping at a shelter two weeks ago. Everyone is smiling, holding food boxes.] Ever volunteered with your family like that?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Wow, Tokyo sounds awesome! Have you ever done volunteer work with your family?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Tokyo is indeed an exciting place, Ryan! We've done some volunteering back in our hometown, mainly with local food banks, but not yet since moving here. Your work at the shelter looks impactful. Do you have any tips on finding good volunteer opportunities in a new city?",
+      "raw_text": "Tokyo is indeed an exciting place, Ryan! We've done some volunteering back in our hometown, mainly with local food banks, but not yet since moving here. Your work at the shelter looks impactful. Do you have any tips on finding good volunteer opportunities in a new city?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Tokyo seems really cool, Ryan! Back home, we used to help out at food banks, but haven't done much volunteering since moving here. Your shelter work looks awesome. Got any advice on finding volunteer gigs in a new city?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "In Tokyo, maybe start with local churches or community centers. Did Lucas adapt well in Tokyo already?",
+      "raw_text": "In Tokyo, maybe start with local churches or community centers. Did Lucas adapt well in Tokyo already?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "In Tokyo, why not check out local churches or community centers? Has Lucas settled in well there yet?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Hey Daniel! Ever since our chat, I've considered volunteering for more service days at shelters. How's life in Tokyo treating you?",
+      "raw_text": "Hey Daniel! Ever since our chat, I've considered volunteering for more service days at shelters. How's life in Tokyo treating you?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Hey Daniel! After our talk, I’m thinking about helping out at shelters more. How’s Tokyo?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "That's wonderful to hear, Ryan. I've started Japanese classes in Minato this Monday. It feels positive but challenging. [shares a photo of classroom with a whiteboard displaying basic Japanese sentences, with some instructional posters on the walls].",
+      "raw_text": "That's wonderful to hear, Ryan. I've started Japanese classes in Minato this Monday. It feels positive but challenging. [shares a photo of classroom with a whiteboard displaying basic Japanese sentences, with some instructional posters on the walls].",
+      "speaker": "Daniel Carter",
+      "clean_text": "That's awesome, Ryan! I started Japanese classes in Minato on Monday. It's tough but feels good.",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "That's really exciting, Daniel! How are the classes going so far? Japanese seems challenging but rewarding. Got any motivation tips?",
+      "raw_text": "That's really exciting, Daniel! How are the classes going so far? Japanese seems challenging but rewarding. Got any motivation tips?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "That's awesome, Daniel! How are your classes going? Japanese looks tough but worth it. Any tips to stay motivated?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "The classes demand focus; finding parallels with English helps. Conversing daily with Mia and Lucas boosts my confidence. ",
+      "raw_text": "The classes demand focus; finding parallels with English helps. Conversing daily with Mia and Lucas boosts my confidence. ",
+      "speaker": "Daniel Carter",
+      "clean_text": "Pay attention in class and connect it to English stuff. Chatting with Mia and Lucas every day really pumps up my confidence.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "Oh, come to think of it, bravery's key too! I added immigration debate clips on our chapel's board. Seen it?",
+      "raw_text": "Oh, come to think of it, bravery's key too! I added immigration debate clips on our chapel's board. Seen it?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Oh right, bravery matters too! I put some immigration debate clips on our chapel's board. Have you seen them?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Not yet, but I'll check them out this week. Debating was thrilling. Saturday glee watching pros during college days! Tell more about your chapel group.",
+      "raw_text": "Not yet, but I'll check them out this week. Debating was thrilling. Saturday glee watching pros during college days! Tell more about your chapel group.",
+      "speaker": "Daniel Carter",
+      "clean_text": "Not yet, but I'll check them out this week. I loved debating back in college, especially watching the pros on Saturdays! Tell me more about your chapel group.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "We meet every Sunday after mass for discussions. Debating immigration stirred some great dialogue last Friday. Are there discussion groups in Tokyo too?",
+      "raw_text": "We meet every Sunday after mass for discussions. Debating immigration stirred some great dialogue last Friday. Are there discussion groups in Tokyo too?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "We hang out every Sunday after church to chat. Talking about immigration last Friday was really interesting. Do they have discussion groups in Tokyo too?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "While I'm still exploring the city, I aim to join local discussion groups. Knowing about such experiences is enriching, right?",
+      "raw_text": "While I'm still exploring the city, I aim to join local discussion groups. Knowing about such experiences is enriching, right?",
+      "speaker": "Daniel Carter",
+      "clean_text": "I want to check out some local discussion groups while I explore the city. Sounds fun, right?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Do it! Local groups will be a great way to dive into Tokyo's culture! Share more, I’m curious.",
+      "raw_text": "Do it! Local groups will be a great way to dive into Tokyo's culture! Share more, I’m curious.",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Join a local group to explore Tokyo's culture! Tell me more, I'm interested.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Sorry, there's been a misunderstanding. It seems I made a mistake. Let me know more details, if that's what we've been discussing before!",
+      "raw_text": "Sorry, there's been a misunderstanding. It seems I made a mistake. Let me know more details, if that's what we've been discussing before!",
+      "speaker": "Daniel Carter",
+      "clean_text": "Oops, I messed up. Can you tell me more about what we were talking about?",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Last Friday, I gave an omiyage to Mrs. Nakamura. It felt wonderful to connect more genuinely. How are your connections back home developing?",
+      "raw_text": "Last Friday, I gave an omiyage to Mrs. Nakamura. It felt wonderful to connect more genuinely. How are your connections back home developing?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Last Friday, I gave Mrs. Nakamura a gift. It felt great to connect with her. How are things going with people back home?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Recently, my discussion group's immigration debate stirred emotions. Engaging deeply with contrasting views was enlightening, but felt intense. Do you encounter similar experiences?",
+      "raw_text": "Recently, my discussion group's immigration debate stirred emotions. Engaging deeply with contrasting views was enlightening, but felt intense. Do you encounter similar experiences?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Recently, my discussion group's immigration debate got pretty heated. It was eye-opening to engage with different viewpoints, but also intense. Do you ever experience stuff like that?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Not much really. I enjoy watching debates because they expand my perspective without intense back-and-forth. What do you think?",
+      "raw_text": "Not much really. I enjoy watching debates because they expand my perspective without intense back-and-forth. What do you think?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Not much, just like watching debates to see different perspectives. What about you?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "Last Friday, I questioned my groupthink aversion; it feels lonely at times among familiar faces and unified stances. Do you ever feel isolated?",
+      "raw_text": "Last Friday, I questioned my groupthink aversion; it feels lonely at times among familiar faces and unified stances. Do you ever feel isolated?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Last Friday, I wondered if I should stop avoiding groupthink; sometimes it's lonely being the odd one out. Do you ever feel left out?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Relocating felt isolating, especially language barriers. But connections like with Mrs. Nakamura help. Any recent moments made you reconnect?",
+      "raw_text": "Relocating felt isolating, especially language barriers. But connections like with Mrs. Nakamura help. Any recent moments made you reconnect?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Moving was lonely because of language problems, but knowing people like Mrs. Nakamura really helped. Had any recent moments that made you feel connected again?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Thinking about last Friday's debate, I felt deeply connected discussing differing perspectives on immigration. It reminded me of the warmth from spirited dinner conversations with my family. I started assisting more in community efforts and it's comforting to contribute back. What bonds have surprised you the most recently while in Tokyo?",
+      "raw_text": "Thinking about last Friday's debate, I felt deeply connected discussing differing perspectives on immigration. It reminded me of the warmth from spirited dinner conversations with my family. I started assisting more in community efforts and it's comforting to contribute back. What bonds have surprised you the most recently while in Tokyo?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Last Friday's debate on immigration felt like the fun family talks we used to have. Now, I'm helping out more in the community, and it's nice to give back. What connections have surprised you recently in Tokyo?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Handing Mrs. Nakamura an omiyage led to shared tea—a perfect cultural moment amidst my Embassy Apartments routine. Do similar bonds inspire you?",
+      "raw_text": "Handing Mrs. Nakamura an omiyage led to shared tea—a perfect cultural moment amidst my Embassy Apartments routine. Do similar bonds inspire you?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Giving Mrs. Nakamura a gift led to us sharing tea—a nice break from my usual Embassy Apartments routine. Do you make connections like this?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Although volunteering at the shelter downtown was rewarding, like Friday's debate, it doesn't replace how home feels. I’m aiming to deepen community connections by summer. How about you expanding your roots in Tokyo?",
+      "raw_text": "Although volunteering at the shelter downtown was rewarding, like Friday's debate, it doesn't replace how home feels. I’m aiming to deepen community connections by summer. How about you expanding your roots in Tokyo?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Helping at the local shelter is nice, but it can't beat being home. I'm hoping to make more community connections by summer. What about you growing your ties in Tokyo?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "I'm planning to join local discussion groups to engage more meaningfully with the community here in Tokyo. Redbreasts have been intriguing in Japan, by the way. It's all part of settling down, finding things that intrinsically enrich our experiences. It's good you have been able to reflect during the immigration debate, what's something you learned recently?",
+      "raw_text": "I'm planning to join local discussion groups to engage more meaningfully with the community here in Tokyo. Redbreasts have been intriguing in Japan, by the way. It's all part of settling down, finding things that intrinsically enrich our experiences. It's good you have been able to reflect during the immigration debate, what's something you learned recently?",
+      "speaker": "Daniel Carter",
+      "clean_text": "I'm thinking of joining some local groups to get more involved in Tokyo. Also, I've noticed robins in Japan are pretty interesting! Anyway, it's part of settling in and finding stuff that makes life better. It's cool you've been thinking about the immigration debate. What's something new you've picked up lately?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "I've started reading historical accounts on faith's role in politics. It's helped me think deeper about our discussions. What's the latest book you enjoyed?",
+      "raw_text": "I've started reading historical accounts on faith's role in politics. It's helped me think deeper about our discussions. What's the latest book you enjoyed?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "I've been reading about faith in politics. It's got me thinking more about our talks. What's the last book you liked?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Yesterday, I discussed logistics strategies with Hiroshi Saito. Found a gap. Proud but a bit stressed. Have tips for balance?",
+      "raw_text": "Yesterday, I discussed logistics strategies with Hiroshi Saito. Found a gap. Proud but a bit stressed. Have tips for balance?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Talked logistics with Hiroshi Saito yesterday. Found a gap. Feeling proud but a bit stressed. Any tips for balance?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "That's impressive, adapting to a new culture can be daunting! Balance has been tricky for me too since our last chat; I'm contemplating more shelter volunteering, which may prove overwhelming because I like to really invest in what I commit to. Balancing a part-time job, family engagement, hobbies, debate, and keeping up with faith-related readings is constantly challenging. How do you find it with your Japanese classes? Any tips for managing multiple commitments effectively?",
+      "raw_text": "That's impressive, adapting to a new culture can be daunting! Balance has been tricky for me too since our last chat; I'm contemplating more shelter volunteering, which may prove overwhelming because I like to really invest in what I commit to. Balancing a part-time job, family engagement, hobbies, debate, and keeping up with faith-related readings is constantly challenging. How do you find it with your Japanese classes? Any tips for managing multiple commitments effectively?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Wow, adapting to a new culture is tough! I've also been finding balance hard since we last talked. I'm thinking about volunteering at a shelter, but it might be too much since I like to dive deep into my commitments. Juggling a part-time job, family, hobbies, debate, and faith stuff is a constant struggle. How are your Japanese classes going? Got any tips on handling a bunch of things at once?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Japanese classes are demanding but rewarding. Time management with detailed schedules helps. I recommend prioritizing family and personal growth. How about a co-volunteering effort at a local shelter to support each other?",
+      "raw_text": "Japanese classes are demanding but rewarding. Time management with detailed schedules helps. I recommend prioritizing family and personal growth. How about a co-volunteering effort at a local shelter to support each other?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Japanese classes can be tough but worth it. Having a schedule helps. Family time and self-improvement are key. Maybe we can volunteer together at a local shelter for support?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Volunteering together sounds great! It would strengthen our commitment and perspective. Recently, I helped organize a parish service day and loved it. Also, check this out: [shares a photo of a bustling local shelter, full of volunteers and packages of donated food]. How do local volunteer opportunities in Tokyo compare to the ones back home?",
+      "raw_text": "Volunteering together sounds great! It would strengthen our commitment and perspective. Recently, I helped organize a parish service day and loved it. Also, check this out: [shares a photo of a bustling local shelter, full of volunteers and packages of donated food]. How do local volunteer opportunities in Tokyo compare to the ones back home?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Volunteering together sounds awesome! It'll help us stay committed and see things differently. I recently organized a parish service day and really enjoyed it. Also, take a look at this: . How do local volunteer opportunities in Tokyo stack up against the ones back home?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "It's intriguing to see her in front of the buffet! Volunteering elevates community ties, evoking fond memories here. Opportunities in Tokyo like food banks are unique yet meaningful, broadening perspectives further enrich community impact. Have you had any memorable experiences from your parish service days?",
+      "raw_text": "It's intriguing to see her in front of the buffet! Volunteering elevates community ties, evoking fond memories here. Opportunities in Tokyo like food banks are unique yet meaningful, broadening perspectives further enrich community impact. Have you had any memorable experiences from your parish service days?",
+      "speaker": "Daniel Carter",
+      "clean_text": "It's cool to watch her at the buffet! Helping out boosts community vibes and brings back good memories. Food banks in Tokyo are different but awesome ways to make a difference, opening your mind to new ideas. Got any good stories from your parish service days?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "When organizing the parish service day, my best friend Marcus and I painted walls at the shelter, connecting deeper. These moments strengthen my beliefs and community bonds. Any memorable Tokyo moments for you lately?[shares a photo of newly painted walls where Marcus is seen holding a paintbrush.]",
+      "raw_text": "When organizing the parish service day, my best friend Marcus and I painted walls at the shelter, connecting deeper. These moments strengthen my beliefs and community bonds. Any memorable Tokyo moments for you lately?[shares a photo of newly painted walls where Marcus is seen holding a paintbrush.]",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Marcus and I painted walls at the shelter during the parish service day, which was a cool experience that made us feel closer. Have you had any unforgettable moments in Tokyo lately?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "That sounds like a meaningful experience, Ryan! I'd say a memorable moment for me here in Tokyo was seeing Lucas's excitement the first time we visited Meiji Shrine together. He was fascinated by the tradition and tranquility of the place. Have you ever had a similar experience visiting a historic or cultural site?",
+      "raw_text": "That sounds like a meaningful experience, Ryan! I'd say a memorable moment for me here in Tokyo was seeing Lucas's excitement the first time we visited Meiji Shrine together. He was fascinated by the tradition and tranquility of the place. Have you ever had a similar experience visiting a historic or cultural site?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Wow, Ryan, that sounds awesome! For me, a standout moment in Tokyo was when Lucas got super excited the first time we checked out Meiji Shrine. He really dug the vibe there. Have you ever visited a cool historical or cultural spot like that?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "One memorable spot was Independence Hall in Philadelphia when I was ten. A history lover's paradise that inspires civic pride. What's next on your Tokyo explore list?",
+      "raw_text": "One memorable spot was Independence Hall in Philadelphia when I was ten. A history lover's paradise that inspires civic pride. What's next on your Tokyo explore list?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "When I was ten, I really loved visiting Independence Hall in Philly. It's a great place for history buffs! What's next on your Tokyo bucket list?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Next on my Tokyo bucket list is checking out the Tokyo National Museum. I'm curious about its rich history and culture. Have any recommendations for must-see exhibits?",
+      "raw_text": "Next on my Tokyo bucket list is checking out the Tokyo National Museum. I'm curious about its rich history and culture. Have any recommendations for must-see exhibits?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Next up in Tokyo, I want to hit the Tokyo National Museum. Got any tips on cool exhibits to check out?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I’d suggest the Edo-period exhibits. They capture Japan's rich history beautifully. Ever find a new perspective in a museum visit?",
+      "raw_text": "I’d suggest the Edo-period exhibits. They capture Japan's rich history beautifully. Ever find a new perspective in a museum visit?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "I'd check out the Edo-period exhibits. They're a cool look at Japan's history. Ever see things differently at a museum?",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Yesterday, I organized a parish service day, Daniel. It made me reflect on how service can uplift communities. What's your take on volunteering shaping cultures, especially in a vibrant place like Tokyo?",
+      "raw_text": "Yesterday, I organized a parish service day, Daniel. It made me reflect on how service can uplift communities. What's your take on volunteering shaping cultures, especially in a vibrant place like Tokyo?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Hey Daniel, yesterday I set up a service day at the parish, and it got me thinking about how volunteering can really impact communities. What do you think about how volunteering changes cultures, especially in a buzzing city like Tokyo?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "I think volunteering bridges cultural gaps, sometimes quicker than formal interactions. Recently, using Japanese with Keiko Yamamoto felt empowering and deepened our connection, similar to volunteering's impact.",
+      "raw_text": "I think volunteering bridges cultural gaps, sometimes quicker than formal interactions. Recently, using Japanese with Keiko Yamamoto felt empowering and deepened our connection, similar to volunteering's impact.",
+      "speaker": "Daniel Carter",
+      "clean_text": "Volunteering helps bridge cultural gaps fast. Speaking Japanese with Keiko Yamamoto recently felt great and brought us closer, like what volunteering does.",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Volunteering fosters deep connections. It fueled unity in our recent parish service day here, truly changing perspectives. Do you have a favorite volunteering memory?",
+      "raw_text": "Volunteering fosters deep connections. It fueled unity in our recent parish service day here, truly changing perspectives. Do you have a favorite volunteering memory?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Volunteering brings people together. Our recent parish service day really showed that. Got any favorite volunteering stories?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "A favorite moment is teaching skills at a food bank charity back home. Gave me a sense of unity and purpose. Haven't resumed yet here, though. What's a memorable one for you?",
+      "raw_text": "A favorite moment is teaching skills at a food bank charity back home. Gave me a sense of unity and purpose. Haven't resumed yet here, though. What's a memorable one for you?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Teaching at the food bank was awesome, but still need to start doing it here. Any cool moments you remember?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "When our service day volunteers painted murals at the local shelter, seeing the residents' smiles was unforgettable. Any unique mural projects in Tokyo?",
+      "raw_text": "When our service day volunteers painted murals at the local shelter, seeing the residents' smiles was unforgettable. Any unique mural projects in Tokyo?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Our volunteers painted murals at the local shelter, and the residents' smiles were unforgettable. Know of any cool mural projects in Tokyo?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Last Friday, I saw a colorful mural at Shibuya Bookstore. Let's explore such art projects together sometime next month!",
+      "raw_text": "Last Friday, I saw a colorful mural at Shibuya Bookstore. Let's explore such art projects together sometime next month!",
+      "speaker": "Daniel Carter",
+      "clean_text": "Saw a cool mural at Shibuya Bookstore last Friday. Let's check out some art stuff together next month!",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "When I think of Tokyo, I do think of ongoing art... Have you explored any Tajikis' or Shibuya Books?",
+      "raw_text": "When I think of Tokyo, I do think of ongoing art... Have you explored any Tajikis' or Shibuya Books?",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Tokyo makes me think of art. Have you checked out Tajikis or Shibuya Books?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Ryan, I've been to Shibuya Books, and that mural ignited curiosity. Here's a photo from that visit.",
+      "raw_text": "Ryan, I've been to Shibuya Books, and that mural ignited curiosity. Here's a photo from that visit.",
+      "speaker": "Daniel Carter",
+      "clean_text": "Hey Ryan, I checked out Shibuya Books and saw this cool mural. Here's a pic!",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Last Wednesday, Marcus and I painted abstract art for a friend. Here's the unexpected twist!",
+      "raw_text": "Last Wednesday, Marcus and I painted abstract art for a friend. Here's the unexpected twist!",
+      "speaker": "Ryan O'Connor",
+      "clean_text": "Last Wednesday, Marcus and I painted some abstract art for a friend. Here's the surprise!",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Seeing Marcus's work sounds fantastic, Ryan! Sharing my progress on Japanese feels great with Keiko. How's working with Marcus going?",
+      "raw_text": "Seeing Marcus's work sounds fantastic, Ryan! Sharing my progress on Japanese feels great with Keiko. How's working with Marcus going?",
+      "speaker": "Daniel Carter",
+      "clean_text": "Marcus's work sounds awesome, Ryan! I'm enjoying sharing my Japanese progress with Keiko. How are things with Marcus?",
+      "dia_id": "D5:10"
+    }
+  ]
+}

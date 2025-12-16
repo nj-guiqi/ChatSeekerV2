@@ -1,0 +1,1394 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Ethan! Do you like playing soccer? I scored the winning goal in a school soccer tournament last Wednesday! Have you ever played a sport that you love?",
+      "raw_text": "Hey Ethan! Do you like playing soccer? I scored the winning goal in a school soccer tournament last Wednesday! Have you ever played a sport that you love?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! Do you like soccer? I scored the winning goal at the school tournament last Wednesday! Ever played a sport you really love?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Wow, that's awesome, Alex! Yeah, I love soccer—I won a medal at a local tournament last Wednesday! What team do you play for?",
+      "raw_text": "Wow, that's awesome, Alex! Yeah, I love soccer—I won a medal at a local tournament last Wednesday! What team do you play for?",
+      "speaker": "Ethan",
+      "clean_text": "That's cool, Alex! I love soccer too—I won a medal at a tournament last week. What team do you play for?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "I'm playing for my school's team, it's really fun! Have you practiced any special moves lately? [shares a photo of Alex posing with his school's soccer team]",
+      "raw_text": "I'm playing for my school's team, it's really fun! Have you practiced any special moves lately? [shares a photo of Alex posing with his school's soccer team]",
+      "speaker": "Alex",
+      "clean_text": "I'm on the school team—it's a blast! Tried any cool moves lately?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Wow, that's awesome, Alex! Being on the school team must be so much fun. I bet your soccer skills are getting really good. Are you guys preparing for any upcoming matches?",
+      "raw_text": "Wow, that's awesome, Alex! Being on the school team must be so much fun. I bet your soccer skills are getting really good. Are you guys preparing for any upcoming matches?",
+      "speaker": "Ethan",
+      "clean_text": "That's cool, Alex! Being on the school team sounds fun. Your soccer skills must be getting pretty good. Got any matches coming up?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Well, no games planned yet, but I played soccer in the backyard with Jorge yesterday! How'd your last match go? [shares a photo of Alex and Jorge smiling in the backyard with a soccer ball between them]",
+      "raw_text": "Well, no games planned yet, but I played soccer in the backyard with Jorge yesterday! How'd your last match go? [shares a photo of Alex and Jorge smiling in the backyard with a soccer ball between them]",
+      "speaker": "Alex",
+      "clean_text": "No games lined up, just kicked a soccer ball with Jorge in the backyard yesterday. How was your last game?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "That sounds fun! My last game was intense—we won 3-2. Do you play any video games too, or do you prefer playing soccer in real life?",
+      "raw_text": "That sounds fun! My last game was intense—we won 3-2. Do you play any video games too, or do you prefer playing soccer in real life?",
+      "speaker": "Ethan",
+      "clean_text": "That sounds cool! My last game was a tight 3-2 win. Do you play video games or just stick to real soccer?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "I enjoy both, though kicking around in real life is a bit more thrilling. Played any soccer video games recently?",
+      "raw_text": "I enjoy both, though kicking around in real life is a bit more thrilling. Played any soccer video games recently?",
+      "speaker": "Alex",
+      "clean_text": "I like both, but playing in real life is more exciting. Have you played any soccer video games lately?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Honestly, no, I prefer outdoor games. I love the fresh air when I'm playing soccer. Check this out: [shares a photo of me with Max at the park last Friday] How often do you get outdoors to play?",
+      "raw_text": "Honestly, no, I prefer outdoor games. I love the fresh air when I'm playing soccer. Check this out: [shares a photo of me with Max at the park last Friday] How often do you get outdoors to play?",
+      "speaker": "Ethan",
+      "clean_text": "Nah, I like outdoor games better. Playing soccer in the fresh air is the best. How often do you get outside to play?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Hey Ethan! I totally agree, playing soccer outside is awesome! I try to get outside as much as I can, especially after school. By the way, is the road in your photo close to where you usually play soccer or explore?",
+      "raw_text": "Hey Ethan! I totally agree, playing soccer outside is awesome! I try to get outside as much as I can, especially after school. By the way, is the road in your photo close to where you usually play soccer or explore?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! I agree, playing soccer outside is great! I try to get out after school a lot. Is that road in your pic near where you play or hang out?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Yeah, the road's near the field where I play soccer with my friends after school. What outdoor spot do you visit most often?",
+      "raw_text": "Yeah, the road's near the field where I play soccer with my friends after school. What outdoor spot do you visit most often?",
+      "speaker": "Ethan",
+      "clean_text": "The road's by the field where I play soccer with friends after school. What outdoor spot do you hang out at the most?",
+      "dia_id": "D1:10"
+    },
+    {
+      "text": "I usually hang out in my backyard where Max joins in the fun. Do you have any pets too? [shares a photo of Max playing with a soccer ball outside]",
+      "raw_text": "I usually hang out in my backyard where Max joins in the fun. Do you have any pets too? [shares a photo of Max playing with a soccer ball outside]",
+      "speaker": "Alex",
+      "clean_text": "I usually chill in my backyard with Max. Do you have any pets?",
+      "dia_id": "D1:11"
+    },
+    {
+      "text": "I see you also have a Max! That's awesome. I have a Max too, but he's a Springer Spaniel. Do you play soccer often with your friends like in the photo?",
+      "raw_text": "I see you also have a Max! That's awesome. I have a Max too, but he's a Springer Spaniel. Do you play soccer often with your friends like in the photo?",
+      "speaker": "Ethan",
+      "clean_text": "Hey, I see you have a Max too! That's cool. Mine's a Springer Spaniel. Do you play soccer a lot with your friends like in the pic?",
+      "dia_id": "D1:12"
+    },
+    {
+      "text": "Yes, Jorge and I often play soccer in our backyard like that! Have you taught your Springer Spaniel any tricks?",
+      "raw_text": "Yes, Jorge and I often play soccer in our backyard like that! Have you taught your Springer Spaniel any tricks?",
+      "speaker": "Alex",
+      "clean_text": "Yeah, Jorge and I play soccer in the backyard all the time! Has your Springer Spaniel learned any tricks?",
+      "dia_id": "D1:13"
+    },
+    {
+      "text": "Max knows how to fetch and can even jump through hoops. Any cool backyard games you play?",
+      "raw_text": "Max knows how to fetch and can even jump through hoops. Any cool backyard games you play?",
+      "speaker": "Ethan",
+      "clean_text": "Max can fetch and jump through hoops. Got any fun backyard games?",
+      "dia_id": "D1:14"
+    },
+    {
+      "text": "We do races around the yard, which is such a blast! Do you take Max with you on walks?",
+      "raw_text": "We do races around the yard, which is such a blast! Do you take Max with you on walks?",
+      "speaker": "Alex",
+      "clean_text": "We race around the yard—it's a blast! Do you take Max on walks?",
+      "dia_id": "D1:15"
+    },
+    {
+      "text": "Yep, every evening down the nearby trail. What's Max's favorite game to play?[END]",
+      "raw_text": "Yep, every evening down the nearby trail. What's Max's favorite game to play?[END]",
+      "speaker": "Ethan",
+      "clean_text": "Yep, every evening down the nearby trail. What's Max's favorite game to play?",
+      "dia_id": "D1:16"
+    },
+    {
+      "text": "Max loves fetch with his squeaky toy. Does your Springer Spaniel enjoy the same toys? [END]",
+      "raw_text": "Max loves fetch with his squeaky toy. Does your Springer Spaniel enjoy the same toys? [END]",
+      "speaker": "Alex",
+      "clean_text": "Max loves fetch with his squeaky toy. Does your Springer Spaniel enjoy the same toys? ",
+      "dia_id": "D1:17"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Hey Ethan! Last week a firefighter visited our school. It was amazing! I organized a fire safety presentation! Interested?",
+      "raw_text": "Hey Ethan! Last week a firefighter visited our school. It was amazing! I organized a fire safety presentation! Interested?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! A firefighter came to our school last week. I set up a fire safety talk. Wanna check it out?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "Hey Alex! That's awesome! I'm impressed with your initiative. So last Friday, I watched this documentary about farming. It sparked a few questions on animal safety and fire hazards on barns. Maybe you could help with that? Fires around animals scare me a lot. [shares a doodle of a farm landscape with a barn, roaming cows, and a pasture sunset]",
+      "raw_text": "Hey Alex! That's awesome! I'm impressed with your initiative. So last Friday, I watched this documentary about farming. It sparked a few questions on animal safety and fire hazards on barns. Maybe you could help with that? Fires around animals scare me a lot. [shares a doodle of a farm landscape with a barn, roaming cows, and a pasture sunset]",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex! That's awesome! Super cool you're taking initiative. So I caught this farming doc last Friday and it got me thinking about keeping animals safe and fire risks in barns. Could you help me out with that? Fires around animals really freak me out.",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "I'd love to help! Here's what I've shared in the class. It would be important to keep flammable materials like old newspapers far from heat sources. Hey Ethan! That sounds really fascinating. I can see why fire safety would be a big concern around animals. Have you learned any specific steps people can take to make barns safer from fires? Maybe I could ask a firefighter next time I visit a station![Here's me giving my class presentation—it was fun!](shares a photo of Alex standing in front of a class, holding fire safety brochures).",
+      "raw_text": "I'd love to help! Here's what I've shared in the class. It would be important to keep flammable materials like old newspapers far from heat sources. Hey Ethan! That sounds really fascinating. I can see why fire safety would be a big concern around animals. Have you learned any specific steps people can take to make barns safer from fires? Maybe I could ask a firefighter next time I visit a station![Here's me giving my class presentation—it was fun!](shares a photo of Alex standing in front of a class, holding fire safety brochures).",
+      "speaker": "Alex",
+      "clean_text": "Of course! Here's what I've told the class: Keep things that catch fire, like old newspapers, away from heat. Hey Ethan, fire safety around animals sounds super important. Have you learned any tips on keeping barns safe from fire? I might ask a firefighter next time I swing by the station! (shares a pic of Alex in front of a class with fire safety brochures).",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "The documentary highlighted cooling systems and extinguishers inside barns, which I found fascinating.[Shares a photo of a firefighting extinguisher labeled ABC]",
+      "raw_text": "The documentary highlighted cooling systems and extinguishers inside barns, which I found fascinating.[Shares a photo of a firefighting extinguisher labeled ABC]",
+      "speaker": "Ethan",
+      "clean_text": "The documentary showed barn cooling systems and extinguishers, which I thought were cool.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "Wow, that's interesting, Ethan! Do you think learning about fire extinguishers and cooling systems is helpful for both being a farm vet and a firefighter?",
+      "raw_text": "Wow, that's interesting, Ethan! Do you think learning about fire extinguishers and cooling systems is helpful for both being a farm vet and a firefighter?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, do you think knowing about fire extinguishers and cooling systems helps with being a farm vet and a firefighter?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Definitely! Knowledge keeps barns and patients safe. Maybe our pets could be mascots for animal fire safety! What's Max's reaction?",
+      "raw_text": "Definitely! Knowledge keeps barns and patients safe. Maybe our pets could be mascots for animal fire safety! What's Max's reaction?",
+      "speaker": "Ethan",
+      "clean_text": "Sure! Knowledge keeps everyone safe. Maybe our pets can be fire safety mascots! How does Max feel about that?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "How cool, Ethan! Max loves squeaky toys, maybe he'd wear a fire safety hat, which could be adorable! ",
+      "raw_text": "How cool, Ethan! Max loves squeaky toys, maybe he'd wear a fire safety hat, which could be adorable! ",
+      "speaker": "Alex",
+      "clean_text": "That's awesome, Ethan! Max loves squeaky toys and might look cute in a fire safety hat!",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "April is National Pet First Aid Awareness Month, blending pet care and safety perfectly. Maybe we can set up a fun pet-safety day with our school. Imagine teaching basic first-aid tips! What do you think, Alex?",
+      "raw_text": "April is National Pet First Aid Awareness Month, blending pet care and safety perfectly. Maybe we can set up a fun pet-safety day with our school. Imagine teaching basic first-aid tips! What do you think, Alex?",
+      "speaker": "Ethan",
+      "clean_text": "April's National Pet First Aid Awareness Month, all about pet care and safety. How about we plan a fun pet-safety day at school? We could show some cool first-aid tips! What do you think, Alex?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "I've been curious about pet care, Ethan. Max would love it! [shares a photo of Alex hugging Max] Think he'll be a hero?",
+      "raw_text": "I've been curious about pet care, Ethan. Max would love it! [shares a photo of Alex hugging Max] Think he'll be a hero?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, I've been wondering about pet care. Max would be into it! Do you think he'll be awesome?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Based on my October knowledge, I'd say yes, Max would be awesome. Pets bring such joy! Recently, I practiced CPR on stuffed animals for training. [shares a photo of a stuffed dog with a small first-aid kit] What do you think about having a first-aid practice drill for pets, like stuffed animals?",
+      "raw_text": "Based on my October knowledge, I'd say yes, Max would be awesome. Pets bring such joy! Recently, I practiced CPR on stuffed animals for training. [shares a photo of a stuffed dog with a small first-aid kit] What do you think about having a first-aid practice drill for pets, like stuffed animals?",
+      "speaker": "Ethan",
+      "clean_text": "I'd say yes, Max would be great. Pets are awesome! I recently practiced CPR with stuffed animals. What do you think about doing a pet first-aid drill on stuffed animals?",
+      "dia_id": "D2:10"
+    },
+    {
+      "text": "That sounds like a fun and useful idea, Ethan! How do you think we should start the pet first-aid drill?",
+      "raw_text": "That sounds like a fun and useful idea, Ethan! How do you think we should start the pet first-aid drill?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, cool idea! How should we kick off the pet first-aid practice?",
+      "dia_id": "D2:11"
+    },
+    {
+      "text": "We can start with CPR basics for pets! How about creating a demo video?",
+      "raw_text": "We can start with CPR basics for pets! How about creating a demo video?",
+      "speaker": "Ethan",
+      "clean_text": "Let's kick things off with some CPR basics for pets. Want to make a demo video?",
+      "dia_id": "D2:12"
+    },
+    {
+      "text": "Last month I taught my class some fire safety tricks. I could record Max doing something similar! [shares a picture of Max with his favorite squeaky toy in front of an 'Emergency Mustering Station']",
+      "raw_text": "Last month I taught my class some fire safety tricks. I could record Max doing something similar! [shares a picture of Max with his favorite squeaky toy in front of an 'Emergency Mustering Station']",
+      "speaker": "Alex",
+      "clean_text": "Last month I showed my class some fire safety tips. I should film Max doing it too!",
+      "dia_id": "D2:13"
+    },
+    {
+      "text": "Sure Alex! Max would definitely make fire safety tips fun. By the way, that's a cool rubber duck keychain! Where did you get it? I'll try including CPR tips and maybe Max digging could be part of it!",
+      "raw_text": "Sure Alex! Max would definitely make fire safety tips fun. By the way, that's a cool rubber duck keychain! Where did you get it? I'll try including CPR tips and maybe Max digging could be part of it!",
+      "speaker": "Ethan",
+      "clean_text": "Sure, Alex! Max would totally make fire safety tips a blast. Love your rubber duck keychain—where'd you snag it? I'll toss in some CPR tips and maybe have Max doing some digging too!",
+      "dia_id": "D2:14"
+    },
+    {
+      "text": "I found the rubber duck keychain at a community fair last year. I'm excited for Max's digging adventure! How about your Max?",
+      "raw_text": "I found the rubber duck keychain at a community fair last year. I'm excited for Max's digging adventure! How about your Max?",
+      "speaker": "Alex",
+      "clean_text": "Got a rubber duck keychain at a fair last year! Can't wait for Max's digging fun. What about your Max?",
+      "dia_id": "D2:15"
+    },
+    {
+      "text": "Max's happiest pretending he's a treasure hunter; last Saturday, he found a stick buried way deep. It was priceless watching him! Want to coordinate fun stuff for pet-drill and \"films-crew\" play? [Shares a photo of Max carrying the freshly found stick with a proud expression].",
+      "raw_text": "Max's happiest pretending he's a treasure hunter; last Saturday, he found a stick buried way deep. It was priceless watching him! Want to coordinate fun stuff for pet-drill and \"films-crew\" play? [Shares a photo of Max carrying the freshly found stick with a proud expression].",
+      "speaker": "Ethan",
+      "clean_text": "Max loves pretending to be a treasure hunter. Last Saturday, he dug up a stick really deep. It was hilarious to see! Want to plan some fun pet-drill and \"film crew\" games?",
+      "dia_id": "D2:16"
+    },
+    {
+      "text": "That sounds like a blast! Max and I love being adventurous too. Do you think a Bichon Frise would enjoy playing treasure hunter with a Springer Spaniel? Also, is the pug in your photo one of your friends' dogs? We should try some pet-drill games next week in my backyard!",
+      "raw_text": "That sounds like a blast! Max and I love being adventurous too. Do you think a Bichon Frise would enjoy playing treasure hunter with a Springer Spaniel? Also, is the pug in your photo one of your friends' dogs? We should try some pet-drill games next week in my backyard!",
+      "speaker": "Alex",
+      "clean_text": "Sounds fun! Max and I love adventure too. Do you think a Bichon Frise would like playing treasure hunter with a Springer Spaniel? Is the pug in your pic a friend’s dog? Let’s play some pet games in my backyard next week!",
+      "dia_id": "D2:17"
+    },
+    {
+      "text": "It's a friend's pug, super curious. Springer Spaniels and Bichons would be great buddies! Excited for backyard games! [END]",
+      "raw_text": "It's a friend's pug, super curious. Springer Spaniels and Bichons would be great buddies! Excited for backyard games! [END]",
+      "speaker": "Ethan",
+      "clean_text": "It's a friend's pug, super curious. Springer Spaniels and Bichons would be great buddies! Excited for backyard games! ",
+      "dia_id": "D2:18"
+    },
+    {
+      "text": "Hey Ethan! Backyard games sound epic, and I think our pets will have a blast. What time works best for next week?[END]",
+      "raw_text": "Hey Ethan! Backyard games sound epic, and I think our pets will have a blast. What time works best for next week?[END]",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! Backyard games sound epic, and I think our pets will have a blast. What time works best for next week?",
+      "dia_id": "D2:19"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Ethan, have you ever been to a science museum? I visited one recently with my mom, and it was amazing! I got really fascinated by human anatomy. ",
+      "raw_text": "Ethan, have you ever been to a science museum? I visited one recently with my mom, and it was amazing! I got really fascinated by human anatomy. ",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, have you ever checked out a science museum? I went with my mom and it was awesome! I got super into human anatomy stuff.",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "That's cool, Alex! I joined a veterinary internship last week, learning about anatomy in animals. It's truly fascinating!",
+      "raw_text": "That's cool, Alex! I joined a veterinary internship last week, learning about anatomy in animals. It's truly fascinating!",
+      "speaker": "Ethan",
+      "clean_text": "That's awesome, Alex! I started a vet internship last week and I'm learning a lot about animal anatomy. It's super interesting!",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Wow! A vet internship sounds amazing! I read a book about the human body after the museum trip. Here, look at this photo. [shares an image of an illustration from the anatomy book showing the human skeleton].",
+      "raw_text": "Wow! A vet internship sounds amazing! I read a book about the human body after the museum trip. Here, look at this photo. [shares an image of an illustration from the anatomy book showing the human skeleton].",
+      "speaker": "Alex",
+      "clean_text": "Wow! A vet internship seems awesome! I checked out a book on the human body after the museum. Here, check out this pic.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "That's so cool, Alex! The human body is fascinating. Did you learn anything interesting from the book? That’s really insightful for pet safety day we’ve planned!",
+      "raw_text": "That's so cool, Alex! The human body is fascinating. Did you learn anything interesting from the book? That’s really insightful for pet safety day we’ve planned!",
+      "speaker": "Ethan",
+      "clean_text": "That's awesome, Alex! The human body is so interesting. Did you find anything cool in the book? That’s handy for our pet safety day!",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "While reading the book, I found that the heart pumps over 2000 gallons daily! Here's my reading pic.[shares a photo of himself by the book shelf]",
+      "raw_text": "While reading the book, I found that the heart pumps over 2000 gallons daily! Here's my reading pic.[shares a photo of himself by the book shelf]",
+      "speaker": "Alex",
+      "clean_text": "I learned the heart pumps 2000 gallons a day while reading this book! Check out my reading selfie.",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Wow, that's fascinating, Alex! What book are you reading? It sounds like you're diving into some interesting topics! Growing knowledge like that is handy for vet internships too; anatomy's key to saving lives.",
+      "raw_text": "Wow, that's fascinating, Alex! What book are you reading? It sounds like you're diving into some interesting topics! Growing knowledge like that is handy for vet internships too; anatomy's key to saving lives.",
+      "speaker": "Ethan",
+      "clean_text": "That's cool, Alex! What book are you reading? Sounds like you're learning some neat stuff. Knowing this stuff is helpful for vet internships since understanding anatomy's important.",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Ethan, it’s called \"Inside the Human Body.\" Have you learned any cool vet stuff yet? We can combine our knowledge on our pet-safety day! [shares a photo of his book's cover showing colorful graphics and a bold font title]",
+      "raw_text": "Ethan, it’s called \"Inside the Human Body.\" Have you learned any cool vet stuff yet? We can combine our knowledge on our pet-safety day! [shares a photo of his book's cover showing colorful graphics and a bold font title]",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, it's called \"Inside the Human Body.\" Picked up any cool vet tricks? Let's team up on pet-safety day!",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Hey Alex! It's called \"Inside the Human Body,\" your book sounds fascinating! Here's a cool trick: immobilizing sprains. Vet internship's amazing, helping understand anatomy for pet-safety day teamwork. [shares a photo of a vet clinic with animals in the background, an encouraging atmosphere]",
+      "raw_text": "Hey Alex! It's called \"Inside the Human Body,\" your book sounds fascinating! Here's a cool trick: immobilizing sprains. Vet internship's amazing, helping understand anatomy for pet-safety day teamwork. [shares a photo of a vet clinic with animals in the background, an encouraging atmosphere]",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex! Your book \"Inside the Human Body\" sounds cool! Fun tip: how to stabilize sprains. Vet internship rocks and helps with anatomy for pet-safety day teamwork.",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "I'll bet the vet internship gives you hands-on experience with different animals. What kind do you work with most? Max looks great! 🐩",
+      "raw_text": "I'll bet the vet internship gives you hands-on experience with different animals. What kind do you work with most? Max looks great! 🐩",
+      "speaker": "Alex",
+      "clean_text": "The vet internship must be awesome for getting hands-on with all kinds of animals! Which ones do you work with the most? Max looks awesome! 🐩",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "I mostly work with dogs, like Max. Volunteering at the shelter with similar pups deepened understanding—excited for practical pet-safety learning! 🐶❤️ (shares a photo of a Springer Spaniel getting a health check at the shelter]",
+      "raw_text": "I mostly work with dogs, like Max. Volunteering at the shelter with similar pups deepened understanding—excited for practical pet-safety learning! 🐶❤️ (shares a photo of a Springer Spaniel getting a health check at the shelter]",
+      "speaker": "Ethan",
+      "clean_text": "I usually work with dogs like Max. Helping at the shelter taught me a lot—can't wait to learn more about keeping pets safe! 🐶❤️ (pic of a Springer Spaniel getting a check-up at the shelter)",
+      "dia_id": "D3:10"
+    },
+    {
+      "text": "I bet you learn so much at the shelter! Ever notice anything unusual or funny during a check-up with Max? 😄",
+      "raw_text": "I bet you learn so much at the shelter! Ever notice anything unusual or funny during a check-up with Max? 😄",
+      "speaker": "Alex",
+      "clean_text": "You must pick up a lot at the shelter! Ever see anything weird or funny when checking up on Max? 😄",
+      "dia_id": "D3:11"
+    },
+    {
+      "text": "Shortly after checking up on Max, he wagged his tail then promptly refused treats by sitting indiscriminately. Have you experienced any funny puppy quirks with your Max lately? ❤️🐶 (at the shelter [shares a photo of Max refusing treats, looking determined and adorable])",
+      "raw_text": "Shortly after checking up on Max, he wagged his tail then promptly refused treats by sitting indiscriminately. Have you experienced any funny puppy quirks with your Max lately? ❤️🐶 (at the shelter [shares a photo of Max refusing treats, looking determined and adorable])",
+      "speaker": "Ethan",
+      "clean_text": "Checked on Max, he wagged his tail but then just sat there refusing treats. Any funny quirks with your Max lately? ❤️🐶 (at the shelter)",
+      "dia_id": "D3:12"
+    },
+    {
+      "text": "That's adorable! 😊 My Max has been chasing his tail a lot lately even more than usual! Does your Max do that too? 🐾",
+      "raw_text": "That's adorable! 😊 My Max has been chasing his tail a lot lately even more than usual! Does your Max do that too? 🐾",
+      "speaker": "Alex",
+      "clean_text": "Aww, that's cute! 😊 My Max has been spinning in circles a ton recently. Does your Max do the same? 🐾",
+      "dia_id": "D3:13"
+    },
+    {
+      "text": "Max actually does his own version of spinning circles—he pants and hops around when seeing his leash. When did your Max start it? 😊🐾",
+      "raw_text": "Max actually does his own version of spinning circles—he pants and hops around when seeing his leash. When did your Max start it? 😊🐾",
+      "speaker": "Ethan",
+      "clean_text": "Max goes crazy, jumping around when he sees his leash. When did your Max start doing that? 😊🐾",
+      "dia_id": "D3:14"
+    },
+    {
+      "text": "My Max started spinning around last Friday. It's his excited dance for treats! How mindful is sitting so adorable for your Max? 😄🐶",
+      "raw_text": "My Max started spinning around last Friday. It's his excited dance for treats! How mindful is sitting so adorable for your Max? 😄🐶",
+      "speaker": "Alex",
+      "clean_text": "My Max did his happy spin last Friday. He's always thrilled for treats! Is your Max just as cute when he sits? 😄🐶",
+      "dia_id": "D3:15"
+    },
+    {
+      "text": "Definitely! Max has this charming sit with his head tilted, making everyone smile! When’s Max's next adventurous backyard romp? 😊🐾",
+      "raw_text": "Definitely! Max has this charming sit with his head tilted, making everyone smile! When’s Max's next adventurous backyard romp? 😊🐾",
+      "speaker": "Ethan",
+      "clean_text": "For sure! Max sits with his head tilted, and it's super cute! When's his next backyard playtime? 😊🐾",
+      "dia_id": "D3:16"
+    },
+    {
+      "text": "We're planning one this Saturday! Max can't wait to see your Max! Any new games we're trying out? 😄🐾",
+      "raw_text": "We're planning one this Saturday! Max can't wait to see your Max! Any new games we're trying out? 😄🐾",
+      "speaker": "Alex",
+      "clean_text": "We're having one this Saturday! Max is excited to see your Max! Got any new games to try? 😄🐾",
+      "dia_id": "D3:17"
+    },
+    {
+      "text": "Let's try treasure hunts! I’ll hide treats and toys around, and they can sniff out prizes! Ever tried that with Alex's Max? 🐶✨[shares a photo of Max sniffing around a couch in Ethan's living room]",
+      "raw_text": "Let's try treasure hunts! I’ll hide treats and toys around, and they can sniff out prizes! Ever tried that with Alex's Max? 🐶✨[shares a photo of Max sniffing around a couch in Ethan's living room]",
+      "speaker": "Ethan",
+      "clean_text": "How about a treasure hunt? I'll hide some treats and toys for them to find! Have you done this with Alex's Max? 🐶",
+      "dia_id": "D3:18"
+    },
+    {
+      "text": "That sounds like a lot of fun! I haven't tried a treasure hunt with my Max yet. How does your Max like it? 🐾",
+      "raw_text": "That sounds like a lot of fun! I haven't tried a treasure hunt with my Max yet. How does your Max like it? 🐾",
+      "speaker": "Alex",
+      "clean_text": "Sounds awesome! I haven't done a treasure hunt with Max yet. Does your Max enjoy it? 🐾",
+      "dia_id": "D3:19"
+    },
+    {
+      "text": "Max loves treasure hunts! Last month he found a special stick. Check the thrilling game we're doing! 😊🚀[shares a photo of Max holding the stick he found]",
+      "raw_text": "Max loves treasure hunts! Last month he found a special stick. Check the thrilling game we're doing! 😊🚀[shares a photo of Max holding the stick he found]",
+      "speaker": "Ethan",
+      "clean_text": "Max is really into treasure hunts! He found a cool stick last month. Check out the fun game we're playing! 😊🚀",
+      "dia_id": "D3:20"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Ethan! I've written to our local fire station asking about a visit. I got inspired by learning firefighter skills at my school event. Mom thought it was a great idea! Have you ever visited a fire station before?",
+      "raw_text": "Hey Ethan! I've written to our local fire station asking about a visit. I got inspired by learning firefighter skills at my school event. Mom thought it was a great idea! Have you ever visited a fire station before?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! I reached out to the fire station about a visit. Got the idea from a school event on firefighter skills. Mom loved it! Ever been to a fire station?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "I haven't been to a fire station yet, but it sounds educational! My internship inspired me to start a science project on animal anatomy. [attaches photo of veterinary internship scrapbook page with animal diagrams and notes]",
+      "raw_text": "I haven't been to a fire station yet, but it sounds educational! My internship inspired me to start a science project on animal anatomy. [attaches photo of veterinary internship scrapbook page with animal diagrams and notes]",
+      "speaker": "Ethan",
+      "clean_text": "I haven't checked out a fire station yet, but it seems pretty interesting! My internship gave me the idea to do a science project on animal anatomy.",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "That's awesome! I saw an anatomy exhibit and felt the same excitement. [shares photo from the science museum, showing a human skeleton model with educational placards.]",
+      "raw_text": "That's awesome! I saw an anatomy exhibit and felt the same excitement. [shares photo from the science museum, showing a human skeleton model with educational placards.]",
+      "speaker": "Alex",
+      "clean_text": "That's cool! I checked out an anatomy exhibit and felt the same way.",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "I started a small science project on animal anatomy last Sunday! Wow, that sounds interesting! What was your favorite part of the anatomy exhibit?",
+      "raw_text": "I started a small science project on animal anatomy last Sunday! Wow, that sounds interesting! What was your favorite part of the anatomy exhibit?",
+      "speaker": "Ethan",
+      "clean_text": "I kicked off a little science project on animal anatomy last Sunday. It's pretty cool! What did you like most about the anatomy exhibit?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Hey Ethan! The interactive human body model was fascinating. Since last Friday, I dreamt about making bones. Ever considered a veterinary career, like your internship?",
+      "raw_text": "Hey Ethan! The interactive human body model was fascinating. Since last Friday, I dreamt about making bones. Ever considered a veterinary career, like your internship?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! The human body model was so cool. Been thinking about bones since last Friday. Ever thought about being a vet, like your internship?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Becoming a farm vet's my dream. Working with animals has been so rewarding. Reminds me of Max's antics in the backyard. Want to see?",
+      "raw_text": "Becoming a farm vet's my dream. Working with animals has been so rewarding. Reminds me of Max's antics in the backyard. Want to see?",
+      "speaker": "Ethan",
+      "clean_text": "I want to be a farm vet. Animals are awesome to work with! Max's backyard shenanigans come to mind. Wanna check it out?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Let's plan for a backyard playtime with our dogs next week. Do you ever think about caring for exotic animals?",
+      "raw_text": "Let's plan for a backyard playtime with our dogs next week. Do you ever think about caring for exotic animals?",
+      "speaker": "Alex",
+      "clean_text": "Let's hang out with our dogs in the backyard next week. Ever thought about taking care of exotic pets?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Maybe one day, as a vet, caring for exotic pets would be incredible! What's your take from that science exhibit on creatures?",
+      "raw_text": "Maybe one day, as a vet, caring for exotic pets would be incredible! What's your take from that science exhibit on creatures?",
+      "speaker": "Ethan",
+      "clean_text": "Being a vet for exotic animals sounds awesome! What did you think about that animal science exhibit?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "I loved how detailed the animal muscle models were. They remind me of soccer! Any interesting discoveries from your anatomy project?",
+      "raw_text": "I loved how detailed the animal muscle models were. They remind me of soccer! Any interesting discoveries from your anatomy project?",
+      "speaker": "Alex",
+      "clean_text": "I really liked the detailed animal muscle models; they remind me of soccer! Found anything cool in your anatomy project?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I discovered so much about dog anatomy for my project! Max was fascinated too. Seen any interesting animal books lately?",
+      "raw_text": "I discovered so much about dog anatomy for my project! Max was fascinated too. Seen any interesting animal books lately?",
+      "speaker": "Ethan",
+      "clean_text": "I learned a lot about dog anatomy for my project! Max thought it was cool too. Found any good animal books lately?",
+      "dia_id": "D4:10"
+    },
+    {
+      "text": "I checked out a book called \"Inside the Human Body\" recently. Loved the human bone section! Did you find your project tough or fun?",
+      "raw_text": "I checked out a book called \"Inside the Human Body\" recently. Loved the human bone section! Did you find your project tough or fun?",
+      "speaker": "Alex",
+      "clean_text": "I recently grabbed a book called \"Inside the Human Body\" and totally dug the part about bones! Was your project a pain or a blast?",
+      "dia_id": "D4:11"
+    },
+    {
+      "text": "My project was a real blast, especially with Max's enthusiasm. I can't wait to see how it turns out. Have any fav parts in \"Inside the Human Body\"?",
+      "raw_text": "My project was a real blast, especially with Max's enthusiasm. I can't wait to see how it turns out. Have any fav parts in \"Inside the Human Body\"?",
+      "speaker": "Ethan",
+      "clean_text": "Working on the project with Max was awesome! I'm excited to see the results. Got any favorite parts in \"Inside the Human Body\"?",
+      "dia_id": "D4:12"
+    },
+    {
+      "text": "My favorite part is the skeletal system illustrations. They reminded me of Bones's fantastic soccer skills. Can bone insights help us play better sports?",
+      "raw_text": "My favorite part is the skeletal system illustrations. They reminded me of Bones's fantastic soccer skills. Can bone insights help us play better sports?",
+      "speaker": "Alex",
+      "clean_text": "I love the skeleton drawings; they made me think of Bones's awesome soccer moves. Can knowing about bones make us better at sports?",
+      "dia_id": "D4:13"
+    },
+    {
+      "text": "Absolutely! Understanding muscles and bones helps us enhance athletic skills and prevent injuries. Learned similar stuff last Friday. Have you tried yoga?",
+      "raw_text": "Absolutely! Understanding muscles and bones helps us enhance athletic skills and prevent injuries. Learned similar stuff last Friday. Have you tried yoga?",
+      "speaker": "Ethan",
+      "clean_text": "For sure! Knowing about muscles and bones can boost sports skills and keep injuries away. I learned about this last Friday. Have you done yoga before?",
+      "dia_id": "D4:14"
+    },
+    {
+      "text": "Never tried yoga, but staying flexible could help in soccer. Curious to try it someday! What's your favorite yoga pose?",
+      "raw_text": "Never tried yoga, but staying flexible could help in soccer. Curious to try it someday! What's your favorite yoga pose?",
+      "speaker": "Alex",
+      "clean_text": "Never done yoga, but it might help with soccer. Want to give it a shot! Got a favorite pose?",
+      "dia_id": "D4:15"
+    },
+    {
+      "text": "My favorite pose is the Tree pose—it's awesome for focus and balance. I'll share an old photo from a yoga session I did. [shares an old photo of Ethan balancing on one leg, outdoors, holding a Tree pose in front of a sunset] Wanna try it together next week?",
+      "raw_text": "My favorite pose is the Tree pose—it's awesome for focus and balance. I'll share an old photo from a yoga session I did. [shares an old photo of Ethan balancing on one leg, outdoors, holding a Tree pose in front of a sunset] Wanna try it together next week?",
+      "speaker": "Ethan",
+      "clean_text": "Tree pose is my favorite for focus and balance. Here's an old yoga pic. Wanna try it together next week?",
+      "dia_id": "D4:16"
+    },
+    {
+      "text": "Wow, that looks cool! I've never tried yoga before. Is it hard to do the tree pose?",
+      "raw_text": "Wow, that looks cool! I've never tried yoga before. Is it hard to do the tree pose?",
+      "speaker": "Alex",
+      "clean_text": "Wow, that's cool! I've never done yoga. Is the tree pose hard?",
+      "dia_id": "D4:17"
+    },
+    {
+      "text": "It's easy yet challenging! Balancing feels like holding still in soccer defense. Have any unique yoga arrive-goal stories?",
+      "raw_text": "It's easy yet challenging! Balancing feels like holding still in soccer defense. Have any unique yoga arrive-goal stories?",
+      "speaker": "Ethan",
+      "clean_text": "Balancing in yoga is like playing defense in soccer—simple yet tricky! Got any cool yoga journey stories?",
+      "dia_id": "D4:18"
+    },
+    {
+      "text": "Haven't tried yoga yet, but maybe it's my next adventure after soccer. Which sport surprisingly helps your soccer skills?",
+      "raw_text": "Haven't tried yoga yet, but maybe it's my next adventure after soccer. Which sport surprisingly helps your soccer skills?",
+      "speaker": "Alex",
+      "clean_text": "Haven't done yoga yet, but maybe it's up after soccer. What sport has unexpectedly helped your soccer skills?",
+      "dia_id": "D4:19"
+    },
+    {
+      "text": "Basketball's teamwork vibe helped my soccer skills—strategies and quick moves, you know! Photos from last Tuesday's game. Interested? [shares a photo of a group of teenagers playing basketball in a gym]",
+      "raw_text": "Basketball's teamwork vibe helped my soccer skills—strategies and quick moves, you know! Photos from last Tuesday's game. Interested? [shares a photo of a group of teenagers playing basketball in a gym]",
+      "speaker": "Ethan",
+      "clean_text": "Playing basketball improved my soccer skills with strategy and fast moves. Want to see pics from last Tuesday's game?",
+      "dia_id": "D4:20"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Attending basketball camp during spring break was incredible! [shares a photo of Ethan in a basketball jersey with a huge smile].",
+      "raw_text": "Attending basketball camp during spring break was incredible! [shares a photo of Ethan in a basketball jersey with a huge smile].",
+      "speaker": "Ethan",
+      "clean_text": "Spring break basketball camp was awesome!",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "That looks fun, Ethan! So, last Friday, I'll share an exciting update. Finally, the fire station responded to my letter! [shares photo of letter invitation from fire station] I'm thrilled to visit with my mom. Have you ever been on a fire station tour?",
+      "raw_text": "That looks fun, Ethan! So, last Friday, I'll share an exciting update. Finally, the fire station responded to my letter! [shares photo of letter invitation from fire station] I'm thrilled to visit with my mom. Have you ever been on a fire station tour?",
+      "speaker": "Alex",
+      "clean_text": "Looks fun, Ethan! Guess what? The fire station got back to me, so I’m going on a visit with mom. Have you ever done a fire station tour?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "I haven't toured one, but that sounds exciting! Maybe you'll become a firefighter expert! By the way, yesterday's bake sale was a success! We raised funds for animal shelters – so rewarding! Have you ever participated in any fundraising events like this?",
+      "raw_text": "I haven't toured one, but that sounds exciting! Maybe you'll become a firefighter expert! By the way, yesterday's bake sale was a success! We raised funds for animal shelters – so rewarding! Have you ever participated in any fundraising events like this?",
+      "speaker": "Ethan",
+      "clean_text": "I've never been on a tour, but that sounds awesome! You might become a firefighter pro! Oh, and yesterday's bake sale went great! We raised money for animal shelters - super cool! Have you ever joined any fundraisers like that?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Wow, that's amazing, Ethan! I've never done a fundraiser before. Maybe we could plan one for our dogs? On my end, Jorge and I set up a mini science project about human anatomy last week! [shares a photo of a model heart made from modeling clay with labels of different parts]",
+      "raw_text": "Wow, that's amazing, Ethan! I've never done a fundraiser before. Maybe we could plan one for our dogs? On my end, Jorge and I set up a mini science project about human anatomy last week! [shares a photo of a model heart made from modeling clay with labels of different parts]",
+      "speaker": "Alex",
+      "clean_text": "Wow, Ethan, that's awesome! I've never organized a fundraiser before. How about doing one for our dogs? Jorge and I worked on a small science project about human anatomy last week!",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "That's a great idea, Alex! Maybe we could organize a dog-themed event, like a pet parade or a dog wash. By the way, that science project sounds interesting! What was the hammer representing in the photo? It looks like you guys had a creative approach!",
+      "raw_text": "That's a great idea, Alex! Maybe we could organize a dog-themed event, like a pet parade or a dog wash. By the way, that science project sounds interesting! What was the hammer representing in the photo? It looks like you guys had a creative approach!",
+      "speaker": "Ethan",
+      "clean_text": "Awesome idea, Alex! How about doing something fun with dogs, like a parade or dog wash? Oh, and that science project looks cool! What's up with the hammer in the pic? Looks like you guys got creative!",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Jorge pretended to be a surgeon in the heart repair game! 😆 I designed a soccer drill to improve teamwork too![shares a photo of soccer field cones in a zigzag formation with instructions pagg using markers] How did your dog skills come together at the camp?",
+      "raw_text": "Jorge pretended to be a surgeon in the heart repair game! 😆 I designed a soccer drill to improve teamwork too![shares a photo of soccer field cones in a zigzag formation with instructions pagg using markers] How did your dog skills come together at the camp?",
+      "speaker": "Alex",
+      "clean_text": "Jorge acted like a heart surgeon in the game! 😆 I also made up a soccer drill for teamwork. How did your dog skills work out at camp?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Wow, your teamwork drill sounds fantastic! What soccer exercises did you focus on with Jorge? At camp, Max learned excellent agility skills!  It was amazing watching him tackle new obstacles. By the way, we worked on improving dodging and weaving, which seemed to help us bond even more. Here's an idea: maybe we could have our dogs team up for an agility course out back! Have you tried any tiring soccer workouts with your dog? ",
+      "raw_text": "Wow, your teamwork drill sounds fantastic! What soccer exercises did you focus on with Jorge? At camp, Max learned excellent agility skills!  It was amazing watching him tackle new obstacles. By the way, we worked on improving dodging and weaving, which seemed to help us bond even more. Here's an idea: maybe we could have our dogs team up for an agility course out back! Have you tried any tiring soccer workouts with your dog? ",
+      "speaker": "Ethan",
+      "clean_text": "Wow, your teamwork practice sounds awesome! What soccer drills did you do with Jorge? Max got some great agility skills at camp! It was fun watching him take on new challenges. We worked on dodging and weaving, which helped us get closer. Let's try this: maybe we can have our dogs do an agility course in the backyard! Have you tried any soccer workouts with your dog?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Sounds fun! I play soccer with Max sometimes, it's like practice for both of us. Can you join us next time?",
+      "raw_text": "Sounds fun! I play soccer with Max sometimes, it's like practice for both of us. Can you join us next time?",
+      "speaker": "Alex",
+      "clean_text": "Sounds awesome! I kick the ball around with Max sometimes. Wanna join next time?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Definitely, I'd love to join! Next month's charity basketball game for animals will be a blast, too. Maybe bring Max along?",
+      "raw_text": "Definitely, I'd love to join! Next month's charity basketball game for animals will be a blast, too. Maybe bring Max along?",
+      "speaker": "Ethan",
+      "clean_text": "Sure, I'm in! Next month's charity basketball game for animals sounds like fun. Want to bring Max?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "I've always wanted to bring Max to game events! He's great at fetching, like a star player![Age blurred aside] Do you recall your best sports memory with our buddy Jorge, like our playground buzz? Debug it with extra fun talks, navigating life's paths till success blooms士 Have you ever thought of rolling back to our hacks' hallway winslet memories?'",
+      "raw_text": "I've always wanted to bring Max to game events! He's great at fetching, like a star player![Age blurred aside] Do you recall your best sports memory with our buddy Jorge, like our playground buzz? Debug it with extra fun talks, navigating life's paths till success blooms士 Have you ever thought of rolling back to our hacks' hallway winslet memories?'",
+      "speaker": "Alex",
+      "clean_text": "I've always wanted to take Max to game events! He's awesome at fetching, like a pro player! Remember the best sports memory with Jorge, like our playground fun? Let's chat about those good times and how life's going. Ever thought of going back to our old wins?",
+      "dia_id": "D5:10"
+    },
+    {
+      "text": "Those memories are special, Alex! My most exciting moment was our perfect alley-oop game. Got any unforgettable wins to share?",
+      "raw_text": "Those memories are special, Alex! My most exciting moment was our perfect alley-oop game. Got any unforgettable wins to share?",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex, those memories are awesome! My favorite was our epic alley-oop game. Got any unforgettable wins to tell?",
+      "dia_id": "D5:11"
+    },
+    {
+      "text": "One unforgettable win with Jorge was at the school soccer championship. [shares a photo of a small trophy with a soccer ball on it]. It's a cherished memory we both hold dear. What about your teamwork jerseys from back then?",
+      "raw_text": "One unforgettable win with Jorge was at the school soccer championship. [shares a photo of a small trophy with a soccer ball on it]. It's a cherished memory we both hold dear. What about your teamwork jerseys from back then?",
+      "speaker": "Alex",
+      "clean_text": "Winning the school soccer championship with Jorge was unforgettable. We both still remember it fondly. Do you still have the old team jerseys?",
+      "dia_id": "D5:12"
+    },
+    {
+      "text": "Sounds like an awesome memory, Alex! Winning a championship is such a big achievement. I still have my old soccer jerseys too. Where is that picture taken? Looks like a neat place!",
+      "raw_text": "Sounds like an awesome memory, Alex! Winning a championship is such a big achievement. I still have my old soccer jerseys too. Where is that picture taken? Looks like a neat place!",
+      "speaker": "Ethan",
+      "clean_text": "That's a cool memory, Alex! Winning is huge. I've still got my old soccer jerseys too. Where's that pic from? Looks like a cool spot!",
+      "dia_id": "D5:13"
+    },
+    {
+      "text": "Oh, that's my local fire station! 😄 We'll visit next week. Do you have plans to join us in exploring?”",
+      "raw_text": "Oh, that's my local fire station! 😄 We'll visit next week. Do you have plans to join us in exploring?”",
+      "speaker": "Alex",
+      "clean_text": "That's my local fire station! 😄 We're going next week. Want to come with us?",
+      "dia_id": "D5:14"
+    },
+    {
+      "text": "That sounds exciting, Alex! I'd love to join you on the fire station tour next week; it’ll be fascinating.",
+      "raw_text": "That sounds exciting, Alex! I'd love to join you on the fire station tour next week; it’ll be fascinating.",
+      "speaker": "Ethan",
+      "clean_text": "That sounds awesome, Alex! I'd love to join you at the fire station tour next week; it'll be cool.",
+      "dia_id": "D5:15"
+    },
+    {
+      "text": "I can't wait to see the fire trucks up close! Let's capture memories together! 😄",
+      "raw_text": "I can't wait to see the fire trucks up close! Let's capture memories together! 😄",
+      "speaker": "Alex",
+      "clean_text": "Can't wait to check out the fire trucks! Let's snap some pics together! 😄",
+      "dia_id": "D5:16"
+    },
+    {
+      "text": "Taking photos together sounds fun! Fire trucks are fascinating. I hope we get to see their rescue gear. Do you want to experience rescuers?[shares a photo of a firefighter in front of a crowded fire station open house event]",
+      "raw_text": "Taking photos together sounds fun! Fire trucks are fascinating. I hope we get to see their rescue gear. Do you want to experience rescuers?[shares a photo of a firefighter in front of a crowded fire station open house event]",
+      "speaker": "Ethan",
+      "clean_text": "Taking pics together sounds fun! Fire trucks are cool. Hope we see their rescue gear. Wanna check out rescuers?",
+      "dia_id": "D5:17"
+    },
+    {
+      "text": "Rescuers look super cool, Ethan! I hope they let us try helmets or explore inside trucks. Can you join right away?",
+      "raw_text": "Rescuers look super cool, Ethan! I hope they let us try helmets or explore inside trucks. Can you join right away?",
+      "speaker": "Alex",
+      "clean_text": "Rescuers seem awesome, Ethan! Hope we get to try the helmets or check out the trucks. Can you join now?",
+      "dia_id": "D5:18"
+    },
+    {
+      "text": "Yes, I can definitely join! Meanwhile, let's brainstorm ideas for drawing more in a dog event fundraiser. Got any creative concepts?",
+      "raw_text": "Yes, I can definitely join! Meanwhile, let's brainstorm ideas for drawing more in a dog event fundraiser. Got any creative concepts?",
+      "speaker": "Ethan",
+      "clean_text": "Sure, I can join! Let's think about some cool ideas to get more interest in the dog fundraiser. Got any fun suggestions?",
+      "dia_id": "D5:19"
+    },
+    {
+      "text": "Our dogs could perform tricks, and we can make DIY dog toys. Maybe even a photo booth! Any other ideas?",
+      "raw_text": "Our dogs could perform tricks, and we can make DIY dog toys. Maybe even a photo booth! Any other ideas?",
+      "speaker": "Alex",
+      "clean_text": "Our dogs can do tricks, and we can make our own dog toys. How about a photo booth? Any other thoughts?",
+      "dia_id": "D5:20"
+    }
+  ],
+  "session_6": [
+    {
+      "text": "\"Hey Ethan! Since our last chat, Max got sick and mom is worried. How do you care for your pet?\"",
+      "raw_text": "\"Hey Ethan! Since our last chat, Max got sick and mom is worried. How do you care for your pet?\"",
+      "speaker": "Alex",
+      "clean_text": "\"Hey Ethan! Max got sick, and mom's worried. How do you take care of your pet?\"",
+      "dia_id": "D6:1"
+    },
+    {
+      "text": "\"When I bonded with Max over those check-ups, it made me appreciate our moments together. Could this experience ease your worries? [Sharing a photo of Max cuddled up on the couch, looking content on a Sunday afternoon]\"",
+      "raw_text": "\"When I bonded with Max over those check-ups, it made me appreciate our moments together. Could this experience ease your worries? [Sharing a photo of Max cuddled up on the couch, looking content on a Sunday afternoon]\"",
+      "speaker": "Ethan",
+      "clean_text": "Hanging out with Max during check-ups made me really value our time together. Do you think this could ease your worries?",
+      "dia_id": "D6:2"
+    },
+    {
+      "text": "\"That might indeed help! Max always enjoys our backyard hangouts. Maybe I can try the treasure hunts soon! ",
+      "raw_text": "\"That might indeed help! Max always enjoys our backyard hangouts. Maybe I can try the treasure hunts soon! ",
+      "speaker": "Alex",
+      "clean_text": "Sure thing! Max loves chilling in the backyard. I might try out the treasure hunts soon!",
+      "dia_id": "D6:3"
+    },
+    {
+      "text": "You could turn those treasure hunts into good exercise for him. Max and I love them! Our bond grew during my veterinary internship—we gained so many helpful tips! Those were both good fun and work, and it's really helped in understanding Max's needs better. ",
+      "raw_text": "You could turn those treasure hunts into good exercise for him. Max and I love them! Our bond grew during my veterinary internship—we gained so many helpful tips! Those were both good fun and work, and it's really helped in understanding Max's needs better. ",
+      "speaker": "Ethan",
+      "clean_text": "Treasure hunts are great exercise for him. Max and I love them! We got closer during my vet internship and picked up some good tips. It was fun and helped me understand Max better.",
+      "dia_id": "D6:4"
+    },
+    {
+      "text": "Wow, that's amazing! Max and I would love some tips. By the way, visiting the fire station on Friday was awesome! I got to wear the firefighter hat; it felt so real! Have you ever tried one on? [shares a photo of me wearing a firefighter hat with a big grin on my face] Also, thinking of becoming a firefighter makes me so excited. It's all about helping people and being brave. What's a recent experience that made you feel brave?",
+      "raw_text": "Wow, that's amazing! Max and I would love some tips. By the way, visiting the fire station on Friday was awesome! I got to wear the firefighter hat; it felt so real! Have you ever tried one on? [shares a photo of me wearing a firefighter hat with a big grin on my face] Also, thinking of becoming a firefighter makes me so excited. It's all about helping people and being brave. What's a recent experience that made you feel brave?",
+      "speaker": "Alex",
+      "clean_text": "Wow, that's awesome! Max and I could use some tips. Oh, and visiting the fire station on Friday was so cool! I even tried on a firefighter hat and it felt legit! Have you ever worn one? I'm seriously pumped about maybe becoming a firefighter someday. Helping people and being brave is just the best. What's something brave you've done lately?",
+      "dia_id": "D6:5"
+    },
+    {
+      "text": "That's so cool, Alex! I haven't worn a firefighter hat before, but it sounds like an amazing experience. As for something brave, I helped rescue a stray dog that was in danger last week. It felt great to help out and see the dog safe. Do you have any tips on how I can get involved with helping at a fire station or volunteering somewhere else?",
+      "raw_text": "That's so cool, Alex! I haven't worn a firefighter hat before, but it sounds like an amazing experience. As for something brave, I helped rescue a stray dog that was in danger last week. It felt great to help out and see the dog safe. Do you have any tips on how I can get involved with helping at a fire station or volunteering somewhere else?",
+      "speaker": "Ethan",
+      "clean_text": "That's awesome, Alex! I've never worn a firefighter hat, but it sounds fun. I did something brave too—I helped save a stray dog last week. Any tips on how I can volunteer at a fire station or somewhere else?",
+      "dia_id": "D6:6"
+    },
+    {
+      "text": "Wow, saving a stray dog sounds super brave and awesome! Volunteering at a fire station might be tricky for kids like us but you could start by talking to someone who's done it. Let me know what they tell you! Plus, you could help animal shelters—they need volunteers too. Remember what we planned for our pet-themed fundraiser? Let's make it happen and help others!",
+      "raw_text": "Wow, saving a stray dog sounds super brave and awesome! Volunteering at a fire station might be tricky for kids like us but you could start by talking to someone who's done it. Let me know what they tell you! Plus, you could help animal shelters—they need volunteers too. Remember what we planned for our pet-themed fundraiser? Let's make it happen and help others!",
+      "speaker": "Alex",
+      "clean_text": "Saving a stray dog is so cool and brave! Volunteering at a fire station might be hard for kids, but maybe talk to someone who's tried it. Tell me what they say! Plus, animal shelters always need help. Don't forget our pet-themed fundraiser idea! Let's do it and help out!",
+      "dia_id": "D6:7"
+    },
+    {
+      "text": "Absolutely! Let's brainstorm and make that fundraiser impactful. [Shares a drawing I made last week of different dog breeds for the fundraiser flyer} Do you like it?",
+      "raw_text": "Absolutely! Let's brainstorm and make that fundraiser impactful. [Shares a drawing I made last week of different dog breeds for the fundraiser flyer} Do you like it?",
+      "speaker": "Ethan",
+      "clean_text": "Sure thing! Let's come up with ideas to make the fundraiser pop. I drew this last week with different dog breeds for the flyer. What do you think?",
+      "dia_id": "D6:8"
+    },
+    {
+      "text": "[Eagerly complements Ethan's creativity] That's such a cool flyer, Ethan! You've got talent. Let's also add Max doing some cute tricks! Want to team up on fundraising roles next month?",
+      "raw_text": "[Eagerly complements Ethan's creativity] That's such a cool flyer, Ethan! You've got talent. Let's also add Max doing some cute tricks! Want to team up on fundraising roles next month?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, awesome flyer! You're talented. How about we include Max doing some tricks too? Want to join forces for fundraising next month?",
+      "dia_id": "D6:9"
+    },
+    {
+      "text": "Max doing tricks sounds great! I’ll join for sure. Got a favorite activity Max enjoys? Your adventure spirit might just inspire more ideas!",
+      "raw_text": "Max doing tricks sounds great! I’ll join for sure. Got a favorite activity Max enjoys? Your adventure spirit might just inspire more ideas!",
+      "speaker": "Ethan",
+      "clean_text": "Max's tricks sound awesome! I'm in. Does Max have any favorite activities? Your adventurous vibe could spark some cool ideas!",
+      "dia_id": "D6:10"
+    },
+    {
+      "text": "When the weather was warm, Max and I once built an indoor obstacle course! Think it suits our fundraiser idea?",
+      "raw_text": "When the weather was warm, Max and I once built an indoor obstacle course! Think it suits our fundraiser idea?",
+      "speaker": "Alex",
+      "clean_text": "Max and I made an indoor obstacle course when it was warm. Think it works for our fundraiser?",
+      "dia_id": "D6:11"
+    },
+    {
+      "text": "Absolutely! Indoor obstacle courses are perfect for everyone, especially pups! We should showcase ours with different levels. Max loves jumping through hoops, like in basket camp drills. Do you want any specific tips or ideas for more obstacles?",
+      "raw_text": "Absolutely! Indoor obstacle courses are perfect for everyone, especially pups! We should showcase ours with different levels. Max loves jumping through hoops, like in basket camp drills. Do you want any specific tips or ideas for more obstacles?",
+      "speaker": "Ethan",
+      "clean_text": "Sure thing! Indoor obstacle courses are great for everyone, especially dogs! Let's show off ours with different levels. Max loves jumping through hoops, just like in basketball drills. Need any tips or ideas for more obstacles?",
+      "dia_id": "D6:12"
+    },
+    {
+      "text": "I like that plan! Max loves crawling under and over things. We can add a tunnel like last Friday! [shares a photo of Max playing with a red agility tunnel indoors]",
+      "raw_text": "I like that plan! Max loves crawling under and over things. We can add a tunnel like last Friday! [shares a photo of Max playing with a red agility tunnel indoors]",
+      "speaker": "Alex",
+      "clean_text": "Sounds good! Max loves crawling around, so let's add a tunnel like we did last Friday!",
+      "dia_id": "D6:13"
+    },
+    {
+      "text": "Great idea, Alex! Max will have so much fun with the tunnel. Should we set it up the same way as last time, or do you have a new spot in mind?",
+      "raw_text": "Great idea, Alex! Max will have so much fun with the tunnel. Should we set it up the same way as last time, or do you have a new spot in mind?",
+      "speaker": "Ethan",
+      "clean_text": "Great idea, Alex! Max will love the tunnel. Should we set it up like last time or do you have a new spot?",
+      "dia_id": "D6:14"
+    },
+    {
+      "text": "Do you remember that backyard corner under the apple tree? Max loved hiding treats there last Tuesday. Does it work?",
+      "raw_text": "Do you remember that backyard corner under the apple tree? Max loved hiding treats there last Tuesday. Does it work?",
+      "speaker": "Alex",
+      "clean_text": "Remember the spot under the apple tree? Max hid treats there last Tuesday. What do you think?",
+      "dia_id": "D6:15"
+    },
+    {
+      "text": "That could work! Set up next to the tree—it'll be familiar and Max will love sniffing out the treats. Need help bringing equipment?",
+      "raw_text": "That could work! Set up next to the tree—it'll be familiar and Max will love sniffing out the treats. Need help bringing equipment?",
+      "speaker": "Ethan",
+      "clean_text": "Sure! How about, \"Sounds good! Set up by the tree—Max will love finding the treats. Need a hand with the gear?\"",
+      "dia_id": "D6:16"
+    },
+    {
+      "text": "That's perfect, Ethan! Max has a blast when treats are hidden there. Sure, a hand with the gear would be awesome!",
+      "raw_text": "That's perfect, Ethan! Max has a blast when treats are hidden there. Sure, a hand with the gear would be awesome!",
+      "speaker": "Alex",
+      "clean_text": "Great job, Ethan! Max loves finding treats there. Help with the gear would be cool!",
+      "dia_id": "D6:17"
+    },
+    {
+      "text": "Let's tackle it together! Oh, last weekend's soccer match was awesome. Next month, up for a basketball challenge with Max involved?",
+      "raw_text": "Let's tackle it together! Oh, last weekend's soccer match was awesome. Next month, up for a basketball challenge with Max involved?",
+      "speaker": "Ethan",
+      "clean_text": "Let's handle it together! The soccer game last weekend was awesome. Want to play a basketball game next month with Max?",
+      "dia_id": "D6:18"
+    },
+    {
+      "text": "Sharing a game with Max sounds fun! Max loves bouncing balls himself. Here's him in action! When's best to play next month?",
+      "raw_text": "Sharing a game with Max sounds fun! Max loves bouncing balls himself. Here's him in action! When's best to play next month?",
+      "speaker": "Alex",
+      "clean_text": "Playing ball with Max sounds awesome! He loves it. Check him out! When should we play next month?",
+      "dia_id": "D6:19"
+    },
+    {
+      "text": "\"The second Saturday next month sounds perfect for basketball with Max. Don't forget your treasure hunt tips for him!\"",
+      "raw_text": "\"The second Saturday next month sounds perfect for basketball with Max. Don't forget your treasure hunt tips for him!\"",
+      "speaker": "Ethan",
+      "clean_text": "\"Playing basketball with Max on the second Saturday next month sounds great. Don't forget to bring your treasure hunt tips for him!\"",
+      "dia_id": "D6:20"
+    }
+  ],
+  "session_7": [
+    {
+      "text": "I joined a local soccer club yesterday! Felt amazing to relive my winning goal excitement from March. What about you, Ethan? Any new adventures with Max's treasure hunts?",
+      "raw_text": "I joined a local soccer club yesterday! Felt amazing to relive my winning goal excitement from March. What about you, Ethan? Any new adventures with Max's treasure hunts?",
+      "speaker": "Alex",
+      "clean_text": "I signed up for a soccer club yesterday! Felt awesome to relive my big goal from March. What’s new with Max's treasure hunts, Ethan?",
+      "dia_id": "D7:1"
+    },
+    {
+      "text": "Last Sunday, Max discovered a mystery stick during our treasure hunt. [shares a photo of Max proudly holding the stick] He's a master at this now! By the way, how about during our pet fundraiser, we have a corner for dogs to show off their found treasures? Aim-friendly challenge inspired by Max's legendary hunts. I'm also mentoring a student in soccer who reminds me of our victory vibes. How about you reliving that soccer glory, any practice memories last week?",
+      "raw_text": "Last Sunday, Max discovered a mystery stick during our treasure hunt. [shares a photo of Max proudly holding the stick] He's a master at this now! By the way, how about during our pet fundraiser, we have a corner for dogs to show off their found treasures? Aim-friendly challenge inspired by Max's legendary hunts. I'm also mentoring a student in soccer who reminds me of our victory vibes. How about you reliving that soccer glory, any practice memories last week?",
+      "speaker": "Ethan",
+      "clean_text": "Max found a cool stick last Sunday during our treasure hunt. He's getting really good at it! We could set up a spot at our pet fundraiser where dogs can show off their finds. It's inspired by Max's hunts. Also, I'm mentoring a soccer student who brings back those winning vibes. Did you have any soccer practice throwbacks last week?",
+      "dia_id": "D7:2"
+    },
+    {
+      "text": "That sounds like a fantastic idea for the pet fundraiser, Ethan! Max must have a great nose for treasure hunting. How did you come up with the idea of mentoring a soccer student? That must be so rewarding! And speaking of soccer, do you have any tips for how I can improve my game?",
+      "raw_text": "That sounds like a fantastic idea for the pet fundraiser, Ethan! Max must have a great nose for treasure hunting. How did you come up with the idea of mentoring a soccer student? That must be so rewarding! And speaking of soccer, do you have any tips for how I can improve my game?",
+      "speaker": "Alex",
+      "clean_text": "Great idea for the pet fundraiser, Ethan! Max must be awesome at finding stuff. How'd you think of mentoring a soccer kid? Must be rewarding! Any soccer tips for me?",
+      "dia_id": "D7:3"
+    },
+    {
+      "text": "Mentoring felt right after my basketball camp inspired me about coaching. I'd suggest practicing shots daily; consistency matters! How excited are you about your club journey?",
+      "raw_text": "Mentoring felt right after my basketball camp inspired me about coaching. I'd suggest practicing shots daily; consistency matters! How excited are you about your club journey?",
+      "speaker": "Ethan",
+      "clean_text": "Coaching feels so natural after my basketball camp got me pumped. Try to shoot every day because it really helps. How pumped are you for your club journey?",
+      "dia_id": "D7:4"
+    },
+    {
+      "text": "I'm super thrilled about the soccer club! [shares a photo of my soccer ball in the backyard.] It's like reliving tournament vibes every day now!",
+      "raw_text": "I'm super thrilled about the soccer club! [shares a photo of my soccer ball in the backyard.] It's like reliving tournament vibes every day now!",
+      "speaker": "Alex",
+      "clean_text": "I'm so pumped about the soccer club! Feels like tournament vibes all the time now!",
+      "dia_id": "D7:5"
+    },
+    {
+      "text": "That's awesome, Alex! How's the team shaping up? Have you scored any goals recently? Meanwhile, I had the chance to lead a wellness workshop at school. Sharing health benefits of sports expanded my football.",
+      "raw_text": "That's awesome, Alex! How's the team shaping up? Have you scored any goals recently? Meanwhile, I had the chance to lead a wellness workshop at school. Sharing health benefits of sports expanded my football.",
+      "speaker": "Ethan",
+      "clean_text": "Awesome, Alex! How's the team doing? Scored any goals lately? I got to run a wellness workshop at school, which was cool.",
+      "dia_id": "D7:6"
+    },
+    {
+      "text": "I'm impressed, Ethan! Scored twice last Saturday; felt like that winning tournament again. What's been the impact of your wellness workshop lately?",
+      "raw_text": "I'm impressed, Ethan! Scored twice last Saturday; felt like that winning tournament again. What's been the impact of your wellness workshop lately?",
+      "speaker": "Alex",
+      "clean_text": "Wow, Ethan! You scored twice last Saturday and it felt like winning that tournament again. How's your wellness workshop been going lately?",
+      "dia_id": "D7:7"
+    },
+    {
+      "text": "I haven't started yet, but I'm leading it next week to discuss sports emotions like our soccer memories. Any wellness tips, Alex?",
+      "raw_text": "I haven't started yet, but I'm leading it next week to discuss sports emotions like our soccer memories. Any wellness tips, Alex?",
+      "speaker": "Ethan",
+      "clean_text": "I haven't started yet, but I'm running it next week to chat about sports emotions like our soccer memories. Got any wellness tips, Alex?",
+      "dia_id": "D7:8"
+    },
+    {
+      "text": "I learned deep breathing helps with focus, just like before a big shot. Have you tried talking emotions with your mentee?",
+      "raw_text": "I learned deep breathing helps with focus, just like before a big shot. Have you tried talking emotions with your mentee?",
+      "speaker": "Alex",
+      "clean_text": "Deep breathing helps you focus, like when you're about to take a big shot. Have you talked about feelings with your mentee?",
+      "dia_id": "D7:9"
+    },
+    {
+      "text": "Absolutely! Being open with my mentee helps us connect more deeply. Reflecting on emotions increases trust. Any memorable moments during practice for you recently?",
+      "raw_text": "Absolutely! Being open with my mentee helps us connect more deeply. Reflecting on emotions increases trust. Any memorable moments during practice for you recently?",
+      "speaker": "Ethan",
+      "clean_text": "Definitely! Being open with my mentee makes us closer. Sharing feelings boosts trust. Had any cool experiences in practice lately?",
+      "dia_id": "D7:10"
+    },
+    {
+      "text": "I'll always remember Jorge visiting on 18 March. Playing soccer in the backyard was immensely fun! Share similar moments with your mentee?",
+      "raw_text": "I'll always remember Jorge visiting on 18 March. Playing soccer in the backyard was immensely fun! Share similar moments with your mentee?",
+      "speaker": "Alex",
+      "clean_text": "I'll always remember Jorge visiting on March 18. Playing soccer in the backyard was a blast! Had any fun times like that with your mentee?",
+      "dia_id": "D7:11"
+    },
+    {
+      "text": "It's like March for us too! My mentee's quick growth is inspiring. Ever tried surprise backyard matches to relive great moments?",
+      "raw_text": "It's like March for us too! My mentee's quick growth is inspiring. Ever tried surprise backyard matches to relive great moments?",
+      "speaker": "Ethan",
+      "clean_text": "March vibes for us too! My mentee's awesome growth is inspiring. Have you tried surprise backyard games for fun memories?",
+      "dia_id": "D7:12"
+    },
+    {
+      "text": "Yeah, Jorge and I had a surprise game where Max hid treats! It's marvelous seeing Max's rad expressions. How’s mentoring next?",
+      "raw_text": "Yeah, Jorge and I had a surprise game where Max hid treats! It's marvelous seeing Max's rad expressions. How’s mentoring next?",
+      "speaker": "Alex",
+      "clean_text": "Yeah, Jorge and I played a surprise game where Max hid treats! It's awesome seeing Max's cool expressions. How's mentoring going?",
+      "dia_id": "D7:13"
+    },
+    {
+      "text": "Mentoring is a total game-changer! I've learned to tailor drills for my mentee, reminding me of our childhood games. Catch up soon?",
+      "raw_text": "Mentoring is a total game-changer! I've learned to tailor drills for my mentee, reminding me of our childhood games. Catch up soon?",
+      "speaker": "Ethan",
+      "clean_text": "Mentoring rocks! I’ve figured out some cool ways to help my mentee, just like when we played games as kids. Let's chat soon?",
+      "dia_id": "D7:14"
+    },
+    {
+      "text": "Sure, let's chat soon! We'll have fun combining mentoring stories. Max might spark some new ideas too! How's Saturday?",
+      "raw_text": "Sure, let's chat soon! We'll have fun combining mentoring stories. Max might spark some new ideas too! How's Saturday?",
+      "speaker": "Alex",
+      "clean_text": "Sure, let's catch up soon! It'll be fun to swap mentoring stories, and maybe Max will bring some fresh ideas too! How about Saturday?",
+      "dia_id": "D7:15"
+    },
+    {
+      "text": "Sounds perfect! Let's meet on Saturday. It'll be great to swap stories, maybe under the apple tree. Max will bring his best. [END]",
+      "raw_text": "Sounds perfect! Let's meet on Saturday. It'll be great to swap stories, maybe under the apple tree. Max will bring his best. [END]",
+      "speaker": "Ethan",
+      "clean_text": "Sounds perfect! Let's meet on Saturday. It'll be great to swap stories, maybe under the apple tree. Max will bring his best. ",
+      "dia_id": "D7:16"
+    },
+    {
+      "text": "Sure, Saturday under the apple tree sounds like an adventure! Max’s expressions spark fresh ideas, just like new soccer strategies. [shares a photo of Max posing with his favorite toy outside]",
+      "raw_text": "Sure, Saturday under the apple tree sounds like an adventure! Max’s expressions spark fresh ideas, just like new soccer strategies. [shares a photo of Max posing with his favorite toy outside]",
+      "speaker": "Alex",
+      "clean_text": "Saturday under the apple tree sounds fun! Max always brings fresh ideas, like new soccer moves.",
+      "dia_id": "D7:17"
+    },
+    {
+      "text": "Hey Alex, that sounds awesome! Max seems like a pretty creative partner to brainstorm with. Do you think he'd be up for teaching my Max some new tricks on the weekend? Also, that toy motorcycle and dog are cool – does Max have a favorite toy he likes bringing along?",
+      "raw_text": "Hey Alex, that sounds awesome! Max seems like a pretty creative partner to brainstorm with. Do you think he'd be up for teaching my Max some new tricks on the weekend? Also, that toy motorcycle and dog are cool – does Max have a favorite toy he likes bringing along?",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex, that sounds awesome! Max seems like a fun guy to brainstorm with. Do you think he could teach my Max some tricks this weekend? Also, that toy motorcycle and dog are cool. Does Max have a favorite toy he likes to bring?",
+      "dia_id": "D7:18"
+    },
+    {
+      "text": "Max'd love to teach Max some tricks. His favorite is the squeaky bone! Let's dive into skills swap on Saturday! [shares a photo of Max with a squeaky bone toy in his mouth]",
+      "raw_text": "Max'd love to teach Max some tricks. His favorite is the squeaky bone! Let's dive into skills swap on Saturday! [shares a photo of Max with a squeaky bone toy in his mouth]",
+      "speaker": "Alex",
+      "clean_text": "Max wants to teach Max some tricks with his favorite squeaky bone! Let's swap skills this Saturday!",
+      "dia_id": "D7:19"
+    },
+    {
+      "text": "Seeing your pug reminded me of Max sitting expectantly. [shares photo of Max with a wagging tail on our porch] What's this pug's story, Alex? How'd Saturday unfold?",
+      "raw_text": "Seeing your pug reminded me of Max sitting expectantly. [shares photo of Max with a wagging tail on our porch] What's this pug's story, Alex? How'd Saturday unfold?",
+      "speaker": "Ethan",
+      "clean_text": "Seeing your pug made me think of Max waiting. What's this pug's story, Alex? How was your Saturday?",
+      "dia_id": "D7:20"
+    }
+  ],
+  "session_8": [
+    {
+      "text": "Guess what, Alex! I've just submitted an article about our charity basketball game for animal welfare. ",
+      "raw_text": "Guess what, Alex! I've just submitted an article about our charity basketball game for animal welfare. ",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex, just sent in an article on our charity basketball game for animal welfare!",
+      "dia_id": "D8:1"
+    },
+    {
+      "text": "That's awesome, Ethan! I was just interviewed for our school newsletter about my soccer achievements and love for science.",
+      "raw_text": "That's awesome, Ethan! I was just interviewed for our school newsletter about my soccer achievements and love for science.",
+      "speaker": "Alex",
+      "clean_text": "That's cool, Ethan! I just did an interview for the school newsletter about my soccer skills and love for science.",
+      "dia_id": "D8:2"
+    },
+    {
+      "text": "Congrats on the interview! Doing those is so fascinating. Do you want any advice on questions about balancing sports and school?",
+      "raw_text": "Congrats on the interview! Doing those is so fascinating. Do you want any advice on questions about balancing sports and school?",
+      "speaker": "Ethan",
+      "clean_text": "Congrats on the interview! Need any tips on handling questions about juggling sports and school?",
+      "dia_id": "D8:3"
+    },
+    {
+      "text": "The interview went well! It helped that I recently read up on the human body. Did you know bones replace every 10 years?",
+      "raw_text": "The interview went well! It helped that I recently read up on the human body. Did you know bones replace every 10 years?",
+      "speaker": "Alex",
+      "clean_text": "The interview was great! Good thing I just read about the human body. Fun fact: bones refresh every 10 years!",
+      "dia_id": "D8:4"
+    },
+    {
+      "text": "That’s interesting about bones! Speaking of interesting, here’s the medal I won in the soccer tournament in March. [shares a close-up photo of the medal with a soccer ball design and 'Champion' engraved on it]\"",
+      "raw_text": "That’s interesting about bones! Speaking of interesting, here’s the medal I won in the soccer tournament in March. [shares a close-up photo of the medal with a soccer ball design and 'Champion' engraved on it]\"",
+      "speaker": "Ethan",
+      "clean_text": "Bones are cool! Oh, and check out the medal I got at the soccer tourney back in March.",
+      "dia_id": "D8:5"
+    },
+    {
+      "text": "Wow, that's awesome, Ethan! Congrats on the medal! What position do you usually play in soccer? I'm imagining you're forward!",
+      "raw_text": "Wow, that's awesome, Ethan! Congrats on the medal! What position do you usually play in soccer? I'm imagining you're forward!",
+      "speaker": "Alex",
+      "clean_text": "Nice one, Ethan! Congrats on the medal! What's your usual position in soccer? Forward, maybe?",
+      "dia_id": "D8:6"
+    },
+    {
+      "text": "Yeah, I usually play as a forward. It feels exhilarating scoring goals, especially during intense matches. What's your favorite soccer memory?",
+      "raw_text": "Yeah, I usually play as a forward. It feels exhilarating scoring goals, especially during intense matches. What's your favorite soccer memory?",
+      "speaker": "Ethan",
+      "clean_text": "I usually play forward. Scoring goals in tough games is a rush. What's your favorite soccer memory?",
+      "dia_id": "D8:7"
+    },
+    {
+      "text": "Scoring the winning goal at our school tournament with Jorge is my favorite! It always reminds me of teamwork's magic. What's your favorite sports moment?",
+      "raw_text": "Scoring the winning goal at our school tournament with Jorge is my favorite! It always reminds me of teamwork's magic. What's your favorite sports moment?",
+      "speaker": "Alex",
+      "clean_text": "My favorite sports moment is scoring the winning goal with Jorge at our school tournament. It always reminds me how awesome teamwork is. What's yours?",
+      "dia_id": "D8:8"
+    },
+    {
+      "text": "Basketball camp alley-oop was epic! I really enjoyed organizing the charity game and love bonding over sports. How's Jorge?",
+      "raw_text": "Basketball camp alley-oop was epic! I really enjoyed organizing the charity game and love bonding over sports. How's Jorge?",
+      "speaker": "Ethan",
+      "clean_text": "The basketball camp alley-oop was amazing! Had a blast setting up the charity game and bonding over sports. How's Jorge doing?",
+      "dia_id": "D8:9"
+    },
+    {
+      "text": "Jorge is great! We still play soccer together. I even dreamt of Jorge on TV like dad. ",
+      "raw_text": "Jorge is great! We still play soccer together. I even dreamt of Jorge on TV like dad. ",
+      "speaker": "Alex",
+      "clean_text": "Jorge's awesome! We still kick a ball around together. I even saw him on TV in a dream, just like dad.",
+      "dia_id": "D8:10"
+    },
+    {
+      "text": "That's amazing, Alex! Dreams like these always boost inspiration. I remember training hard with Max after winning my soccer medal and imagining future farm vet challenges. Do dreams motivate you too?",
+      "raw_text": "That's amazing, Alex! Dreams like these always boost inspiration. I remember training hard with Max after winning my soccer medal and imagining future farm vet challenges. Do dreams motivate you too?",
+      "speaker": "Ethan",
+      "clean_text": "Wow, Alex, that's awesome! Dreams really pump up the inspiration. After winning my soccer medal, I trained with Max and dreamed of being a farm vet. Do dreams get you going too?",
+      "dia_id": "D8:11"
+    },
+    {
+      "text": "Yeah, dreams really inspire me! Last Friday, I dreamt of becoming a top surgeon, helping hundreds of kids worldwide. What’s Max's latest trick?",
+      "raw_text": "Yeah, dreams really inspire me! Last Friday, I dreamt of becoming a top surgeon, helping hundreds of kids worldwide. What’s Max's latest trick?",
+      "speaker": "Alex",
+      "clean_text": "Dreams are super inspiring! Last Friday, I dreamed of being a top surgeon and helping tons of kids. What's Max's latest trick?",
+      "dia_id": "D8:12"
+    },
+    {
+      "text": "Max learned a new trick yesterday: fetching frisbees off the porch blanket. So proud! Has rugby helped you screen adversity?",
+      "raw_text": "Max learned a new trick yesterday: fetching frisbees off the porch blanket. So proud! Has rugby helped you screen adversity?",
+      "speaker": "Ethan",
+      "clean_text": "Max picked up a new trick yesterday—grabbing frisbees off the porch. So proud! Has rugby helped you deal with tough stuff?",
+      "dia_id": "D8:13"
+    },
+    {
+      "text": "Rugby isn't quite on my list. Soccer supports emotions, like during my big interview; teamwork's comforting. [shares a photo of Alex with his teammates holding up their school trophy.]",
+      "raw_text": "Rugby isn't quite on my list. Soccer supports emotions, like during my big interview; teamwork's comforting. [shares a photo of Alex with his teammates holding up their school trophy.]",
+      "speaker": "Alex",
+      "clean_text": "Rugby's not really my thing. Soccer is more my speed; it's all about teamwork and good vibes, like before my big interview.",
+      "dia_id": "D8:14"
+    },
+    {
+      "text": "That's cool, Alex! Soccer is definitely great for teamwork. Are you preparing for an interview at school? And by the way, how's Max doing?",
+      "raw_text": "That's cool, Alex! Soccer is definitely great for teamwork. Are you preparing for an interview at school? And by the way, how's Max doing?",
+      "speaker": "Ethan",
+      "clean_text": "Nice, Alex! Soccer's awesome for teamwork. Getting ready for a school interview? How's Max?",
+      "dia_id": "D8:15"
+    },
+    {
+      "text": "I'm feeling pumped about teamwork skills; Max learned a new trick! He barks on cue. What's your secret mentoring tip? [shares a photo of Max joyfully barking at a plastic soccer ball]",
+      "raw_text": "I'm feeling pumped about teamwork skills; Max learned a new trick! He barks on cue. What's your secret mentoring tip? [shares a photo of Max joyfully barking at a plastic soccer ball]",
+      "speaker": "Alex",
+      "clean_text": "I'm excited about teamwork stuff; Max can now bark on command! Got any mentoring tips?",
+      "dia_id": "D8:16"
+    },
+    {
+      "text": "That's awesome, Alex! Teaching Max to bark on command is a great accomplishment. Do you think you'll teach him any other tricks? Also, how's soccer going for you? Any tips on working well with teammates?",
+      "raw_text": "That's awesome, Alex! Teaching Max to bark on command is a great accomplishment. Do you think you'll teach him any other tricks? Also, how's soccer going for you? Any tips on working well with teammates?",
+      "speaker": "Ethan",
+      "clean_text": "Nice job, Alex! Getting Max to bark on command is impressive. Planning to teach him more tricks? How's soccer going? Got any teamwork tips?",
+      "dia_id": "D8:17"
+    },
+    {
+      "text": "I plan on teaching Max more tricks. Soccer's fun! Teamwork shines when we communicate well. Do you soccer train often?",
+      "raw_text": "I plan on teaching Max more tricks. Soccer's fun! Teamwork shines when we communicate well. Do you soccer train often?",
+      "speaker": "Alex",
+      "clean_text": "I'm gonna teach Max some new tricks. Soccer's a blast! Teamwork rocks when we talk well. Do you train for soccer a lot?",
+      "dia_id": "D8:18"
+    },
+    {
+      "text": "My schedule's packed since the charity basketball game. I balance everything by making the most of practice sessions. Any strength training suggestions?",
+      "raw_text": "My schedule's packed since the charity basketball game. I balance everything by making the most of practice sessions. Any strength training suggestions?",
+      "speaker": "Ethan",
+      "clean_text": "I'm super busy with the charity basketball game, but I'm trying to make the most of practice. Got any tips for strength training?",
+      "dia_id": "D8:19"
+    },
+    {
+      "text": "Sure thing, Ethan! Deep breathing before shots really helps me focus, and squats make a huge difference for strength! ",
+      "raw_text": "Sure thing, Ethan! Deep breathing before shots really helps me focus, and squats make a huge difference for strength! ",
+      "speaker": "Alex",
+      "clean_text": "Sure, Ethan! Deep breathing helps me focus before shooting, and squats boost my strength!",
+      "dia_id": "D8:20"
+    }
+  ],
+  "session_9": [
+    {
+      "text": "Ethan, guess what? Our science project got picked for the fair! Teachers were impressed during the open house presentation!",
+      "raw_text": "Ethan, guess what? Our science project got picked for the fair! Teachers were impressed during the open house presentation!",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan, guess what? Our science project made it to the fair! The teachers loved it at the open house!",
+      "dia_id": "D9:1"
+    },
+    {
+      "text": "That's amazing news, Alex! I can't wait to see our project there. Speaking of science fair, my animal anatomy project won first prize last week! 🏆 It received great feedback on detail and research emphasis. It makes me think about how much closer I am to my dream of becoming a vet!",
+      "raw_text": "That's amazing news, Alex! I can't wait to see our project there. Speaking of science fair, my animal anatomy project won first prize last week! 🏆 It received great feedback on detail and research emphasis. It makes me think about how much closer I am to my dream of becoming a vet!",
+      "speaker": "Ethan",
+      "clean_text": "Wow, that's awesome, Alex! Can't wait for our project at the fair. By the way, my animal anatomy project got first place last week! 🏆 Got some great feedback too. Makes me feel like I'm one step closer to becoming a vet!",
+      "dia_id": "D9:2"
+    },
+    {
+      "text": "I'm thrilled for both of us! Your first place is fantastic! Are you going to celebrate? And speaking of the fair, I made a poster showcasing our favorite moments from the fair this past Monday. Check it out![shares a photo of the poster featuring mini human anatomy project moments] What's the most exciting feedback you received?",
+      "raw_text": "I'm thrilled for both of us! Your first place is fantastic! Are you going to celebrate? And speaking of the fair, I made a poster showcasing our favorite moments from the fair this past Monday. Check it out![shares a photo of the poster featuring mini human anatomy project moments] What's the most exciting feedback you received?",
+      "speaker": "Alex",
+      "clean_text": "I'm so happy for us! Congrats on getting first place! Are you going to celebrate? I made a poster with our favorite fair memories from Monday. Have a look! What was the coolest feedback you got?",
+      "dia_id": "D9:3"
+    },
+    {
+      "text": "[shares a photo of a notebook cover, covered in dog stickers and a drawn soccer ball] Thanks, Alex! I'm super excited too! I think I'll celebrate with a pizza night. Your poster sounds awesome—I'll definitely check it out! As for feedback, someone said I'm really good at staying focused during the game, which felt great. What about you? What's your favorite memory from the fair?",
+      "raw_text": "[shares a photo of a notebook cover, covered in dog stickers and a drawn soccer ball] Thanks, Alex! I'm super excited too! I think I'll celebrate with a pizza night. Your poster sounds awesome—I'll definitely check it out! As for feedback, someone said I'm really good at staying focused during the game, which felt great. What about you? What's your favorite memory from the fair?",
+      "speaker": "Ethan",
+      "clean_text": "Thanks, Alex! Can't wait either! Might do a pizza night to celebrate. Your poster sounds cool—I'll look at it! Someone told me I'm good at staying focused during games, which was nice to hear. How about you? What's your best fair memory?",
+      "dia_id": "D9:4"
+    },
+    {
+      "text": "Hey Ethan! Pizza night sounds awesome—count me in! Your focus during games is seriously impressive; it's great to hear people notice that. My best fair memory is probably when Jorge and I went on the Ferris wheel for the first time. It was a bit scary at first but we had so much fun! Also, those notebooks look perfect for jotting down important stuff for vet school someday! What's been your favorite book or topic in them lately?",
+      "raw_text": "Hey Ethan! Pizza night sounds awesome—count me in! Your focus during games is seriously impressive; it's great to hear people notice that. My best fair memory is probably when Jorge and I went on the Ferris wheel for the first time. It was a bit scary at first but we had so much fun! Also, those notebooks look perfect for jotting down important stuff for vet school someday! What's been your favorite book or topic in them lately?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! Pizza night sounds awesome—I'm in! Your focus during games is seriously impressive; it's great to hear people notice that. My best fair memory is probably when Jorge and I went on the Ferris wheel for the first time. It was a bit scary at first but we had so much fun! Those notebooks look perfect for important vet school stuff. What's been your favorite book or topic in them lately?",
+      "dia_id": "D9:5"
+    },
+    {
+      "text": "I've been reading about animal behavioral science for my blog. It's fascinating how different animals communicate! Ever explored it?",
+      "raw_text": "I've been reading about animal behavioral science for my blog. It's fascinating how different animals communicate! Ever explored it?",
+      "speaker": "Ethan",
+      "clean_text": "I've been checking out animal behavior stuff for my blog. It's cool how animals talk to each other! Have you looked into it?",
+      "dia_id": "D9:6"
+    },
+    {
+      "text": "Wow, animal communication sounds fascinating! I haven’t, but it reminds me of trying to get Max to learn new tricks. By the way, I helped organize a community soccer match for my fire awareness project. Ever did an event like that? [shares a photo of the soccer field with colorful posters about fire awareness in the background]",
+      "raw_text": "Wow, animal communication sounds fascinating! I haven’t, but it reminds me of trying to get Max to learn new tricks. By the way, I helped organize a community soccer match for my fire awareness project. Ever did an event like that? [shares a photo of the soccer field with colorful posters about fire awareness in the background]",
+      "speaker": "Alex",
+      "clean_text": "Wow, animal communication sounds cool! I haven't, but it reminds me of trying to teach Max some new tricks. Oh, I helped set up a community soccer game for my fire awareness thing. Ever done something like that?",
+      "dia_id": "D9:7"
+    },
+    {
+      "text": "That's awesome, Alex! Teaching Max new tricks must be a lot of fun. Organizing a community soccer game sounds like a great way to bring people together and spread awareness. I haven't set up a community event myself, but I've participated in a charity soccer tournament before. It was a great experience! How did the game go? Did people learn more about fire safety?",
+      "raw_text": "That's awesome, Alex! Teaching Max new tricks must be a lot of fun. Organizing a community soccer game sounds like a great way to bring people together and spread awareness. I haven't set up a community event myself, but I've participated in a charity soccer tournament before. It was a great experience! How did the game go? Did people learn more about fire safety?",
+      "speaker": "Ethan",
+      "clean_text": "That's awesome, Alex! Teaching Max tricks must be fun. Organizing a soccer game seems like a cool way to bring people together and spread awareness. I haven't set up an event, but I did a charity soccer tournament before. It was a blast! How'd the game go? Did folks learn about fire safety?",
+      "dia_id": "D9:8"
+    },
+    {
+      "text": "The community match was great! Many came to support and learn fire safety tips. Awareness spread far, thanks to soccer!🎉",
+      "raw_text": "The community match was great! Many came to support and learn fire safety tips. Awareness spread far, thanks to soccer!🎉",
+      "speaker": "Alex",
+      "clean_text": "The community match was awesome! Lots of people showed up to support and pick up fire safety tips. Soccer really helped spread the word! 🎉",
+      "dia_id": "D9:9"
+    },
+    {
+      "text": "It sounds like a fantastic way to combine our love for soccer with important safety knowledge. A perfect example of teamwork!  And speaking of that, next month I mark a year since mentoring at basketball camp. It helped me with some amazing memories and I've kept one thing from my time there—a jersey signed by all the mentees. ",
+      "raw_text": "It sounds like a fantastic way to combine our love for soccer with important safety knowledge. A perfect example of teamwork!  And speaking of that, next month I mark a year since mentoring at basketball camp. It helped me with some amazing memories and I've kept one thing from my time there—a jersey signed by all the mentees. ",
+      "speaker": "Ethan",
+      "clean_text": "Sounds like a great way to mix soccer fun with safety tips. Next month marks a year since I started mentoring at basketball camp. Got awesome memories and a signed jersey from the kids!",
+      "dia_id": "D9:10"
+    },
+    {
+      "text": "Wow, a signed jersey? That must feel special! Mentoring for a year is huge—congratulations! Any breakthrough moments during mentoring this year?",
+      "raw_text": "Wow, a signed jersey? That must feel special! Mentoring for a year is huge—congratulations! Any breakthrough moments during mentoring this year?",
+      "speaker": "Alex",
+      "clean_text": "Wow, a signed jersey? That's awesome! Congrats on mentoring for a whole year! Did you have any cool moments while mentoring?",
+      "dia_id": "D9:11"
+    },
+    {
+      "text": "This one time a mentee was struggling, but then scored the game-winning goal—watching their joy was unforgettable! What about you? Any standout moments from Alex and Jorge's antics?",
+      "raw_text": "This one time a mentee was struggling, but then scored the game-winning goal—watching their joy was unforgettable! What about you? Any standout moments from Alex and Jorge's antics?",
+      "speaker": "Ethan",
+      "clean_text": "Once, a mentee was having a tough time but then hit the game-winner—it was amazing to see! How about you? Any fun stories with Alex and Jorge?",
+      "dia_id": "D9:12"
+    },
+    {
+      "text": "Winning the school championship was unforgettable for us! Jorge and I couldn't stop cheering when the final whistle blew. 🏆 Did your mentee change after the game-win moment? [shares a photo of the soccer trophy from the school championship]",
+      "raw_text": "Winning the school championship was unforgettable for us! Jorge and I couldn't stop cheering when the final whistle blew. 🏆 Did your mentee change after the game-win moment? [shares a photo of the soccer trophy from the school championship]",
+      "speaker": "Alex",
+      "clean_text": "Winning the school championship was awesome! Jorge and I went wild when the game ended. 🏆 Did your mentee act different after that victory?",
+      "dia_id": "D9:13"
+    },
+    {
+      "text": "That's amazing, Alex! What position did you play during the championship game? 🥅⚽ [END]",
+      "raw_text": "That's amazing, Alex! What position did you play during the championship game? 🥅⚽ [END]",
+      "speaker": "Ethan",
+      "clean_text": "That's amazing, Alex! What position did you play during the championship game? 🥅⚽ ",
+      "dia_id": "D9:14"
+    },
+    {
+      "text": "In the championship, I played forward! Scoring the winning goal felt indescribably thrilling! What's your all-time favorite play or memory mentoring?",
+      "raw_text": "In the championship, I played forward! Scoring the winning goal felt indescribably thrilling! What's your all-time favorite play or memory mentoring?",
+      "speaker": "Alex",
+      "clean_text": "In the championship, I played forward and scored the winning goal! It was an amazing feeling! What's your favorite play or memory from coaching?",
+      "dia_id": "D9:15"
+    },
+    {
+      "text": "Couldn't richercorrelateentin MayonicgmentalsetupDE869cab171how job.Concurrent",
+      "raw_text": "Couldn't richercorrelateentin MayonicgmentalsetupDE869cab171how job.Concurrent",
+      "speaker": "Ethan",
+      "clean_text": "I couldn't figure out the connection in the May setup.",
+      "dia_id": "D9:16"
+    },
+    {
+      "text": "Can we reflect on the amazing relationship both of us have with coaching and soccer?",
+      "raw_text": "Can we reflect on the amazing relationship both of us have with coaching and soccer?",
+      "speaker": "Alex",
+      "clean_text": "Can we chat about how cool our soccer and coaching bond is?",
+      "dia_id": "D9:17"
+    },
+    {
+      "text": "While coaching, seeing the team's growth and their laughter during games always warms my heart. Anything soccer excites you these days? [shares a candid photo of a younger Ethan hugging Max post-soccer practice, with Max's tail wagging wildly]",
+      "raw_text": "While coaching, seeing the team's growth and their laughter during games always warms my heart. Anything soccer excites you these days? [shares a candid photo of a younger Ethan hugging Max post-soccer practice, with Max's tail wagging wildly]",
+      "speaker": "Ethan",
+      "clean_text": "Seeing my team improve and have fun during games always makes me happy. Do you still get excited about soccer?",
+      "dia_id": "D9:18"
+    },
+    {
+      "text": "That's awesome! I love seeing my friends get better too. What's your favorite position to play on the soccer field?<|image_sentinel|>",
+      "raw_text": "That's awesome! I love seeing my friends get better too. What's your favorite position to play on the soccer field?<|image_sentinel|>",
+      "speaker": "Alex",
+      "clean_text": "That's great! I like seeing my friends improve too. What's your fave position on the soccer field?",
+      "dia_id": "D9:19"
+    },
+    {
+      "text": "That goal-exciting position is forward! ⚽ It’s like chess on grass. Any specific soccer goals next season? [END]",
+      "raw_text": "That goal-exciting position is forward! ⚽ It’s like chess on grass. Any specific soccer goals next season? [END]",
+      "speaker": "Ethan",
+      "clean_text": "That goal-exciting position is forward! ⚽ It’s like chess on grass. Any specific soccer goals next season? ",
+      "dia_id": "D9:20"
+    }
+  ],
+  "session_10": [
+    {
+      "text": "Hey Alex! I visited a local farm with my classmates this morning for more insights from our science project. It was amazing! 🌱 Did I tell you our project also helped shape a new school animal studies curriculum? Feeling accomplished! What’s new with you?",
+      "raw_text": "Hey Alex! I visited a local farm with my classmates this morning for more insights from our science project. It was amazing! 🌱 Did I tell you our project also helped shape a new school animal studies curriculum? Feeling accomplished! What’s new with you?",
+      "speaker": "Ethan",
+      "clean_text": "Hey Alex! Went to a farm with my class for our science project today. It was awesome! 🌱 Our project even inspired a new school animal studies course. Feeling good! What’s up with you?",
+      "dia_id": "D10:1"
+    },
+    {
+      "text": "Hey Ethan! That's amazing! 🐮 I actually created a safety poster with Jorge for fire awareness after our fire station tour. What was it like seeing those animals up close? ",
+      "raw_text": "Hey Ethan! That's amazing! 🐮 I actually created a safety poster with Jorge for fire awareness after our fire station tour. What was it like seeing those animals up close? ",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! That's awesome! 🐮 I made a fire safety poster with Jorge after our station tour. How was it seeing the animals up close?",
+      "dia_id": "D10:2"
+    },
+    {
+      "text": "I felt amazed! 🐴 Working with those animals was a glimpse into my dream vet life! Busy week jas anything exciting planned soon?",
+      "raw_text": "I felt amazed! 🐴 Working with those animals was a glimpse into my dream vet life! Busy week jas anything exciting planned soon?",
+      "speaker": "Ethan",
+      "clean_text": "I was super excited 🐴 It's awesome working with those animals—totally feels like my dream of being a vet! Got any cool plans coming up?",
+      "dia_id": "D10:3"
+    },
+    {
+      "text": "I'm starting a project on renewable energy! ⚡️ Inspired by the science fair. Excited to see where it'll take me! What about your future vet goals?",
+      "raw_text": "I'm starting a project on renewable energy! ⚡️ Inspired by the science fair. Excited to see where it'll take me! What about your future vet goals?",
+      "speaker": "Alex",
+      "clean_text": "I'm kicking off a renewable energy project! ⚡️ Got the idea from the science fair. Can't wait to see what happens! How are your vet plans coming along?",
+      "dia_id": "D10:4"
+    },
+    {
+      "text": "Sounds exciting, Alex! 🌟 My vet plans are moving forward; I just wrote an article on my internship. Got feedback already! [Shares photo of notes collected during visits in the internship program.]",
+      "raw_text": "Sounds exciting, Alex! 🌟 My vet plans are moving forward; I just wrote an article on my internship. Got feedback already! [Shares photo of notes collected during visits in the internship program.]",
+      "speaker": "Ethan",
+      "clean_text": "Exciting stuff, Alex! 😀 My vet plans are rolling; just got feedback on an article I wrote about my internship!",
+      "dia_id": "D10:5"
+    },
+    {
+      "text": "Wow, that's awesome, Ethan! How did you get the internship, and what was it like? 🐾 Your article looks interesting!",
+      "raw_text": "Wow, that's awesome, Ethan! How did you get the internship, and what was it like? 🐾 Your article looks interesting!",
+      "speaker": "Alex",
+      "clean_text": "Nice, Ethan! How'd you land the internship, and how was it? Your article seems cool!",
+      "dia_id": "D10:6"
+    },
+    {
+      "text": "Secured the internship last spring, learned so much about animal anatomy. Dreams getting real! How's school treating you? Any big goals?",
+      "raw_text": "Secured the internship last spring, learned so much about animal anatomy. Dreams getting real! How's school treating you? Any big goals?",
+      "speaker": "Ethan",
+      "clean_text": "Got the internship last spring and learned tons about animal anatomy. Dream's coming true! How's school going? Got any big plans?",
+      "dia_id": "D10:7"
+    },
+    {
+      "text": "School's great! Jorge and I got recognized at the science fair 🏆 We're learning about renewables now. What keeps inspiring you?",
+      "raw_text": "School's great! Jorge and I got recognized at the science fair 🏆 We're learning about renewables now. What keeps inspiring you?",
+      "speaker": "Alex",
+      "clean_text": "School's awesome! Jorge and I won something cool at the science fair. Now we're into renewable energy. What keeps you inspired?",
+      "dia_id": "D10:8"
+    },
+    {
+      "text": "It's the animals! Seeing them thriving at the farm was motivating. 🐴 Any highlights from your soccer win with Jorge?",
+      "raw_text": "It's the animals! Seeing them thriving at the farm was motivating. 🐴 Any highlights from your soccer win with Jorge?",
+      "speaker": "Ethan",
+      "clean_text": "It's the animals! Watching them doing well at the farm was awesome. 🐴 Any cool moments from your soccer win with Jorge?",
+      "dia_id": "D10:9"
+    },
+    {
+      "text": "When I scored the winning goal, Jorge said my celebration looked hilarious! Here's a pic from that game 🤣 [shares photo of Alex mid-air celebrating the goal]",
+      "raw_text": "When I scored the winning goal, Jorge said my celebration looked hilarious! Here's a pic from that game 🤣 [shares photo of Alex mid-air celebrating the goal]",
+      "speaker": "Alex",
+      "clean_text": "Jorge thought my goal celebration was funny! Here's a pic 🤣",
+      "dia_id": "D10:10"
+    },
+    {
+      "text": "That's awesome, Alex! Did you come up with the celebration yourself, or did you see it somewhere? 😊 Seeing everyone have fun must've been the best!",
+      "raw_text": "That's awesome, Alex! Did you come up with the celebration yourself, or did you see it somewhere? 😊 Seeing everyone have fun must've been the best!",
+      "speaker": "Ethan",
+      "clean_text": "That's cool, Alex! Did you think of the celebration on your own or did you get the idea from somewhere? 😊 Watching everyone have a blast must've been awesome!",
+      "dia_id": "D10:11"
+    },
+    {
+      "text": "It just came to me in the moment! 😂 Seeing teamwork pay off is always the best. Any farm animals catch you by surprise?",
+      "raw_text": "It just came to me in the moment! 😂 Seeing teamwork pay off is always the best. Any farm animals catch you by surprise?",
+      "speaker": "Alex",
+      "clean_text": "Got a sudden idea! 😂 Love it when teamwork works out. Any farm animals surprise you?",
+      "dia_id": "D10:12"
+    },
+    {
+      "text": "Some farm piglets surprised me with their antics! 🐷 They're lively and eager, kind of like Max when he's playing. 🎾 Do you and Jorge have any more soccer matches planned soon?",
+      "raw_text": "Some farm piglets surprised me with their antics! 🐷 They're lively and eager, kind of like Max when he's playing. 🎾 Do you and Jorge have any more soccer matches planned soon?",
+      "speaker": "Ethan",
+      "clean_text": "The farm piglets cracked me up with their fun moves! 🐷 They're super energetic, just like Max during playtime. 🎾 Any soccer games with Jorge coming up soon?",
+      "dia_id": "D10:13"
+    },
+    {
+      "text": "They invited us for a neighborhood soccer match next Friday evening. Can't wait to relive those exciting moments!⚽ Any articles from your moments at the farm?",
+      "raw_text": "They invited us for a neighborhood soccer match next Friday evening. Can't wait to relive those exciting moments!⚽ Any articles from your moments at the farm?",
+      "speaker": "Alex",
+      "clean_text": "They asked us to join a neighborhood soccer game next Friday night. Can't wait for the fun! ⚽ Got any stories from your time on the farm?",
+      "dia_id": "D10:14"
+    },
+    {
+      "text": "I had a funny moment too, the goats seemed fascinated by my shoelaces! 😂 Curious creatures, just like Max sometimes is with his toys. Want to see? [shares a photo of Max with a puzzled expression, surrounded by scattered toys] Any lessons you'd take to your renewable energy project from our past projects?",
+      "raw_text": "I had a funny moment too, the goats seemed fascinated by my shoelaces! 😂 Curious creatures, just like Max sometimes is with his toys. Want to see? [shares a photo of Max with a puzzled expression, surrounded by scattered toys] Any lessons you'd take to your renewable energy project from our past projects?",
+      "speaker": "Ethan",
+      "clean_text": "I had a funny moment with the goats; they were all over my shoelaces! 😂 Kind of like how Max gets with his toys. Want to check it out? Got any tips for your renewable energy project from our old stuff?",
+      "dia_id": "D10:15"
+    },
+    {
+      "text": "Hey Ethan! That sounds hilarious, those goats must have been a handful! 😂 Max doing the same with toys makes it even funnier. I'd love to check it out! For my renewable energy project, any tips you have would be awesome. Maybe something from the old science fair stuff? Also, I've got to ask, what made you want to become a farm vet?",
+      "raw_text": "Hey Ethan! That sounds hilarious, those goats must have been a handful! 😂 Max doing the same with toys makes it even funnier. I'd love to check it out! For my renewable energy project, any tips you have would be awesome. Maybe something from the old science fair stuff? Also, I've got to ask, what made you want to become a farm vet?",
+      "speaker": "Alex",
+      "clean_text": "Hey Ethan! 😂 Those goats sound wild! Max doing that with toys is hilarious too. I'd love to see it! Any tips for my renewable energy project? Maybe something from the old science fair stuff? Also, why'd you wanna be a farm vet?",
+      "dia_id": "D10:16"
+    },
+    {
+      "text": "My love for animals and saving them inspired me. 🐾 Have you received any feedback yet about introducing renewable energy to others?",
+      "raw_text": "My love for animals and saving them inspired me. 🐾 Have you received any feedback yet about introducing renewable energy to others?",
+      "speaker": "Ethan",
+      "clean_text": "I love animals and saving them. 🐾 Have you heard back yet about spreading the word on renewable energy?",
+      "dia_id": "D10:17"
+    },
+    {
+      "text": "Not yet! Researching solutions first. 🔎 Saving animals is super inspiring! 🦸‍♂️ Does working with different animals make the job exciting for you?",
+      "raw_text": "Not yet! Researching solutions first. 🔎 Saving animals is super inspiring! 🦸‍♂️ Does working with different animals make the job exciting for you?",
+      "speaker": "Alex",
+      "clean_text": "Not yet! I'm looking into solutions first. Saving animals is awesome! 🦸‍♂️ Do you find working with different animals thrilling?",
+      "dia_id": "D10:18"
+    },
+    {
+      "text": "Definitely, working with diverse animals amazes me. 🐍 Ever handled rare animals visiting fire station? Also next Friday's game sounds fun! [shares a photo with playful goat from farm]",
+      "raw_text": "Definitely, working with diverse animals amazes me. 🐍 Ever handled rare animals visiting fire station? Also next Friday's game sounds fun! [shares a photo with playful goat from farm]",
+      "speaker": "Ethan",
+      "clean_text": "Working with cool animals is awesome! 🐍 Ever dealt with rare ones at the fire station? Can't wait for next Friday's game!",
+      "dia_id": "D10:19"
+    },
+    {
+      "text": "Wow, those goats look so fun! 🐐 I love animals too. I'm excited for the game! Do you ever get to see any interesting animals when you play soccer or explore outside with Max?[END]",
+      "raw_text": "Wow, those goats look so fun! 🐐 I love animals too. I'm excited for the game! Do you ever get to see any interesting animals when you play soccer or explore outside with Max?[END]",
+      "speaker": "Alex",
+      "clean_text": "Wow, those goats look so fun! 🐐 I love animals too. I'm excited for the game! Do you ever get to see any interesting animals when you play soccer or explore outside with Max?",
+      "dia_id": "D10:20"
+    }
+  ]
+}

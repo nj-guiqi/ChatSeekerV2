@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hi Alice, nice to meet you! Just yesterday, I discovered an amazing work-study abroad program. Do you like traveling?",
+      "raw_text": "Hi Alice, nice to meet you! Just yesterday, I discovered an amazing work-study abroad program. Do you like traveling?",
+      "speaker": "Jane",
+      "clean_text": "Hey Alice, nice to meet you! Heard about this cool study abroad gig yesterday. Do you like traveling?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Actually, I haven't traveled much at all. But yesterday, I attended an online vegan cooking class! Have you ever tried vegan cooking?",
+      "raw_text": "Actually, I haven't traveled much at all. But yesterday, I attended an online vegan cooking class! Have you ever tried vegan cooking?",
+      "speaker": "Alice",
+      "clean_text": "I haven't really traveled, but I did take an online vegan cooking class yesterday. Have you ever tried cooking vegan?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Yes, being vegan, I cook plant-based daily. What dishes did you learn in the class? ",
+      "raw_text": "Yes, being vegan, I cook plant-based daily. What dishes did you learn in the class? ",
+      "speaker": "Jane",
+      "clean_text": "Yeah, I cook vegan every day. What recipes did you pick up in the class?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "I learned to make a delicious vegetable risotto. I also got tips on perfecting vegan cheeses. Here's a photo!",
+      "raw_text": "I learned to make a delicious vegetable risotto. I also got tips on perfecting vegan cheeses. Here's a photo!",
+      "speaker": "Alice",
+      "clean_text": "I learned to make veggie risotto and got some vegan cheese tips. Check out the pic!",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Wow, your veggie risotto looks amazing! I made a vegan barbecue jackfruit pizza last month. Love cooking experiments! Do you need any vegan tips?",
+      "raw_text": "Wow, your veggie risotto looks amazing! I made a vegan barbecue jackfruit pizza last month. Love cooking experiments! Do you need any vegan tips?",
+      "speaker": "Jane",
+      "clean_text": "Wow, your veggie risotto looks awesome! I whipped up a vegan BBQ jackfruit pizza last month. I love trying new recipes! Need any vegan tips?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "Do you have sauce suggestions for pizza? Here's Parrot enjoying a bell pepper treat. [Photo shows vibrant rainbow mimic parrot with bright eyes, perched with a small bite of red bell pepper]",
+      "raw_text": "Do you have sauce suggestions for pizza? Here's Parrot enjoying a bell pepper treat. [Photo shows vibrant rainbow mimic parrot with bright eyes, perched with a small bite of red bell pepper]",
+      "speaker": "Alice",
+      "clean_text": "Got any sauce ideas for pizza? Check out Parrot munching on a bell pepper!",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Aww, your parrot photo is adorable! Sadly, I miss mine. For sauce, try a cashew cream base! Want my recipe?",
+      "raw_text": "Aww, your parrot photo is adorable! Sadly, I miss mine. For sauce, try a cashew cream base! Want my recipe?",
+      "speaker": "Jane",
+      "clean_text": "Aww, your parrot pic is so cute! I miss mine. For sauce, try cashew cream! Want my recipe?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "I'd love the recipe, thanks! Parrot is my sunshine—he loves veggies. Do you have pets?",
+      "raw_text": "I'd love the recipe, thanks! Parrot is my sunshine—he loves veggies. Do you have pets?",
+      "speaker": "Alice",
+      "clean_text": "I'd love the recipe, thanks! Parrot's my sunshine—he's into veggies. Got any pets?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Actually, no pets now. Lost mine in a crash ten years ago. Bless Max's weekend visits. Mind sharing more parrot antics?",
+      "raw_text": "Actually, no pets now. Lost mine in a crash ten years ago. Bless Max's weekend visits. Mind sharing more parrot antics?",
+      "speaker": "Jane",
+      "clean_text": "I don't have any pets right now. My pet died in a crash 10 years ago. Max's weekend visits are great. Can you tell me more funny parrot stories?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "When I introduced Parrot to Latitudes' Bee Grain Chips last Friday, he danced for hours! Can you share Max stories?!",
+      "raw_text": "When I introduced Parrot to Latitudes' Bee Grain Chips last Friday, he danced for hours! Can you share Max stories?!",
+      "speaker": "Alice",
+      "clean_text": "I gave Parrot some Bee Grain Chips from Latitudes last Friday, and he danced for hours! Got any funny Max stories?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "I've recently hum tunes to myself until I'm ready for the stage. Max keeps me going; we sing together. How's the parrot doing with Bee Grain Chips now?",
+      "raw_text": "I've recently hum tunes to myself until I'm ready for the stage. Max keeps me going; we sing together. How's the parrot doing with Bee Grain Chips now?",
+      "speaker": "Jane",
+      "clean_text": "Lately, I've been humming tunes until I'm stage-ready. Max and I keep each other going, singing together. How's the parrot liking Bee Grain Chips?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "\"The parrot loved them! I even tested a new vegan bread recipe last night, adding Bee Grain toppings. Picture?",
+      "raw_text": "\"The parrot loved them! I even tested a new vegan bread recipe last night, adding Bee Grain toppings. Picture?",
+      "speaker": "Alice",
+      "clean_text": "The parrot loved them! Tried a new vegan bread recipe with Bee Grain toppings last night. Want to see a pic?",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Sure, I'd love to see the bread! It's been quite a week; I long for more chances to perform soon.",
+      "raw_text": "Sure, I'd love to see the bread! It's been quite a week; I long for more chances to perform soon.",
+      "speaker": "Jane",
+      "clean_text": "Sure, I'd love to check out the bread! It's been a week, hoping for more gigs soon.",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Since experimenting with new flavors, my bread recipe really flourished last night. He loved the extra Bee Grain crunch toppings! How about trying this recipe for your next gig snacks?",
+      "raw_text": "Since experimenting with new flavors, my bread recipe really flourished last night. He loved the extra Bee Grain crunch toppings! How about trying this recipe for your next gig snacks?",
+      "speaker": "Alice",
+      "clean_text": "I tried new flavors in my bread recipe, and it turned out great last night. He loved the extra Bee Grain crunch on top! Maybe try this for your next gig snacks?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I'm always looking to perfect my performance snacks! Been thinking of incorporating new recipes I've picked up. Do share the picture!",
+      "raw_text": "I'm always looking to perfect my performance snacks! Been thinking of incorporating new recipes I've picked up. Do share the picture!",
+      "speaker": "Jane",
+      "clean_text": "I'm always trying to make my snacks better! Thinking of trying new recipes. Share a pic!",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Here's one of my creations! I adapted yesterday's class to whip it up with inspirations from flavors. [Shares an artistic photo of crunchy vegan bread toppings integrated into freshly-baked bread.] How was your singing with Max?",
+      "raw_text": "Here's one of my creations! I adapted yesterday's class to whip it up with inspirations from flavors. [Shares an artistic photo of crunchy vegan bread toppings integrated into freshly-baked bread.] How was your singing with Max?",
+      "speaker": "Alice",
+      "clean_text": "Check out what I made! I used some ideas from yesterday's class. How'd singing with Max go?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "Singing with Max this past Friday was refreshing; our harmonies blended well. Share that photo, Max would love it!",
+      "raw_text": "Singing with Max this past Friday was refreshing; our harmonies blended well. Share that photo, Max would love it!",
+      "speaker": "Jane",
+      "clean_text": "Singing with Max last Friday was a blast; our voices meshed perfectly. Share that pic, Max would love it!",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Sure, here's the photo of my Bee Grain Bread. I discovered a fresh twist from my class tips! ",
+      "raw_text": "Sure, here's the photo of my Bee Grain Bread. I discovered a fresh twist from my class tips! ",
+      "speaker": "Alice",
+      "clean_text": "Here's a pic of my Bee Grain Bread. Learned some cool stuff in class!",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Yesterday, I worked on a harmonization in our songs. Couldn't wait to show Max; he adored it. [Scene of Jane's cozy practice corner, overflowing with sheet music] Do you plan on baking more quirky breads like this soon?",
+      "raw_text": "Yesterday, I worked on a harmonization in our songs. Couldn't wait to show Max; he adored it. [Scene of Jane's cozy practice corner, overflowing with sheet music] Do you plan on baking more quirky breads like this soon?",
+      "speaker": "Jane",
+      "clean_text": "Yesterday, I worked on harmonizing our songs and Max loved it. Are you going to make more cool breads like this soon?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "I'm definitely going to experiment more. Here's the pic! [shares a photo of Bee Grain Bread with crispy toppings and notes from the cooking class beside it]",
+      "raw_text": "I'm definitely going to experiment more. Here's the pic! [shares a photo of Bee Grain Bread with crispy toppings and notes from the cooking class beside it]",
+      "speaker": "Alice",
+      "clean_text": "Gonna try more stuff for sure. Check out the pic!",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "I just finished a new matchbook house inspired by a design I hope to see on future travels. Exploring tiny details feels like crafting a dream voyage. Want to see it? ",
+      "raw_text": "I just finished a new matchbook house inspired by a design I hope to see on future travels. Exploring tiny details feels like crafting a dream voyage. Want to see it? ",
+      "speaker": "Jane",
+      "clean_text": "Just finished a matchbook house based on a design I wanna see when I travel. Working on the tiny stuff feels like planning a dream trip. Wanna check it out?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "That sounds intriguing, Jane! I'd love to see it—it must be amazing to have a tangible piece of dreams. While crafting bread, I started designing new flavors for Parrot, like rhubarb and apple, and here's one livelier result:",
+      "raw_text": "That sounds intriguing, Jane! I'd love to see it—it must be amazing to have a tangible piece of dreams. While crafting bread, I started designing new flavors for Parrot, like rhubarb and apple, and here's one livelier result:",
+      "speaker": "Alice",
+      "clean_text": "Sounds cool, Jane! I'd love to check it out—having a piece of your dreams must be awesome. While making bread, I came up with some new flavors for Parrot, like rhubarb and apple, and here's one of the brighter creations:",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "[shares a photo of the matchbook house that resembles intricate Thai architecture]",
+      "raw_text": "[shares a photo of the matchbook house that resembles intricate Thai architecture]",
+      "speaker": "Jane",
+      "clean_text": "Check out this matchbook house! It's got some awesome Thai architecture with amazing detail for something so small.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "Isn't it adorable seeing dreams this way? These diverse homes inspire. ",
+      "raw_text": "Isn't it adorable seeing dreams this way? These diverse homes inspire. ",
+      "speaker": "Alice",
+      "clean_text": "Isn't it cute how dreams look like this? These different homes are so inspiring.",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "I agree, Alice! Crafting them is therapeutic. The detail pushes me. What made you explore new flavors for Parrot this week?",
+      "raw_text": "I agree, Alice! Crafting them is therapeutic. The detail pushes me. What made you explore new flavors for Parrot this week?",
+      "speaker": "Jane",
+      "clean_text": "Totally, Alice! Making them is relaxing. The details challenge me. Why'd you try new flavors for Parrot this week?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "I've been feeling a bit isolated lately. Crafting brighter flavors brings joy to Parrot and makes me feel connected. When I try something new, it helps me embrace progress—even in small steps. By the way, does this matchbook inspire specific travel plans for you?",
+      "raw_text": "I've been feeling a bit isolated lately. Crafting brighter flavors brings joy to Parrot and makes me feel connected. When I try something new, it helps me embrace progress—even in small steps. By the way, does this matchbook inspire specific travel plans for you?",
+      "speaker": "Alice",
+      "clean_text": "I've been feeling a bit lonely lately. Trying out new flavors at Parrot cheers me up and keeps me connected. Trying new things helps me feel like I'm moving forward, even just a little. By the way, does this matchbook make you think of any trips you want to take?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "It does! I've always wanted to explore the vibrant culture of Thailand. Remembering my dad's stories about it inspires me. What destinations are on your wish list?",
+      "raw_text": "It does! I've always wanted to explore the vibrant culture of Thailand. Remembering my dad's stories about it inspires me. What destinations are on your wish list?",
+      "speaker": "Jane",
+      "clean_text": "Totally! I’ve always wanted to check out Thailand’s awesome culture. My dad’s stories about it really make me wanna go. Where do you wanna visit?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "I haven't thought much about travel, but I enjoy exploring foreign cuisines at home. Cooking takes my mind off places. Sometimes, I wonder about the vibrant food scene in a place like Italy—though I might never see it firsthand.",
+      "raw_text": "I haven't thought much about travel, but I enjoy exploring foreign cuisines at home. Cooking takes my mind off places. Sometimes, I wonder about the vibrant food scene in a place like Italy—though I might never see it firsthand.",
+      "speaker": "Alice",
+      "clean_text": "I don't really think about traveling, but I love trying new foods from other countries at home. Cooking is a fun distraction. Italy sounds like it has amazing food, even if I never make it there.",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "Experimenting with international flavors at home is such a great way to connect globally. What's your favorite Italian dish?",
+      "raw_text": "Experimenting with international flavors at home is such a great way to connect globally. What's your favorite Italian dish?",
+      "speaker": "Jane",
+      "clean_text": "Trying out international flavors at home is a fun way to get a taste of the world. What's your favorite Italian food?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "I've developed a strong liking for homemade vegan lasagna with lentils. The layers balance perfectly along with that cheesy sauce I perfected, giving me a unique Italian feel last month when I experimented more with it. What's your favorite international flavor you tried at home?",
+      "raw_text": "I've developed a strong liking for homemade vegan lasagna with lentils. The layers balance perfectly along with that cheesy sauce I perfected, giving me a unique Italian feel last month when I experimented more with it. What's your favorite international flavor you tried at home?",
+      "speaker": "Alice",
+      "clean_text": "I’m really into homemade vegan lasagna with lentils now. The layers and cheesy sauce I made are awesome. Tried any new international flavors at home lately?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "On the 20th, I applied for an amazing work-study abroad program; fingers crossed for a positive outcome! Have you ever considered something like this to explore new cultures?",
+      "raw_text": "On the 20th, I applied for an amazing work-study abroad program; fingers crossed for a positive outcome! Have you ever considered something like this to explore new cultures?",
+      "speaker": "Jane",
+      "clean_text": "On the 20th, I applied for a cool study abroad program; hoping it works out! Have you ever thought about doing something like that to explore new cultures?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Honestly, I love the idea of exploring cultures through books instead. Last Sunday, I received new vegan cookbooks, diving deep into Moroccan and Indian cuisines. Do you have a favorite cookbook or recipe you've tried recently from another culture? Let's trade favorites!",
+      "raw_text": "Honestly, I love the idea of exploring cultures through books instead. Last Sunday, I received new vegan cookbooks, diving deep into Moroccan and Indian cuisines. Do you have a favorite cookbook or recipe you've tried recently from another culture? Let's trade favorites!",
+      "speaker": "Alice",
+      "clean_text": "I think exploring cultures through books is awesome. Last Sunday, I got new vegan cookbooks about Moroccan and Indian food. Do you have a favorite cookbook or recipe from another culture you've tried lately? Let's swap favorites!",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "I've tried making Pad Thai inspired by my dad's stories; it tastes amazing! Let's share recipes soon. Have you cooked anything recent from the new books?",
+      "raw_text": "I've tried making Pad Thai inspired by my dad's stories; it tastes amazing! Let's share recipes soon. Have you cooked anything recent from the new books?",
+      "speaker": "Jane",
+      "clean_text": "I made Pad Thai after hearing my dad's stories, and it turned out great! Let's swap recipes soon. Cooked anything new lately?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Last night, I crafted a vegan Moroccan tagine; it was delightful. [shares a photo of a steaming tagine with carrots, chickpeas, and apricots] Have you tried Moroccan flavors before?",
+      "raw_text": "Last night, I crafted a vegan Moroccan tagine; it was delightful. [shares a photo of a steaming tagine with carrots, chickpeas, and apricots] Have you tried Moroccan flavors before?",
+      "speaker": "Alice",
+      "clean_text": "Last night, I made a vegan Moroccan stew; it was awesome. Have you tried Moroccan food before?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Unfortunately, I haven't tried Moroccan food yet, but its rich spices allure me. I'd love to try your stew recipe! By the way, receiving a response about the study abroad program can take several weeks. Keeping my fingers crossed for good news!",
+      "raw_text": "Unfortunately, I haven't tried Moroccan food yet, but its rich spices allure me. I'd love to try your stew recipe! By the way, receiving a response about the study abroad program can take several weeks. Keeping my fingers crossed for good news!",
+      "speaker": "Jane",
+      "clean_text": "I haven't tried Moroccan food yet, but those spices sound amazing. I'd love to try your stew recipe! Oh, and it might take a few weeks to hear back about the study abroad program. Hoping for good news!",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "I'll definitely share the stew recipe soon. Fingers crossed for your study abroad! I'd love a pic of your Pad Thai.",
+      "raw_text": "I'll definitely share the stew recipe soon. Fingers crossed for your study abroad! I'd love a pic of your Pad Thai.",
+      "speaker": "Alice",
+      "clean_text": "I'll share the stew recipe soon. Good luck with studying abroad! Send me a pic of your Pad Thai.",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Here's my Pad Thai! 🥢 I experimented with tofu, peanuts, and lime. [shares a photo of a colorful Pad Thai dish with golden tofu, finely chopped peanuts, and slices of lime] What are you currently experimenting with in your cooking journey?",
+      "raw_text": "Here's my Pad Thai! 🥢 I experimented with tofu, peanuts, and lime. [shares a photo of a colorful Pad Thai dish with golden tofu, finely chopped peanuts, and slices of lime] What are you currently experimenting with in your cooking journey?",
+      "speaker": "Jane",
+      "clean_text": "Check out my Pad Thai! 🥢 Tried tofu, peanuts, and lime this time. What’ve you been cooking up lately?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "I made a simple vegan Indian curry using turmeric and coconut milk, delighting Parrot!  ",
+      "raw_text": "I made a simple vegan Indian curry using turmeric and coconut milk, delighting Parrot!  ",
+      "speaker": "Alice",
+      "clean_text": "I whipped up a vegan curry with turmeric and coconut milk, and Parrot loved it!",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Lime always adds such a fresh kick to dishes! 🥰 I'm excited to try your curry next. How about sharing a cookbook photo demonstrating your creations so far?",
+      "raw_text": "Lime always adds such a fresh kick to dishes! 🥰 I'm excited to try your curry next. How about sharing a cookbook photo demonstrating your creations so far?",
+      "speaker": "Jane",
+      "clean_text": "Lime really freshens up dishes! 🥰 I can't wait to try your curry. Got any pics of your dishes to share?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "My parrot served as a taste tester for this coconut curry. I'll attach a picture when I brew up something else.",
+      "raw_text": "My parrot served as a taste tester for this coconut curry. I'll attach a picture when I brew up something else.",
+      "speaker": "Alice",
+      "clean_text": "My parrot tried the coconut curry. I'll share a pic when I cook something new.",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "While working on my matchbook houses on 24th Feb, I realized how deeply they connected me to my aspirations. It's as if creating these intricate models fuels my dreams of someday exploring the actual architectural marvels around the world. Have you found any hobbies lately that help you connect with your ambitions or dreams in such a profound way?",
+      "raw_text": "While working on my matchbook houses on 24th Feb, I realized how deeply they connected me to my aspirations. It's as if creating these intricate models fuels my dreams of someday exploring the actual architectural marvels around the world. Have you found any hobbies lately that help you connect with your ambitions or dreams in such a profound way?",
+      "speaker": "Jane",
+      "clean_text": "When I was building my matchbook houses on Feb 24th, I figured out how much they really link me to my dreams. Making these models almost feels like it drives my goal of seeing real architectural wonders globally. Have you picked up any hobbies lately that connect you to your dreams like this?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "I recently organized a video call on Feb 25th with vegan enthusiasts. Exploring recipes connects me to cultural flavors and serenity. What meaning do matchbooks hold to you?",
+      "raw_text": "I recently organized a video call on Feb 25th with vegan enthusiasts. Exploring recipes connects me to cultural flavors and serenity. What meaning do matchbooks hold to you?",
+      "speaker": "Alice",
+      "clean_text": "I set up a video call with vegans on Feb 25th. Cooking is my way to chill and explore different cultures. What do matchbooks mean to you?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Matchbooks are like my passage to dreams. They're intricate worlds echoing my aspirations beyond home. Next, are you planning any new cooking adventures?",
+      "raw_text": "Matchbooks are like my passage to dreams. They're intricate worlds echoing my aspirations beyond home. Next, are you planning any new cooking adventures?",
+      "speaker": "Jane",
+      "clean_text": "Matchbooks spark my imagination and dreams. Got any new cooking plans?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Yesterday's call enriched my skills and reinforced my passion. I'll experiment with Moroccan recipes next. Interested in trying some?",
+      "raw_text": "Yesterday's call enriched my skills and reinforced my passion. I'll experiment with Moroccan recipes next. Interested in trying some?",
+      "speaker": "Alice",
+      "clean_text": "Yesterday's call boosted my skills and fired up my passion. I’ll try some Moroccan recipes next. Want to join me?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Actually, that's amazing, Alice! I would love to join you. Cooking is connection and you connecting with people over it excites me. Last week when I made something new, I felt closer to exotic lands. Let’s dive into Moroccan spices—you lead, I'll follow with a virtual concoction! Would you want to call or should we stick with messages and photos this time?",
+      "raw_text": "Actually, that's amazing, Alice! I would love to join you. Cooking is connection and you connecting with people over it excites me. Last week when I made something new, I felt closer to exotic lands. Let’s dive into Moroccan spices—you lead, I'll follow with a virtual concoction! Would you want to call or should we stick with messages and photos this time?",
+      "speaker": "Jane",
+      "clean_text": "Wow, that's awesome, Alice! I'd love to join. Cooking is a great way to bond, and it's cool you're connecting with people through it. Last week, I made something new and felt like I was traveling. Let's try Moroccan spices—you lead, I'll follow online! Want to call or just message and share pics?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Let's message and share pics. I got a photo from last Friday's call, energized to experiment! [shares a photo of my latest vegan Moroccan dish garnished with fresh herbs]. Have any Moroccan dish ideas?",
+      "raw_text": "Let's message and share pics. I got a photo from last Friday's call, energized to experiment! [shares a photo of my latest vegan Moroccan dish garnished with fresh herbs]. Have any Moroccan dish ideas?",
+      "speaker": "Alice",
+      "clean_text": "Let's chat and swap pics. I took one from Friday's call, feeling pumped to try something new! Got any ideas for Moroccan dishes?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Couscous is lovely with Moroccan spices! Recently, I found incredible satisfaction turning my matchbooks into reality. Did you capture the call's new energy in a photo or note? [Shares a photo of an intricate matchbook house with fine details of Moroccan architecture]",
+      "raw_text": "Couscous is lovely with Moroccan spices! Recently, I found incredible satisfaction turning my matchbooks into reality. Did you capture the call's new energy in a photo or note? [Shares a photo of an intricate matchbook house with fine details of Moroccan architecture]",
+      "speaker": "Jane",
+      "clean_text": "Couscous is great with Moroccan seasonings! Lately, I really enjoyed making my matchbooks come to life. Did you catch the vibe of that call in a pic or note?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Here's a snap from the video call with recipe enthusiasts! [Shares photo with cooking book highlights and enthusiastic participants.] How about we dive into Moroccan desserts too?",
+      "raw_text": "Here's a snap from the video call with recipe enthusiasts! [Shares photo with cooking book highlights and enthusiastic participants.] How about we dive into Moroccan desserts too?",
+      "speaker": "Alice",
+      "clean_text": "Here's a pic from the video call with fellow recipe fans! Should we check out Moroccan desserts next?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Sharing culinary adventures always feels special, like taking a mental holiday! Let’s go on the journey with Moroccan desserts. My personal favorites include Almond Briouats and M'hancha. Would you like to explore any traditional sweet treats inspired by your newfound Moroccan skills? ",
+      "raw_text": "Sharing culinary adventures always feels special, like taking a mental holiday! Let’s go on the journey with Moroccan desserts. My personal favorites include Almond Briouats and M'hancha. Would you like to explore any traditional sweet treats inspired by your newfound Moroccan skills? ",
+      "speaker": "Jane",
+      "clean_text": "Trying new foods is like a fun little escape! Let's check out Moroccan desserts. I love Almond Briouats and M'hancha. Want to try making some sweet Moroccan treats?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Absolutely! I'll try M'hancha first—almond and cinnamon sound perfect together. Found a recipe, sharing a photo! 🍽",
+      "raw_text": "Absolutely! I'll try M'hancha first—almond and cinnamon sound perfect together. Found a recipe, sharing a photo! 🍽",
+      "speaker": "Alice",
+      "clean_text": "Definitely! I'll start with M'hancha—almond and cinnamon are awesome together. Got a recipe and sharing a pic! 🍽",
+      "dia_id": "D5:10"
+    }
+  ]
+}

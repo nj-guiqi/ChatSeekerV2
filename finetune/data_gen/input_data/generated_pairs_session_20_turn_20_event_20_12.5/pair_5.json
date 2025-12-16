@@ -1,0 +1,2132 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Alex, it’s great to meet you! How's it going? ",
+      "raw_text": "Hey Alex, it’s great to meet you! How's it going? ",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex, nice to meet you! How's it going?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Hey Lisa, nice to meet you too! It's going great. Just discovered an awesome stargazing spot recently. Do you enjoy astronomy?",
+      "raw_text": "Hey Lisa, nice to meet you too! It's going great. Just discovered an awesome stargazing spot recently. Do you enjoy astronomy?",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa, nice to meet you! Things are good. Found a cool spot for stargazing. You into astronomy?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Last Friday, I binge-watched an astronomy documentary evening. Know a good beginner telescope? ",
+      "raw_text": "Last Friday, I binge-watched an astronomy documentary evening. Know a good beginner telescope? ",
+      "speaker": "Lisa",
+      "clean_text": "Last Friday, I watched an astronomy docu all evening. Do you know a decent beginner telescope?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Next month, I'm planning to upgrade mine. I'll share a photo. Got one you like?",
+      "raw_text": "Next month, I'm planning to upgrade mine. I'll share a photo. Got one you like?",
+      "speaker": "Alex",
+      "clean_text": "I'm upgrading mine next month. I'll post a pic. Do you have a favorite?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "I've always admired the simplicity of Orion telescopes. What's your current setup like?",
+      "raw_text": "I've always admired the simplicity of Orion telescopes. What's your current setup like?",
+      "speaker": "Lisa",
+      "clean_text": "I really like how simple Orion telescopes are. What gear do you have right now?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "I've got a beginner Celestron. And I took a photo of Max there while I stargazed! [shares a photo of Max lying on grass at the stargazing spot] How about you? Any pet companions?",
+      "raw_text": "I've got a beginner Celestron. And I took a photo of Max there while I stargazed! [shares a photo of Max lying on grass at the stargazing spot] How about you? Any pet companions?",
+      "speaker": "Alex",
+      "clean_text": "I have a basic Celestron telescope. Snapped a pic of Max while stargazing! Do you have any pets?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "That's awesome, Alex! Max must love stargazing with you. I have a dog named Bella who I adore too. Dogs are such great companions, aren't they? Speaking of which, have you taken Max on any road trips lately?",
+      "raw_text": "That's awesome, Alex! Max must love stargazing with you. I have a dog named Bella who I adore too. Dogs are such great companions, aren't they? Speaking of which, have you taken Max on any road trips lately?",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex, that's cool! Max must have a blast stargazing with you. I've got a dog named Bella—love her to bits. Dogs are the best, right? Oh, have you taken Max on any road trips recently?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Actually, no road trips recently, but we explored that stargazing spot I found. Max loved it! Road trips sound fun. ",
+      "raw_text": "Actually, no road trips recently, but we explored that stargazing spot I found. Max loved it! Road trips sound fun. ",
+      "speaker": "Alex",
+      "clean_text": "Haven't done any road trips lately, but we checked out that stargazing spot I found. Max thought it was awesome! Road trips do sound fun.",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Bella loves car rides! Last weekend, we went to Galveston Beach. Do you know any dog-friendly routes nearby?",
+      "raw_text": "Bella loves car rides! Last weekend, we went to Galveston Beach. Do you know any dog-friendly routes nearby?",
+      "speaker": "Lisa",
+      "clean_text": "Bella loves car rides! Last weekend, we hit up Galveston Beach. Know any dog-friendly routes around here?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "I've heard that Lake Travis has great routes and views! [shares a photo of Max happily sitting by the lake] Have you ever been there?",
+      "raw_text": "I've heard that Lake Travis has great routes and views! [shares a photo of Max happily sitting by the lake] Have you ever been there?",
+      "speaker": "Alex",
+      "clean_text": "Lake Travis sounds awesome! Have you checked it out?",
+      "dia_id": "D1:10"
+    },
+    {
+      "text": "I haven't been to Lake Travis yet, but it looks beautiful! I love spending time near the water. Did you capture this photo yourself during a visit?",
+      "raw_text": "I haven't been to Lake Travis yet, but it looks beautiful! I love spending time near the water. Did you capture this photo yourself during a visit?",
+      "speaker": "Lisa",
+      "clean_text": "Haven't made it to Lake Travis yet, but it looks awesome! I love chilling by the water. Did you take this pic when you went?",
+      "dia_id": "D1:11"
+    },
+    {
+      "text": "Yes, took it then. It's peaceful by the water. Max had so much fun! What's your favorite spot?",
+      "raw_text": "Yes, took it then. It's peaceful by the water. Max had so much fun! What's your favorite spot?",
+      "speaker": "Alex",
+      "clean_text": "Yeah, got it then. It's chill by the water. Max had a blast! What's your favorite place?",
+      "dia_id": "D1:12"
+    },
+    {
+      "text": "Galveston Beach is definitely my favorite place! Last Saturday, we enjoyed sunny vibes there. Do you visit often?",
+      "raw_text": "Galveston Beach is definitely my favorite place! Last Saturday, we enjoyed sunny vibes there. Do you visit often?",
+      "speaker": "Lisa",
+      "clean_text": "I love Galveston Beach! Had a great time there last Saturday. Do you go often?",
+      "dia_id": "D1:13"
+    },
+    {
+      "text": "I haven't been lately, but my mom and I plan trips. Enjoy homemade meals afterward![shares a photo of home-cooked meals with steak and vegetables] Do you cook too?",
+      "raw_text": "I haven't been lately, but my mom and I plan trips. Enjoy homemade meals afterward![shares a photo of home-cooked meals with steak and vegetables] Do you cook too?",
+      "speaker": "Alex",
+      "clean_text": "I haven't been lately, but my mom and I do plan trips. We enjoy homemade meals afterward! Do you cook too?",
+      "dia_id": "D1:14"
+    },
+    {
+      "text": "That looks delicious, Alex! I do cook, but I love walnut chocolate chip cookies the most. What's your favorite meal to cook or enjoy with your mom?",
+      "raw_text": "That looks delicious, Alex! I do cook, but I love walnut chocolate chip cookies the most. What's your favorite meal to cook or enjoy with your mom?",
+      "speaker": "Lisa",
+      "clean_text": "Yum, Alex! I cook, but walnut chocolate chip cookies are my fave. What's your go-to meal with your mom?",
+      "dia_id": "D1:15"
+    },
+    {
+      "text": "We love making spaghetti from scratch. I'll grab a shot next time. Chocolate chip cookies are classic! Have any recipe tips? [END]",
+      "raw_text": "We love making spaghetti from scratch. I'll grab a shot next time. Chocolate chip cookies are classic! Have any recipe tips? [END]",
+      "speaker": "Alex",
+      "clean_text": "We love making spaghetti from scratch. I'll grab a shot next time. Chocolate chip cookies are classic! Have any recipe tips? ",
+      "dia_id": "D1:16"
+    },
+    {
+      "text": "For yummy walnut chocolate chip cookies, I add extra vanilla and walnuts! Here's my recipe card!",
+      "raw_text": "For yummy walnut chocolate chip cookies, I add extra vanilla and walnuts! Here's my recipe card!",
+      "speaker": "Lisa",
+      "clean_text": "I make my walnut chocolate chip cookies extra yummy by adding more vanilla and walnuts. Here's my recipe!",
+      "dia_id": "D1:17"
+    },
+    {
+      "text": "Sounds delicious! I'll definitely try adding more vanilla and walnuts. Can't wait for my next bake session. What's your biggest baking success? [END]",
+      "raw_text": "Sounds delicious! I'll definitely try adding more vanilla and walnuts. Can't wait for my next bake session. What's your biggest baking success? [END]",
+      "speaker": "Alex",
+      "clean_text": "Sounds delicious! I'll definitely try adding more vanilla and walnuts. Can't wait for my next bake session. What's your biggest baking success? ",
+      "dia_id": "D1:18"
+    },
+    {
+      "text": "My biggest success was last year when I baked a three-layer cake for my friend's wedding! Ever attempted anything big?",
+      "raw_text": "My biggest success was last year when I baked a three-layer cake for my friend's wedding! Ever attempted anything big?",
+      "speaker": "Lisa",
+      "clean_text": "Last year I nailed it by baking a three-layer cake for my friend's wedding. Ever tried something big?",
+      "dia_id": "D1:19"
+    },
+    {
+      "text": "Wow, a three-layer wedding cake is quite something! I once tried a galaxy-themed cake for my astronomy-club event. [shares a photo of the galaxy-themed cake with blue and purple icing swirled together]",
+      "raw_text": "Wow, a three-layer wedding cake is quite something! I once tried a galaxy-themed cake for my astronomy-club event. [shares a photo of the galaxy-themed cake with blue and purple icing swirled together]",
+      "speaker": "Alex",
+      "clean_text": "Wow, a three-layer wedding cake is something else! I made a galaxy cake for my astronomy club event once.",
+      "dia_id": "D1:20"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Last Sunday, Bella got sick for the first time ever. I felt powerless seeing her uncomfortable. How's Max doing?",
+      "raw_text": "Last Sunday, Bella got sick for the first time ever. I felt powerless seeing her uncomfortable. How's Max doing?",
+      "speaker": "Lisa",
+      "clean_text": "Bella was sick for the first time last Sunday, and I felt pretty useless seeing her like that. How's Max?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "Max is doing well, thanks for asking. Sharing chocolate chip cookies cheered us up last Sunday. I've been bonding with classmates over homemade cookies, too. How's Bella feeling now?",
+      "raw_text": "Max is doing well, thanks for asking. Sharing chocolate chip cookies cheered us up last Sunday. I've been bonding with classmates over homemade cookies, too. How's Bella feeling now?",
+      "speaker": "Alex",
+      "clean_text": "Max is good, thanks! Sharing cookies was fun last Sunday. I've been hanging out with classmates over homemade cookies too. How's Bella doing?",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Bella recovered like a champ, thankfully! Making cookies will always be our highlight. How about a homemade cookie exchange soon?",
+      "raw_text": "Bella recovered like a champ, thankfully! Making cookies will always be our highlight. How about a homemade cookie exchange soon?",
+      "speaker": "Lisa",
+      "clean_text": "Bella bounced back great! Baking cookies is our favorite. Want to do a cookie swap soon?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I'd love a cookie swap! I recently baked chocolate chip cookies. Sharing them led me to meet another astronomy enthusiast.",
+      "raw_text": "I'd love a cookie swap! I recently baked chocolate chip cookies. Sharing them led me to meet another astronomy enthusiast.",
+      "speaker": "Alex",
+      "clean_text": "I'm all for a cookie swap! I just made some chocolate chip cookies and ended up meeting another space fan by sharing them.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "That sounds wonderful! I made walnut chocolate chip cookies for work last Thursday. Have you ever met other dog lovers while sharing cookies too?",
+      "raw_text": "That sounds wonderful! I made walnut chocolate chip cookies for work last Thursday. Have you ever met other dog lovers while sharing cookies too?",
+      "speaker": "Lisa",
+      "clean_text": "That's awesome! I baked some chocolate chip cookies with walnuts for work last Thursday. Ever met other dog fans while sharing cookies?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "University easily connects me with fellow dog lovers. You'd love meeting Max; he never passes up a cookie crumb!",
+      "raw_text": "University easily connects me with fellow dog lovers. You'd love meeting Max; he never passes up a cookie crumb!",
+      "speaker": "Alex",
+      "clean_text": "College helps me meet other dog fans. You'd like Max; he never says no to a cookie crumb!",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "I'm sure Max and Bella would hit it off! Did I ever show you a picture of Bella? [shares a photo of Bella playing with a toy on the living room carpet with an excited expression]",
+      "raw_text": "I'm sure Max and Bella would hit it off! Did I ever show you a picture of Bella? [shares a photo of Bella playing with a toy on the living room carpet with an excited expression]",
+      "speaker": "Lisa",
+      "clean_text": "I bet Max and Bella would get along great! Have I ever shown you a pic of Bella?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "That sounds wonderful, Lisa! I'd love to see Bella - dogs are such amazing companions. Have you had Bella for a long time?",
+      "raw_text": "That sounds wonderful, Lisa! I'd love to see Bella - dogs are such amazing companions. Have you had Bella for a long time?",
+      "speaker": "Alex",
+      "clean_text": "That's awesome, Lisa! I'd love to see Bella. Dogs are so cool! Have you had Bella for a while?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "I've had Bella since 2019; she feels like family. Dogs truly bring joy and companionship into our lives.",
+      "raw_text": "I've had Bella since 2019; she feels like family. Dogs truly bring joy and companionship into our lives.",
+      "speaker": "Lisa",
+      "clean_text": "I've had Bella since 2019, and she's like family. Dogs really add happiness and company to our lives.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Max is such a vital part of my life too; he's my fluffy best friend. Do dogs inspire your work or passions?",
+      "raw_text": "Max is such a vital part of my life too; he's my fluffy best friend. Do dogs inspire your work or passions?",
+      "speaker": "Alex",
+      "clean_text": "Max is a big part of my life too; he's my furry buddy. Do dogs inspire what you do or love?",
+      "dia_id": "D2:10"
+    },
+    {
+      "text": "Bella inspires me to enjoy the little moments more. Speaking of love, sharing my life struggles makes me vulnerable but strong.",
+      "raw_text": "Bella inspires me to enjoy the little moments more. Speaking of love, sharing my life struggles makes me vulnerable but strong.",
+      "speaker": "Lisa",
+      "clean_text": "Bella helps me appreciate the small stuff. Love is tricky, but talking about my struggles makes me tough.",
+      "dia_id": "D2:11"
+    },
+    {
+      "text": "Max helps me find comfort, especially during overwhelming moments. Do you have coping strategies when things get tough?",
+      "raw_text": "Max helps me find comfort, especially during overwhelming moments. Do you have coping strategies when things get tough?",
+      "speaker": "Alex",
+      "clean_text": "Max is great at helping me relax when things get crazy. How do you deal when stuff gets tough?",
+      "dia_id": "D2:12"
+    },
+    {
+      "text": "On tough days, I confide in Bella or bake to calm my mind. What helps you through challenging times?",
+      "raw_text": "On tough days, I confide in Bella or bake to calm my mind. What helps you through challenging times?",
+      "speaker": "Lisa",
+      "clean_text": "On tough days, I talk to Bella or bake to chill out. What helps you get through hard times?",
+      "dia_id": "D2:13"
+    },
+    {
+      "text": "Spending time with Max is my go-to. My mom's comfort or baking cookies helps too. Ever tried baking when tired?",
+      "raw_text": "Spending time with Max is my go-to. My mom's comfort or baking cookies helps too. Ever tried baking when tired?",
+      "speaker": "Alex",
+      "clean_text": "Hanging out with Max is my favorite. My mom's hugs or baking cookies works too. Ever tried baking when you're tired?",
+      "dia_id": "D2:14"
+    },
+    {
+      "text": "Baking always lifts my spirit, especially walnut chocolate chip cookies after a long week. What cookie cheers you up the most?",
+      "raw_text": "Baking always lifts my spirit, especially walnut chocolate chip cookies after a long week. What cookie cheers you up the most?",
+      "speaker": "Lisa",
+      "clean_text": "Baking always makes me feel good, especially walnut chocolate chip cookies after a long week. What's your favorite cookie?",
+      "dia_id": "D2:15"
+    },
+    {
+      "text": "Chocolate chip cookies—my go-to. Comforting after long study hours. Meeting another astronomy enthusiast through cookies was amazing! What's the most rewarding bake you've done?",
+      "raw_text": "Chocolate chip cookies—my go-to. Comforting after long study hours. Meeting another astronomy enthusiast through cookies was amazing! What's the most rewarding bake you've done?",
+      "speaker": "Alex",
+      "clean_text": "Chocolate chip cookies are my fave after a long study session. Met another space nerd over some cookies—so cool! What's the best thing you've baked?",
+      "dia_id": "D2:16"
+    },
+    {
+      "text": "The best thing I've baked is probably the three-layer wedding cake I mentioned before. Creating something so special satisfied me immensely. I found a photo of my first baking attempt inspired by my mom's occasional cookie experimentation years back. [shares a photo of a single-layer chocolate cake with sprinkles hampered with uneven frosting] Miss better frostings sometimes—how'd your galaxy cake go over in your club?",
+      "raw_text": "The best thing I've baked is probably the three-layer wedding cake I mentioned before. Creating something so special satisfied me immensely. I found a photo of my first baking attempt inspired by my mom's occasional cookie experimentation years back. [shares a photo of a single-layer chocolate cake with sprinkles hampered with uneven frosting] Miss better frostings sometimes—how'd your galaxy cake go over in your club?",
+      "speaker": "Lisa",
+      "clean_text": "The best thing I've baked is that wedding cake I told you about. Made me really happy to make something special. I found an old photo of my first try at baking, inspired by my mom's cookies. I miss making great frostings—how did your galaxy cake turn out at your club?",
+      "dia_id": "D2:17"
+    },
+    {
+      "text": "Wow, Lisa, that wedding cake sounds incredible! Crafting something special must've been rewarding. Tell me about its flavors—I adore baking with meaning. The galaxy cake was fun, attempting spiral galaxy designs made it exciting! Do you have a frosting favorite for such cakes?",
+      "raw_text": "Wow, Lisa, that wedding cake sounds incredible! Crafting something special must've been rewarding. Tell me about its flavors—I adore baking with meaning. The galaxy cake was fun, attempting spiral galaxy designs made it exciting! Do you have a frosting favorite for such cakes?",
+      "speaker": "Alex",
+      "clean_text": "Wow, Lisa, that wedding cake sounds awesome! Making something unique must've been cool. What flavors did you use? I love baking stuff that matters. The galaxy cake was fun, trying out spiral galaxy designs was a blast! Got a go-to frosting for those cakes?",
+      "dia_id": "D2:18"
+    },
+    {
+      "text": "The wedding cake had rich chocolate, classic vanilla, with raspberry filling. For frosting, buttercream is my go-to. Any interesting designs you've tried since the galaxy cake?",
+      "raw_text": "The wedding cake had rich chocolate, classic vanilla, with raspberry filling. For frosting, buttercream is my go-to. Any interesting designs you've tried since the galaxy cake?",
+      "speaker": "Lisa",
+      "clean_text": "The wedding cake had chocolate, vanilla, and raspberry filling. I love buttercream frosting. Tried any cool designs since the galaxy cake?",
+      "dia_id": "D2:19"
+    },
+    {
+      "text": "Considering we're still diving deep into our recent endeavors, when sharing cookies with classmates last Sunday, I met someone as space-crazed as us. Working on black holes for research makes me excited too. What's your latest discovery or hobby that sparked inspiration recently?",
+      "raw_text": "Considering we're still diving deep into our recent endeavors, when sharing cookies with classmates last Sunday, I met someone as space-crazed as us. Working on black holes for research makes me excited too. What's your latest discovery or hobby that sparked inspiration recently?",
+      "speaker": "Alex",
+      "clean_text": "We're still busy with our projects, but last Sunday, I found someone just as into space as we are while sharing cookies with classmates. Black hole research gets me excited too. What's something new or inspiring you've been into lately?",
+      "dia_id": "D2:20"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "I recently caught up with my mom, which brightened my endless study days. Do you have someone who lifts your spirits?",
+      "raw_text": "I recently caught up with my mom, which brightened my endless study days. Do you have someone who lifts your spirits?",
+      "speaker": "Alex",
+      "clean_text": "I just hung out with my mom, and it totally cheered me up from all the studying. Got anyone who cheers you up too?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "When I talk to Bella, it always lifts my spirits. Last Friday, I recently went through some tough days. Bella has been very loyal. I cuddled with her, daydreaming about my next potential trip. How does Max cheer you up?",
+      "raw_text": "When I talk to Bella, it always lifts my spirits. Last Friday, I recently went through some tough days. Bella has been very loyal. I cuddled with her, daydreaming about my next potential trip. How does Max cheer you up?",
+      "speaker": "Lisa",
+      "clean_text": "Talking to Bella always makes me feel better. I had a rough week last Friday. Bella's been super loyal. We cuddled while I daydreamed about my next trip. What does Max do to cheer you up?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Max snuggles with me when I'm overwhelmed. Meeting a new astronomy friend was uplifting—thinking about starting a club. What helps when you're stressed?",
+      "raw_text": "Max snuggles with me when I'm overwhelmed. Meeting a new astronomy friend was uplifting—thinking about starting a club. What helps when you're stressed?",
+      "speaker": "Alex",
+      "clean_text": "Max cuddles with me when I'm stressed. Meeting a new friend who likes astronomy was cool—thinking about starting a club. What do you do when you're stressed?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "When I'm stressed, I like to bake or just enjoy Bella's loyalty. Baking calms me. Got any new meal recipes?",
+      "raw_text": "When I'm stressed, I like to bake or just enjoy Bella's loyalty. Baking calms me. Got any new meal recipes?",
+      "speaker": "Lisa",
+      "clean_text": "When I'm stressed, I like to bake or just hang out with Bella. Baking chills me out. Got any new recipes?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "I've recently tried experimenting with galaxy-themed cookies. They combine cosmic inspiration and baking—I'll aim for the perfect swirl! Max approves!",
+      "raw_text": "I've recently tried experimenting with galaxy-themed cookies. They combine cosmic inspiration and baking—I'll aim for the perfect swirl! Max approves!",
+      "speaker": "Alex",
+      "clean_text": "I recently made galaxy cookies. They're a mix of space vibes and baking—trying to nail that swirl! Max likes them!",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "If pushing results aside, my moment with Bella last Friday brought comfort; baking kept stress at bay. Want recipe ideas?",
+      "raw_text": "If pushing results aside, my moment with Bella last Friday brought comfort; baking kept stress at bay. Want recipe ideas?",
+      "speaker": "Lisa",
+      "clean_text": "Last Friday with Bella was cozy, baking helped me chill. Need recipe ideas?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "I've been dreaming about starting an astronomy club. Your baking creates the right cozy vibe for meetings; any recipe ideas?",
+      "raw_text": "I've been dreaming about starting an astronomy club. Your baking creates the right cozy vibe for meetings; any recipe ideas?",
+      "speaker": "Alex",
+      "clean_text": "Thinking of starting an astronomy club. Your baking gives off a great cozy vibe for meetings; got any recipe ideas?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Resilience is key for me, but when easing work stress, my walnut chocolate chip cookies work wonders. Baking galore planned next week!",
+      "raw_text": "Resilience is key for me, but when easing work stress, my walnut chocolate chip cookies work wonders. Baking galore planned next week!",
+      "speaker": "Lisa",
+      "clean_text": "Cookies help me chill after work stress—I'm baking a ton next week!",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "I appreciate good baking vibes. I hope the club's coziness matches yours! Here's a space twist on something classic. [shares photo of galaxy-themed sugar cookie with vibrant blue swirls]",
+      "raw_text": "I appreciate good baking vibes. I hope the club's coziness matches yours! Here's a space twist on something classic. [shares photo of galaxy-themed sugar cookie with vibrant blue swirls]",
+      "speaker": "Alex",
+      "clean_text": "I love good baking vibes. Hope the club feels as cozy as you do! Here's a classic with a space twist.",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "The galaxy photo is incredible, Alex! Do stars often inspire your recipes? Maybe next week I'll try star-shaped cookies!",
+      "raw_text": "The galaxy photo is incredible, Alex! Do stars often inspire your recipes? Maybe next week I'll try star-shaped cookies!",
+      "speaker": "Lisa",
+      "clean_text": "That galaxy pic is amazing, Alex! Do stars kinda inspire your recipes? I might make star cookies next week!",
+      "dia_id": "D3:10"
+    },
+    {
+      "text": "Inspiration for sure! Stars add a little magic. I imagined starting a themed-baked goods menu for the club. Thoughts?",
+      "raw_text": "Inspiration for sure! Stars add a little magic. I imagined starting a themed-baked goods menu for the club. Thoughts?",
+      "speaker": "Alex",
+      "clean_text": "Definitely inspiring! Stars bring some magic. How about a star-themed dessert menu for the club? What do you think?",
+      "dia_id": "D3:11"
+    },
+    {
+      "text": "Sounds fantastic and uplifting! Last month, Bella's loyalty made me relax. Here's her cuddling in my favorite baking spot. ",
+      "raw_text": "Sounds fantastic and uplifting! Last month, Bella's loyalty made me relax. Here's her cuddling in my favorite baking spot. ",
+      "speaker": "Lisa",
+      "clean_text": "Love it! Last month, Bella’s loyalty helped me chill. Here’s her cuddling in my fave baking spot.",
+      "dia_id": "D3:12"
+    },
+    {
+      "text": "Last month, Max was my stargazing buddy too—here he is chillin' under the night sky. [shares a photo of Max laying on a blanket under the stars] Have you ever baked a Max-inspired cookie?",
+      "raw_text": "Last month, Max was my stargazing buddy too—here he is chillin' under the night sky. [shares a photo of Max laying on a blanket under the stars] Have you ever baked a Max-inspired cookie?",
+      "speaker": "Alex",
+      "clean_text": "Last month, Max and I were stargazing—here he is just relaxing. Ever made a cookie inspired by Max?",
+      "dia_id": "D3:13"
+    },
+    {
+      "text": "That sounds like a lovely night with Max! As for Max-inspired cookies, that could be a fun challenge. Maybe you could try a cookie that's as golden as his fur or as sweet as his personality. I’d love to hear more about your stargazing adventures!",
+      "raw_text": "That sounds like a lovely night with Max! As for Max-inspired cookies, that could be a fun challenge. Maybe you could try a cookie that's as golden as his fur or as sweet as his personality. I’d love to hear more about your stargazing adventures!",
+      "speaker": "Lisa",
+      "clean_text": "Sounds like a great night with Max! Making cookies inspired by him could be fun. Maybe something as golden as his fur or as sweet as he is. I'd love to hear more about your stargazing!",
+      "dia_id": "D3:14"
+    },
+    {
+      "text": "Last week's stargazing was wonderful! I watched Mesarthim and schemed club plans. Max's fur's sweet inspiration—thinking cookie designs. Have ideas?",
+      "raw_text": "Last week's stargazing was wonderful! I watched Mesarthim and schemed club plans. Max's fur's sweet inspiration—thinking cookie designs. Have ideas?",
+      "speaker": "Alex",
+      "clean_text": "Stargazing last week was awesome! I saw Mesarthim and thought about club stuff. Max's fur got me thinking about cookie designs. Got any ideas?",
+      "dia_id": "D3:15"
+    },
+    {
+      "text": "Since Bella's fur is so unique, I've considered try swirled or comb-patterned designs! I'll send a photo after I bake them. What do you think about naming star-themed cookies after constellations?",
+      "raw_text": "Since Bella's fur is so unique, I've considered try swirled or comb-patterned designs! I'll send a photo after I bake them. What do you think about naming star-themed cookies after constellations?",
+      "speaker": "Lisa",
+      "clean_text": "Bella's fur is cool, so I might try some swirled or comb-pattern designs. I'll send a pic after baking. What do you think about naming star cookies after constellations?",
+      "dia_id": "D3:16"
+    },
+    {
+      "text": "I'd love star-bright names like Orion's Delight or Hydra's Whisper—perfect for astronomy vibes! Interested in planning a tea party for bake sharing?",
+      "raw_text": "I'd love star-bright names like Orion's Delight or Hydra's Whisper—perfect for astronomy vibes! Interested in planning a tea party for bake sharing?",
+      "speaker": "Alex",
+      "clean_text": "I dig names like Orion's Delight or Hydra's Whisper—great for astronomy feels! Want to plan a tea party to swap baked goods?",
+      "dia_id": "D3:17"
+    },
+    {
+      "text": "Sure, I'd be thrilled to do a tea party. How about next month? It's a cozy way to share our creations. [shares a photo of my walnut chocolate chip cookies on a light blue ceramic plate]",
+      "raw_text": "Sure, I'd be thrilled to do a tea party. How about next month? It's a cozy way to share our creations. [shares a photo of my walnut chocolate chip cookies on a light blue ceramic plate]",
+      "speaker": "Lisa",
+      "clean_text": "Sure, I'd love to do a tea party. How about next month? It’s a chill way to share our stuff.",
+      "dia_id": "D3:18"
+    },
+    {
+      "text": "That sounds like a great idea, Lisa! I'm looking forward to it. By the way, that walnut shell photo is unique—what's the story behind it?",
+      "raw_text": "That sounds like a great idea, Lisa! I'm looking forward to it. By the way, that walnut shell photo is unique—what's the story behind it?",
+      "speaker": "Alex",
+      "clean_text": "Sounds awesome, Lisa! Can't wait for it. Hey, what's up with that walnut shell pic?",
+      "dia_id": "D3:19"
+    },
+    {
+      "text": "Last Friday while cooking, I found this walnut piece reminding me of my cake attempts—Bella loves lounging nearby. Do you have baking companions?",
+      "raw_text": "Last Friday while cooking, I found this walnut piece reminding me of my cake attempts—Bella loves lounging nearby. Do you have baking companions?",
+      "speaker": "Lisa",
+      "clean_text": "Last Friday, I found a walnut while cooking and thought about my cake tries—Bella loves hanging out nearby. Do you have a baking buddy?",
+      "dia_id": "D3:20"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Alex, I discovered walnut chocolate chips shaped like tiny cookies! Reminded me of our astronomy-themed baking chat.",
+      "raw_text": "Hey Alex, I discovered walnut chocolate chips shaped like tiny cookies! Reminded me of our astronomy-themed baking chat.",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex, I found walnut chocolate chips that look like tiny cookies! Remember our baking chat about space stuff?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Remember our stargazing dreams? I joined a local astrophotography group on 30 January, and it's truly inspiring. Want to see a cool shot? [shares a photo of the night sky with a detailed constellation aspect emphasized].",
+      "raw_text": "Remember our stargazing dreams? I joined a local astrophotography group on 30 January, and it's truly inspiring. Want to see a cool shot? [shares a photo of the night sky with a detailed constellation aspect emphasized].",
+      "speaker": "Alex",
+      "clean_text": "Hey, remember our stargazing plans? I joined an astrophotography group recently, and it's awesome. Wanna check out a cool pic?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Wow, that's such a stunning photo! The stars look incredible. How did you manage to capture the plane in the shot? It must be exciting to be part of an astrophotography group! Speaking of stars, when I watched a documentary last Friday, it reignited my passion. Did your group plan any outings?",
+      "raw_text": "Wow, that's such a stunning photo! The stars look incredible. How did you manage to capture the plane in the shot? It must be exciting to be part of an astrophotography group! Speaking of stars, when I watched a documentary last Friday, it reignited my passion. Did your group plan any outings?",
+      "speaker": "Lisa",
+      "clean_text": "Wow, awesome photo! The stars look cool. How'd you get the plane in it? Must be fun doing astrophotography! I watched a star doc last Friday and loved it. You guys going on any trips?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Next month, we plan a trip to capture the starry night over a stunning canyon. Imagining our tasty cookie names there!",
+      "raw_text": "Next month, we plan a trip to capture the starry night over a stunning canyon. Imagining our tasty cookie names there!",
+      "speaker": "Alex",
+      "clean_text": "Next month, we're going on a trip to snap pics of the starry night over a cool canyon. Can't wait to think of cookie names there!",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "How exciting! That’s perfect for coming up with starry cookie inspirations. Can I bake trays for your group? [shares a photo of freshly baked walnut chocolate chip cookies on a kitchen counter adorned with white star-shaped sprinkles]",
+      "raw_text": "How exciting! That’s perfect for coming up with starry cookie inspirations. Can I bake trays for your group? [shares a photo of freshly baked walnut chocolate chip cookies on a kitchen counter adorned with white star-shaped sprinkles]",
+      "speaker": "Lisa",
+      "clean_text": "Awesome! That's great for thinking up cookie ideas. Want me to bake some for your group?",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "That sounds amazing, Lisa! I bet my study group would love them. Are these the walnut chocolate chip cookies you mentioned before? Also, that photo is cute—did you get creative in the kitchen? 😊",
+      "raw_text": "That sounds amazing, Lisa! I bet my study group would love them. Are these the walnut chocolate chip cookies you mentioned before? Also, that photo is cute—did you get creative in the kitchen? 😊",
+      "speaker": "Alex",
+      "clean_text": "Wow, Lisa! My study group would be all over those. Are those the walnut chocolate chip cookies you told me about? And that pic is super cute—did you have fun baking? 😊",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "I just started brainstorming new cookie designs with soft walnut shells. Baking is my peaceful retreat. Got favorite recipes in mind?",
+      "raw_text": "I just started brainstorming new cookie designs with soft walnut shells. Baking is my peaceful retreat. Got favorite recipes in mind?",
+      "speaker": "Lisa",
+      "clean_text": "Just started coming up with new cookie ideas using soft walnut shells. Baking's my chill time. Got any favorite recipes?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "I love experimenting with galaxy-themed cookies, like my Milky Way cookies with oreo crumbs sprinkled as stars. Max enjoys those too! 😊",
+      "raw_text": "I love experimenting with galaxy-themed cookies, like my Milky Way cookies with oreo crumbs sprinkled as stars. Max enjoys those too! 😊",
+      "speaker": "Alex",
+      "clean_text": "I love making galaxy-themed cookies, like my Milky Way ones with Oreo crumbs as stars. Max likes them too! 😊",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "That's a creative recipe! Max must be delighted with those. Baking brings so much joy, doesn't it? 😊 Any new pet antics recently?",
+      "raw_text": "That's a creative recipe! Max must be delighted with those. Baking brings so much joy, doesn't it? 😊 Any new pet antics recently?",
+      "speaker": "Lisa",
+      "clean_text": "Cool recipe! Bet Max loves it. Baking's such a blast, right? 😊 Got any funny pet moments lately?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Max recently ripped up my lunar phases poster. He was guilty but so cuddly, couldn't stay mad. Any Bella antics?",
+      "raw_text": "Max recently ripped up my lunar phases poster. He was guilty but so cuddly, couldn't stay mad. Any Bella antics?",
+      "speaker": "Alex",
+      "clean_text": "Max tore my moon poster, but he looked so cute I couldn't be mad. What’s Bella been up to?",
+      "dia_id": "D4:10"
+    },
+    {
+      "text": "Bella's my stargazing buddy; her gaze is so calming. Yesterday we binge-watched cookie shows together!",
+      "raw_text": "Bella's my stargazing buddy; her gaze is so calming. Yesterday we binge-watched cookie shows together!",
+      "speaker": "Lisa",
+      "clean_text": "Bella's my stargazing pal; watching her is super chill. Yesterday we binged cookie shows together!",
+      "dia_id": "D4:11"
+    },
+    {
+      "text": "I ordered my first Orion telescope last Friday, inspired by our balcony chats! Excited to explore with Bella soon! What do you say?[shares a photo of a beautiful sunset from his balcony with his Orion telescope set up]",
+      "raw_text": "I ordered my first Orion telescope last Friday, inspired by our balcony chats! Excited to explore with Bella soon! What do you say?[shares a photo of a beautiful sunset from his balcony with his Orion telescope set up]",
+      "speaker": "Alex",
+      "clean_text": "I got my first Orion telescope last Friday after our balcony talks. Can't wait to check out the stars with Bella! What do you think?",
+      "dia_id": "D4:12"
+    },
+    {
+      "text": "That's awesome, Alex! I'm sure Bella will love joining you on your stargazing adventures with Max. That sunset photo is beautiful; have you been exploring new places lately or is that from a recent trip?",
+      "raw_text": "That's awesome, Alex! I'm sure Bella will love joining you on your stargazing adventures with Max. That sunset photo is beautiful; have you been exploring new places lately or is that from a recent trip?",
+      "speaker": "Lisa",
+      "clean_text": "That's great, Alex! Bella will love stargazing with you and Max. That sunset pic is awesome; have you been checking out new spots or was that from a recent getaway?",
+      "dia_id": "D4:13"
+    },
+    {
+      "text": "I snapped that at our new stargazing spot. Max enjoyed the waves! Finding solace in such moments is motivating. 😊 You planned anything special with Bella soon?",
+      "raw_text": "I snapped that at our new stargazing spot. Max enjoyed the waves! Finding solace in such moments is motivating. 😊 You planned anything special with Bella soon?",
+      "speaker": "Alex",
+      "clean_text": "I took that pic at our new stargazing spot. Max loved the waves! Those moments are just the best. 😊 Got any plans with Bella soon?",
+      "dia_id": "D4:14"
+    },
+    {
+      "text": "I'm planning a cozy tea party with friends next month, and Bella's super excited to meet everyone. 😊 Want to join us?",
+      "raw_text": "I'm planning a cozy tea party with friends next month, and Bella's super excited to meet everyone. 😊 Want to join us?",
+      "speaker": "Lisa",
+      "clean_text": "I'm having a chill tea party with friends next month, and Bella can't wait to meet everyone. 😊 Wanna come?",
+      "dia_id": "D4:15"
+    },
+    {
+      "text": "That sounds fantastic, tea parties are awesome! I'd love to join and bring some astronomy cookie creations. Do you have a favorite tea?",
+      "raw_text": "That sounds fantastic, tea parties are awesome! I'd love to join and bring some astronomy cookie creations. Do you have a favorite tea?",
+      "speaker": "Alex",
+      "clean_text": "Tea parties rock! I'd love to come and bring some cool space cookies. What's your favorite tea?",
+      "dia_id": "D4:16"
+    },
+    {
+      "text": "My favorite's chamomile; its calming flowery aroma matches those chill hangouts. Have you tried mixing teas lately?",
+      "raw_text": "My favorite's chamomile; its calming flowery aroma matches those chill hangouts. Have you tried mixing teas lately?",
+      "speaker": "Lisa",
+      "clean_text": "I love chamomile; its chill vibe fits relaxed hangouts. Have you been mixing teas lately?",
+      "dia_id": "D4:17"
+    },
+    {
+      "text": "Yeah, mix hibiscus and green tea—a soothing blend my mom loves! I recently learned it. Plan family tea soon? 😊",
+      "raw_text": "Yeah, mix hibiscus and green tea—a soothing blend my mom loves! I recently learned it. Plan family tea soon? 😊",
+      "speaker": "Alex",
+      "clean_text": "Yeah, try mixing hibiscus and green tea—my mom loves it! Just learned how. Family tea soon? 😊",
+      "dia_id": "D4:18"
+    },
+    {
+      "text": "Busy lately with Bella and work events, so family tea feels overdue. Mind sharing how you mix them? Charts help! 😊",
+      "raw_text": "Busy lately with Bella and work events, so family tea feels overdue. Mind sharing how you mix them? Charts help! 😊",
+      "speaker": "Lisa",
+      "clean_text": "I've been busy with Bella and work stuff, so I'm overdue for a family tea. Can you tell me how you mix them? Charts would be awesome! 😊",
+      "dia_id": "D4:19"
+    },
+    {
+      "text": "I'd love to help! Just steep hibiscus and green tea separately, then mix equal parts for a floral boost. Enjoy! 😊",
+      "raw_text": "I'd love to help! Just steep hibiscus and green tea separately, then mix equal parts for a floral boost. Enjoy! 😊",
+      "speaker": "Alex",
+      "clean_text": "Sure thing! Just steep hibiscus and green tea separately, then mix 'em together for a floral kick. Enjoy! 😊",
+      "dia_id": "D4:20"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "When I was ten, my mom taught me accounting basics, despite her struggles. That was foundational and meant a lot.",
+      "raw_text": "When I was ten, my mom taught me accounting basics, despite her struggles. That was foundational and meant a lot.",
+      "speaker": "Lisa",
+      "clean_text": "When I was ten, my mom showed me the basics of accounting even though it was tough for her, and that meant a lot to me.",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Wow, that sounds meaningful, Lisa. Last Friday, I attended our city’s dog event with Max. It was inspiring meeting fellow dog lovers and sharing our experiences. I organized a small stargazing gathering with my new astronomy friend and classmates soon after that event. It's exhilarating to be connected with kindred spirits and set plans for a possible astronomy club at our university. I see so much potential for shared learning in this! Have you found any inspiration from your latest baking adventures?",
+      "raw_text": "Wow, that sounds meaningful, Lisa. Last Friday, I attended our city’s dog event with Max. It was inspiring meeting fellow dog lovers and sharing our experiences. I organized a small stargazing gathering with my new astronomy friend and classmates soon after that event. It's exhilarating to be connected with kindred spirits and set plans for a possible astronomy club at our university. I see so much potential for shared learning in this! Have you found any inspiration from your latest baking adventures?",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa, that sounds awesome! Last Friday, I went to a dog event with Max. Loved meeting other dog lovers and sharing stories. Then I set up a stargazing hangout with some astronomy pals. It’s great to meet people who share my interests, and we might start an astronomy club at school. Have you gotten any cool ideas from your recent baking?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "I've been inspired by our astrology theme too. Last weekend, I made constellation-shaped walnut chocolate cookies. Bella couldn't stop sniffing them!",
+      "raw_text": "I've been inspired by our astrology theme too. Last weekend, I made constellation-shaped walnut chocolate cookies. Bella couldn't stop sniffing them!",
+      "speaker": "Lisa",
+      "clean_text": "I got inspired by our astrology theme and made star-shaped walnut chocolate cookies last weekend. Bella couldn't stop sniffing them!",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Max is always after my cookies! Last Friday, our dog event was heartwarming, seeing so many dog fans. I love creating more astronomy-themed treats and gathering people is inspiring. Bella seems eager to try those star cookies! Do you have any photos from baking last weekend?",
+      "raw_text": "Max is always after my cookies! Last Friday, our dog event was heartwarming, seeing so many dog fans. I love creating more astronomy-themed treats and gathering people is inspiring. Bella seems eager to try those star cookies! Do you have any photos from baking last weekend?",
+      "speaker": "Alex",
+      "clean_text": "Max can't stop going for my cookies! Loved the dog event last Friday, it was awesome seeing so many dog lovers. I'm all about making more space-themed snacks and bringing people together. Bella can't wait to taste the star cookies! Got any pics from your baking session last weekend?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "You know, I didn't take any photos during baking, but sharing recipes with Bella was soothing during last Monday's tough day.",
+      "raw_text": "You know, I didn't take any photos during baking, but sharing recipes with Bella was soothing during last Monday's tough day.",
+      "speaker": "Lisa",
+      "clean_text": "I didn't snap any pics while baking, but trading recipes with Bella helped on that rough Monday.",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "I totally get it; Monday was tough too. Organizing the little gathering on Friday with my classmates restored my energy. Because Max isn’t sharing food, here's a pic of his innocent, cookie-thief eyes! [shares a photo of Max staring intensely at a cookie, atop a study desk]. What's next on your agenda for our cozy tea party next month?",
+      "raw_text": "I totally get it; Monday was tough too. Organizing the little gathering on Friday with my classmates restored my energy. Because Max isn’t sharing food, here's a pic of his innocent, cookie-thief eyes! [shares a photo of Max staring intensely at a cookie, atop a study desk]. What's next on your agenda for our cozy tea party next month?",
+      "speaker": "Alex",
+      "clean_text": "I hear ya, Monday was rough! The little hangout with my classmates on Friday cheered me up. Max isn't sharing food, so here's a pic of his sneaky, cookie-thief face! What should we plan for our chill tea party next month?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Haha, Max sounds like quite the character! That picture is adorable. For our tea party, maybe we could try baking some special cookies together, what do you think? How about adding some fun themes or games to make it extra memorable?",
+      "raw_text": "Haha, Max sounds like quite the character! That picture is adorable. For our tea party, maybe we could try baking some special cookies together, what do you think? How about adding some fun themes or games to make it extra memorable?",
+      "speaker": "Lisa",
+      "clean_text": "Max seems like a fun guy! That pic is super cute. For our tea party, maybe we can bake some cool cookies together? We could also throw in some themed games to make it extra fun!",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "For games, we could have a build-your-own-sky-map session! Bella would love your star cookies dazzled with fun sprinkles. Max is all in for dog-themed charades and companionship. How about adding a cozy tea blend too?",
+      "raw_text": "For games, we could have a build-your-own-sky-map session! Bella would love your star cookies dazzled with fun sprinkles. Max is all in for dog-themed charades and companionship. How about adding a cozy tea blend too?",
+      "speaker": "Alex",
+      "clean_text": "Let's have a make-your-own-sky-map activity for the games! Bella can't wait to try your star cookies with sprinkles, and Max is excited about dog-themed charades and hanging out. Why not throw in some chill tea as well?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "That sounds like a perfect plan, Alex! I'll prep some sprinkly sky cookies, and maybe try your Milky Way cookie recipe too.",
+      "raw_text": "That sounds like a perfect plan, Alex! I'll prep some sprinkly sky cookies, and maybe try your Milky Way cookie recipe too.",
+      "speaker": "Lisa",
+      "clean_text": "Sounds good, Alex! I'll make some sky cookies and maybe try your Milky Way recipe too.",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "That's fantastic, Lisa! My Milky Way cookies with Oreo crumbs are a hit. I can't wait to share them! Do you still enjoy galaxy documentaries as much as baking?",
+      "raw_text": "That's fantastic, Lisa! My Milky Way cookies with Oreo crumbs are a hit. I can't wait to share them! Do you still enjoy galaxy documentaries as much as baking?",
+      "speaker": "Alex",
+      "clean_text": "Awesome, Lisa! My Milky Way cookies with Oreo bits are a success. Can't wait to share! Do you still love galaxy docs as much as baking?",
+      "dia_id": "D5:10"
+    },
+    {
+      "text": "I do, Alex. They soothe me on rough days, like Mercury retrograde last Wednesday. Bella's cuddles truly help too.",
+      "raw_text": "I do, Alex. They soothe me on rough days, like Mercury retrograde last Wednesday. Bella's cuddles truly help too.",
+      "speaker": "Lisa",
+      "clean_text": "Yeah, Alex. They chill me out when things get crazy, like last Wednesday. Bella's cuddles help a lot too.",
+      "dia_id": "D5:11"
+    },
+    {
+      "text": "I totally get it. Watching galaxy docs keeps me grounded when I'm tense. Max's cuddles are my go-to comfort!",
+      "raw_text": "I totally get it. Watching galaxy docs keeps me grounded when I'm tense. Max's cuddles are my go-to comfort!",
+      "speaker": "Alex",
+      "clean_text": "I hear you. Galaxy docs chill me out when I'm stressed, and Max's cuddles always comfort me!",
+      "dia_id": "D5:12"
+    },
+    {
+      "text": "Hey Alex, I think it's wonderful how Max boosts you on tough days. Bella and I really enjoy comfort baking and space docs for solace, especially when life gets intense. So, how do you practice resilience during tough times?",
+      "raw_text": "Hey Alex, I think it's wonderful how Max boosts you on tough days. Bella and I really enjoy comfort baking and space docs for solace, especially when life gets intense. So, how do you practice resilience during tough times?",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex, it's cool how Max helps you out on rough days. Bella and I love baking and watching space stuff when things get crazy. How do you stay strong during tough times?",
+      "dia_id": "D5:13"
+    },
+    {
+      "text": "Late-night stargazing and chats with mom are my go-to. Her support keeps me steady every time. Max makes me smile!",
+      "raw_text": "Late-night stargazing and chats with mom are my go-to. Her support keeps me steady every time. Max makes me smile!",
+      "speaker": "Alex",
+      "clean_text": "I love late-night stargazing and talks with mom. She always supports me. Max makes me happy!",
+      "dia_id": "D5:14"
+    },
+    {
+      "text": "I really admire that, Alex. Mom moments are special even when I'm without one. Missing connection sometimes wears me down emotionally.",
+      "raw_text": "I really admire that, Alex. Mom moments are special even when I'm without one. Missing connection sometimes wears me down emotionally.",
+      "speaker": "Lisa",
+      "clean_text": "I love that, Alex. Mom moments are great, even if I don't have any. Sometimes it gets to me emotionally, missing that connection.",
+      "dia_id": "D5:15"
+    },
+    {
+      "text": "I'm really sorry, Lisa. That emotional connection means a lot and I understand. Have ever considered talking to someone else for perspective and support? I’m here whenever you need to chat too.",
+      "raw_text": "I'm really sorry, Lisa. That emotional connection means a lot and I understand. Have ever considered talking to someone else for perspective and support? I’m here whenever you need to chat too.",
+      "speaker": "Alex",
+      "clean_text": "Sorry, Lisa. I get it, that connection is important. Have you thought about chatting with someone else for advice? I'm here if you want to talk too.",
+      "dia_id": "D5:16"
+    },
+    {
+      "text": "Thanks, Alex. I find comfort sharing my thoughts with Bella, but open to chatting with you or a therapist, maybe.",
+      "raw_text": "Thanks, Alex. I find comfort sharing my thoughts with Bella, but open to chatting with you or a therapist, maybe.",
+      "speaker": "Lisa",
+      "clean_text": "Thanks, Alex. I feel good talking to Bella but I'm cool with talking to you or a therapist too.",
+      "dia_id": "D5:17"
+    },
+    {
+      "text": "Great idea, Lisa. Being a supportive friend matters, and therapy's helped family members. How are Bella's ear scritches helping recently?",
+      "raw_text": "Great idea, Lisa. Being a supportive friend matters, and therapy's helped family members. How are Bella's ear scritches helping recently?",
+      "speaker": "Alex",
+      "clean_text": "Great idea, Lisa! Being a good friend is important, and therapy's helped some family. How's Bella doing with those ear scratches lately?",
+      "dia_id": "D5:18"
+    },
+    {
+      "text": "Bella loves ear scratches more than ever! Her playful antics lift my spirits. She’s my little comic relief these days.",
+      "raw_text": "Bella loves ear scratches more than ever! Her playful antics lift my spirits. She’s my little comic relief these days.",
+      "speaker": "Lisa",
+      "clean_text": "Bella's really into ear scratches now! Her goofy moves always cheer me up. She's my little jokester lately.",
+      "dia_id": "D5:19"
+    },
+    {
+      "text": "[shares a photo of Max wearing a bandana with stars on it]. Meeting you at the dog event reminded me of how much joy these furry friends bring. Look at Max with his star swag; such a clown! What's Bella been up to lately?",
+      "raw_text": "[shares a photo of Max wearing a bandana with stars on it]. Meeting you at the dog event reminded me of how much joy these furry friends bring. Look at Max with his star swag; such a clown! What's Bella been up to lately?",
+      "speaker": "Alex",
+      "clean_text": "Seeing you at the dog event made me realize how much fun these pups are. Max was a total clown! What's Bella been up to?",
+      "dia_id": "D5:20"
+    }
+  ],
+  "session_6": [
+    {
+      "text": "Hey Lisa! Researching black holes led me to share findings at the science fair. Fast-paced but thrilling! How's Bella lately? [Shares photo of science fair presentation with charts depicting black hole data.]",
+      "raw_text": "Hey Lisa! Researching black holes led me to share findings at the science fair. Fast-paced but thrilling! How's Bella lately? [Shares photo of science fair presentation with charts depicting black hole data.]",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa! Studying black holes got me to the science fair. Crazy but fun! How's Bella doing?",
+      "dia_id": "D6:1"
+    },
+    {
+      "text": "Hey Alex! Bella's great, thanks for asking. Baked walnut chocolate chip cookies yesterday, enjoyed sharing them while watching a stargazing documentary. Can’t wait for our tea party, hope to bake them for you too! What's Max been up to lately?",
+      "raw_text": "Hey Alex! Bella's great, thanks for asking. Baked walnut chocolate chip cookies yesterday, enjoyed sharing them while watching a stargazing documentary. Can’t wait for our tea party, hope to bake them for you too! What's Max been up to lately?",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! Bella's good, thanks for asking. Made walnut chocolate chip cookies and watched a space doc yesterday. Excited for our tea party, wanna bake some for you! What's Max been up to?",
+      "dia_id": "D6:2"
+    },
+    {
+      "text": "Max has been relishing the chilly weather and loves snoozing near the heater recently. I bet he'd love some cookies too! Also, last Thursday, I held a virtual workshop on astrophotography techniques with the astronomy club. It was amazing to connect and share insights! Have you had any recent fun adventures with Bella?",
+      "raw_text": "Max has been relishing the chilly weather and loves snoozing near the heater recently. I bet he'd love some cookies too! Also, last Thursday, I held a virtual workshop on astrophotography techniques with the astronomy club. It was amazing to connect and share insights! Have you had any recent fun adventures with Bella?",
+      "speaker": "Alex",
+      "clean_text": "Max has been enjoying the cold weather and likes napping by the heater lately. I'm sure he'd enjoy some cookies too! Last Thursday, I did an online workshop on astrophotography with the astronomy club. It was great to chat and trade tips! Have you had any fun times with Bella recently?",
+      "dia_id": "D6:3"
+    },
+    {
+      "text": "Bella's quite playful lately! Last Friday, she curled up as I baked. Here's a pic of those cookies! ",
+      "raw_text": "Bella's quite playful lately! Last Friday, she curled up as I baked. Here's a pic of those cookies! ",
+      "speaker": "Lisa",
+      "clean_text": "Bella's been super playful lately! Last Friday, she cozied up while I was baking. Check out these cookie pics!",
+      "dia_id": "D6:4"
+    },
+    {
+      "text": "Oh, those cookies look amazing, Lisa! Max loves sitting close when I'm making cookies for the smell. I've actually been thinking of experimenting with some dog-friendly cookie recipes for him. Last Wednesday, I spent quality time teaching Max a few new tricks; he's getting good! What's Bella's favorite memory with you lately?",
+      "raw_text": "Oh, those cookies look amazing, Lisa! Max loves sitting close when I'm making cookies for the smell. I've actually been thinking of experimenting with some dog-friendly cookie recipes for him. Last Wednesday, I spent quality time teaching Max a few new tricks; he's getting good! What's Bella's favorite memory with you lately?",
+      "speaker": "Alex",
+      "clean_text": "Wow, those cookies look awesome, Lisa! Max loves hanging out for the smell when I'm baking. I'm thinking of trying out some dog-friendly cookies for him. Spent last Wednesday showing Max new tricks; he's getting better! What's Bella's best recent memory with you?",
+      "dia_id": "D6:5"
+    },
+    {
+      "text": "Bella's best memory? Last Wednesday, she belly-flopped onto a fresh batch of cookies and drooled over them.",
+      "raw_text": "Bella's best memory? Last Wednesday, she belly-flopped onto a fresh batch of cookies and drooled over them.",
+      "speaker": "Lisa",
+      "clean_text": "Bella's best memory? Last Wednesday, she landed on some fresh cookies and drooled all over them.",
+      "dia_id": "D6:6"
+    },
+    {
+      "text": "Poor Bella! Funny though - she reminds me of Max when he snatched freshly made cookies last week. How's my Michel the tea party prep going?",
+      "raw_text": "Poor Bella! Funny though - she reminds me of Max when he snatched freshly made cookies last week. How's my Michel the tea party prep going?",
+      "speaker": "Alex",
+      "clean_text": "Poor Bella! Haha, she totally reminds me of Max when he grabbed those cookies last week. How's Michel's tea party prep going?",
+      "dia_id": "D6:7"
+    },
+    {
+      "text": "The tea party's looking fun! I've been planning the cookie decorations with celestial themes since I baked last. [Shares a photo of constellation-themed cookie decorations]",
+      "raw_text": "The tea party's looking fun! I've been planning the cookie decorations with celestial themes since I baked last. [Shares a photo of constellation-themed cookie decorations]",
+      "speaker": "Lisa",
+      "clean_text": "The tea party looks fun! I've been planning starry cookie decorations since I last baked.",
+      "dia_id": "D6:8"
+    },
+    {
+      "text": "Starry cookie decorations sound amazing, Lisa! I bet they'd be a hit at the tea party. By the way, your cake looks stunning with the black and gold design. Did you make it yourself? Would love to know if there's a specific occasion behind it!",
+      "raw_text": "Starry cookie decorations sound amazing, Lisa! I bet they'd be a hit at the tea party. By the way, your cake looks stunning with the black and gold design. Did you make it yourself? Would love to know if there's a specific occasion behind it!",
+      "speaker": "Alex",
+      "clean_text": "The starry cookies sound awesome, Lisa! They'll be a big hit at the tea party. And your cake with the black and gold design looks fantastic! Did you make it? Is it for a special occasion?",
+      "dia_id": "D6:9"
+    },
+    {
+      "text": "Thank you, Alex! My friend turned 30 last Friday, so I made the cake. What hobbies has Max picked up recently?",
+      "raw_text": "Thank you, Alex! My friend turned 30 last Friday, so I made the cake. What hobbies has Max picked up recently?",
+      "speaker": "Lisa",
+      "clean_text": "Thanks, Alex! My buddy turned 30 last Friday, so I baked a cake. What new hobbies did Max find lately?",
+      "dia_id": "D6:10"
+    },
+    {
+      "text": "Max's been fetching astronomy magazines lately, like he's into it too! Remember his chase with Bella last time?[shares a photo of a magazine partially chewed with visible dog antics]",
+      "raw_text": "Max's been fetching astronomy magazines lately, like he's into it too! Remember his chase with Bella last time?[shares a photo of a magazine partially chewed with visible dog antics]",
+      "speaker": "Alex",
+      "clean_text": "Max has been grabbing astronomy magazines recently, seems like he's into it! Remember the time he ran after Bella?",
+      "dia_id": "D6:11"
+    },
+    {
+      "text": "Haha, that's so cute! Maybe Max is trying to learn more about the stars to impress his owner. And oh, I do remember that day; it was hilarious watching them play together! How have Max and you been doing lately?",
+      "raw_text": "Haha, that's so cute! Maybe Max is trying to learn more about the stars to impress his owner. And oh, I do remember that day; it was hilarious watching them play together! How have Max and you been doing lately?",
+      "speaker": "Lisa",
+      "clean_text": "Haha, that's adorable! Maybe Max is just trying to impress you with his star knowledge. And yeah, I totally remember that day—it was so funny seeing them play! How are you and Max doing these days?",
+      "dia_id": "D6:12"
+    },
+    {
+      "text": "We're both good, thanks! Spent time refining my black hole research recently; saw Max eyeing chocolate chip cookies—naughty boy! How about you?",
+      "raw_text": "We're both good, thanks! Spent time refining my black hole research recently; saw Max eyeing chocolate chip cookies—naughty boy! How about you?",
+      "speaker": "Alex",
+      "clean_text": "We're good! I've been working on black hole stuff, and I caught Max sneaking cookies. How are you?",
+      "dia_id": "D6:13"
+    },
+    {
+      "text": "I'm great, Alex! Last month, Bella's mischief turned a gloomy day into laughter. Any astronomy club feats planned soon?",
+      "raw_text": "I'm great, Alex! Last month, Bella's mischief turned a gloomy day into laughter. Any astronomy club feats planned soon?",
+      "speaker": "Lisa",
+      "clean_text": "I'm good, Alex! Last month, Bella's pranks turned a sad day into fun. Got any cool astronomy club stuff coming up?",
+      "dia_id": "D6:14"
+    },
+    {
+      "text": "Next Thursday is my next astronomy webinar. I joke that Max wants to be a star expert![shares photo of Max near the telescope]",
+      "raw_text": "Next Thursday is my next astronomy webinar. I joke that Max wants to be a star expert![shares photo of Max near the telescope]",
+      "speaker": "Alex",
+      "clean_text": "I've got an astronomy webinar next Thursday. I always joke that Max wants to be a star expert!",
+      "dia_id": "D6:15"
+    },
+    {
+      "text": "That's awesome, Alex! Max must be the best stargazing buddy. What topic will the webinar cover?",
+      "raw_text": "That's awesome, Alex! Max must be the best stargazing buddy. What topic will the webinar cover?",
+      "speaker": "Lisa",
+      "clean_text": "That's awesome, Alex! Max must be the best for stargazing. What's the webinar about?",
+      "dia_id": "D6:16"
+    },
+    {
+      "text": "On black hole mysteries! I'm nervous but it excites me! In fact, it's part of my venture on this project since last January.[shares a photo of a black hole illustration from an astronomy textbook]",
+      "raw_text": "On black hole mysteries! I'm nervous but it excites me! In fact, it's part of my venture on this project since last January.[shares a photo of a black hole illustration from an astronomy textbook]",
+      "speaker": "Alex",
+      "clean_text": "Black holes are wild! I'm kinda nervous but super excited. I've been working on this project since January.",
+      "dia_id": "D6:17"
+    },
+    {
+      "text": "How exciting, Alex! It's amazing how much mystery surrounds black holes. What's your project about? ",
+      "raw_text": "How exciting, Alex! It's amazing how much mystery surrounds black holes. What's your project about? ",
+      "speaker": "Lisa",
+      "clean_text": "Wow, that's cool, Alex! Black holes are super mysterious. What's your project about?",
+      "dia_id": "D6:18"
+    },
+    {
+      "text": "Since January, I've studied black holes' effects on surrounding stars. It's mind-blowing! What space stuff catches your interest lately?",
+      "raw_text": "Since January, I've studied black holes' effects on surrounding stars. It's mind-blowing! What space stuff catches your interest lately?",
+      "speaker": "Alex",
+      "clean_text": "I've been checking out how black holes mess with nearby stars since January. It's crazy cool! What space stuff are you into these days?",
+      "dia_id": "D6:19"
+    },
+    {
+      "text": "I've been hooked on galaxy documentaries, especially last Wednesday. They really inspire my cookie creations! ",
+      "raw_text": "I've been hooked on galaxy documentaries, especially last Wednesday. They really inspire my cookie creations! ",
+      "speaker": "Lisa",
+      "clean_text": "I've been really into galaxy documentaries lately, especially last Wednesday. They totally inspire my cookie creations!",
+      "dia_id": "D6:20"
+    }
+  ],
+  "session_7": [
+    {
+      "text": "I created Bella's astrological collar last Friday! It's Capricorn-themed, reflecting my organized, loyal nature. What inspiration struck lately?",
+      "raw_text": "I created Bella's astrological collar last Friday! It's Capricorn-themed, reflecting my organized, loyal nature. What inspiration struck lately?",
+      "speaker": "Lisa",
+      "clean_text": "I made Bella a Capricorn collar last Friday 'cause I'm all about being organized and loyal. Any fun ideas hit you lately?",
+      "dia_id": "D7:1"
+    },
+    {
+      "text": "Last weekend, Max and I participated in a dog event, which inspired me to volunteer at an animal shelter. It's been rewarding! How's Bella been lately?",
+      "raw_text": "Last weekend, Max and I participated in a dog event, which inspired me to volunteer at an animal shelter. It's been rewarding! How's Bella been lately?",
+      "speaker": "Alex",
+      "clean_text": "Max and I went to a dog event last weekend, and now I'm volunteering at an animal shelter. It's been awesome! How's Bella doing?",
+      "dia_id": "D7:2"
+    },
+    {
+      "text": "I'm so proud of Bella, she's better! She's been playful again since Monday. We made cute constellation treats together recently!",
+      "raw_text": "I'm so proud of Bella, she's better! She's been playful again since Monday. We made cute constellation treats together recently!",
+      "speaker": "Lisa",
+      "clean_text": "I'm super proud of Bella, she's doing great! She's been playful since Monday, and we made some adorable constellation treats together recently!",
+      "dia_id": "D7:3"
+    },
+    {
+      "text": "\"Bella sounds delightful! Inspired by the dog event and my volunteering, I'm creating a pet-friendly apartment forum. Thoughts? 🐶 [shares a photo of Max planning, nestled among paperwork and astronomy journals.]\"",
+      "raw_text": "\"Bella sounds delightful! Inspired by the dog event and my volunteering, I'm creating a pet-friendly apartment forum. Thoughts? 🐶 [shares a photo of Max planning, nestled among paperwork and astronomy journals.]\"",
+      "speaker": "Alex",
+      "clean_text": "Bella sounds awesome! After volunteering at the dog event, I'm thinking of starting a pet-friendly apartment group. What do you think? 🐶",
+      "dia_id": "D7:4"
+    },
+    {
+      "text": "Bella totally inspired me to join a dog event a few months ago. Pet-friendly spaces matter so much to me. What changes would you advocate for starting this group? 😊",
+      "raw_text": "Bella totally inspired me to join a dog event a few months ago. Pet-friendly spaces matter so much to me. What changes would you advocate for starting this group? 😊",
+      "speaker": "Lisa",
+      "clean_text": "Bella got me to join a dog event a while back. I really care about pet-friendly places. What changes would you want to make with this group? 😊",
+      "dia_id": "D7:5"
+    },
+    {
+      "text": "We'd raise awareness for landlords, highlight pet regulations, and organize dog meet-ups. I'm excited to see communities connect! Do you have any ideas? 🐾",
+      "raw_text": "We'd raise awareness for landlords, highlight pet regulations, and organize dog meet-ups. I'm excited to see communities connect! Do you have any ideas? 🐾",
+      "speaker": "Alex",
+      "clean_text": "We're raising awareness for landlords, sharing pet rules, and setting up dog meet-ups. Can't wait to see communities connect! Any ideas? 🐾",
+      "dia_id": "D7:6"
+    },
+    {
+      "text": "You could host virtual dog talent shows! Bella could show off her goofy moves. Do you discuss stargazing at those meet-ups? [shares a photo of Bella doing a playful dance in my kitchen]",
+      "raw_text": "You could host virtual dog talent shows! Bella could show off her goofy moves. Do you discuss stargazing at those meet-ups? [shares a photo of Bella doing a playful dance in my kitchen]",
+      "speaker": "Lisa",
+      "clean_text": "How about hosting a virtual dog talent show? Bella can showcase her silly tricks. Do you talk about stargazing at those hangouts?",
+      "dia_id": "D7:7"
+    },
+    {
+      "text": "I'd happily incorporate stargazing into the hangouts and talk about how the night sky inspired Max's name. How's Bella's Capricorn collar turning out?",
+      "raw_text": "I'd happily incorporate stargazing into the hangouts and talk about how the night sky inspired Max's name. How's Bella's Capricorn collar turning out?",
+      "speaker": "Alex",
+      "clean_text": "I'd totally add stargazing to our hangouts and chat about how the night sky led to Max's name. How's Bella's Capricorn collar coming along?",
+      "dia_id": "D7:8"
+    },
+    {
+      "text": "I love the idea, and it fits Bella's personality perfectly! Here's a photo of Bella showing off her constellation treat skills at our tea party! 🎉🌟 [shares a photo of Bella sitting at a table adorned with constellation-themed cookies, with a Capricorn collar around her neck]",
+      "raw_text": "I love the idea, and it fits Bella's personality perfectly! Here's a photo of Bella showing off her constellation treat skills at our tea party! 🎉🌟 [shares a photo of Bella sitting at a table adorned with constellation-themed cookies, with a Capricorn collar around her neck]",
+      "speaker": "Lisa",
+      "clean_text": "I totally love this idea; it’s so Bella! Check out this pic of her showing off her constellation treat skills at our tea party! 🎉🌟",
+      "dia_id": "D7:9"
+    },
+    {
+      "text": "Wow, Bella looks like she's having a great time! Those constellation treats are amazing—did you make them yourself? How do you decide on treat themes? 🌌",
+      "raw_text": "Wow, Bella looks like she's having a great time! Those constellation treats are amazing—did you make them yourself? How do you decide on treat themes? 🌌",
+      "speaker": "Alex",
+      "clean_text": "Wow, Bella looks like she's having a blast! Those star treats are awesome—did you make them? How'd you pick the theme? 🌟",
+      "dia_id": "D7:10"
+    },
+    {
+      "text": "Inspired by cosmos documentaries, I chose celestial themes; they soothe me and delight Bella. Next theme: Galactic Wishes! [shares a photo of a dog treat shaped like a shooting star]",
+      "raw_text": "Inspired by cosmos documentaries, I chose celestial themes; they soothe me and delight Bella. Next theme: Galactic Wishes! [shares a photo of a dog treat shaped like a shooting star]",
+      "speaker": "Lisa",
+      "clean_text": "Cosmos docs inspired me, so I picked space themes; they chill me out and Bella loves them. Up next: Galactic Wishes!",
+      "dia_id": "D7:11"
+    },
+    {
+      "text": "That's awesome, Lisa! Galactic Wishes sounds intriguing—do you have a favorite space theme you've come across so far? Also, Bella must be thrilled with those cosmic vibes!",
+      "raw_text": "That's awesome, Lisa! Galactic Wishes sounds intriguing—do you have a favorite space theme you've come across so far? Also, Bella must be thrilled with those cosmic vibes!",
+      "speaker": "Alex",
+      "clean_text": "That's great, Lisa! Galactic Wishes sounds cool—found any favorite space themes yet? And Bella must love those cosmic vibes!",
+      "dia_id": "D7:12"
+    },
+    {
+      "text": "Next month is all about meteor showers; Bella loves watching them with me! Any big cosmic dreams you've got coming up? ✨",
+      "raw_text": "Next month is all about meteor showers; Bella loves watching them with me! Any big cosmic dreams you've got coming up? ✨",
+      "speaker": "Lisa",
+      "clean_text": "Bella and I are super excited for next month’s meteor showers! Got any cool space stuff you're looking forward to? ✨",
+      "dia_id": "D7:13"
+    },
+    {
+      "text": "Next month's canyon trip with members of my astronomy club—excited to capture stunning night skies! Do you connect astronomy themes with other hobbies? 📷✨[shares an old photo of a canyon with star trails at night]",
+      "raw_text": "Next month's canyon trip with members of my astronomy club—excited to capture stunning night skies! Do you connect astronomy themes with other hobbies? 📷✨[shares an old photo of a canyon with star trails at night]",
+      "speaker": "Alex",
+      "clean_text": "Can't wait for next month's canyon trip with my astronomy club to snap awesome night sky pics! Do you mix astronomy with any other hobbies? 📷✨",
+      "dia_id": "D7:14"
+    },
+    {
+      "text": "That sounds amazing, Alex! Do you ever take Max on your stargazing adventures? 🌌🦮",
+      "raw_text": "That sounds amazing, Alex! Do you ever take Max on your stargazing adventures? 🌌🦮",
+      "speaker": "Lisa",
+      "clean_text": "Sounds awesome, Alex! Do you ever bring Max along when you go stargazing? 🌌🦮",
+      "dia_id": "D7:15"
+    },
+    {
+      "text": "I absolutely bring Max along; he loves lying beneath the stars by my side. Stargazing together relaxes us both. 🐾✨",
+      "raw_text": "I absolutely bring Max along; he loves lying beneath the stars by my side. Stargazing together relaxes us both. 🐾✨",
+      "speaker": "Alex",
+      "clean_text": "I always bring Max; he loves chilling under the stars with me. We both find it super relaxing. 🐾✨",
+      "dia_id": "D7:16"
+    },
+    {
+      "text": "Bella loves staring at stars too. Who knew dogs could enjoy celestial events so much? Planning any fun star pics with Max soon? 📸🌌",
+      "raw_text": "Bella loves staring at stars too. Who knew dogs could enjoy celestial events so much? Planning any fun star pics with Max soon? 📸🌌",
+      "speaker": "Lisa",
+      "clean_text": "Bella loves looking at stars too. Crazy how dogs dig space stuff, right? Got any cool star pics planned with Max? 📸🌌",
+      "dia_id": "D7:17"
+    },
+    {
+      "text": "I'm planning some candid shots with Max under the night sky at the club trip next month. Are you bringing Bella for more star-styled treats anytime soon? 🐶✨[shares a photo of Max sitting under a dark blue night sky filled with stars]",
+      "raw_text": "I'm planning some candid shots with Max under the night sky at the club trip next month. Are you bringing Bella for more star-styled treats anytime soon? 🐶✨[shares a photo of Max sitting under a dark blue night sky filled with stars]",
+      "speaker": "Alex",
+      "clean_text": "Planning to snap some pics with Max at the club star trip next month. Bringing Bella for more starry fun soon? 🌟🐶",
+      "dia_id": "D7:18"
+    },
+    {
+      "text": "Wow, that sounds amazing! I'd love to bring Bella along for a night under the stars. That photo looks intense—did you snap it yourself, or is it from an adventure trip? 🌌🐾[END]",
+      "raw_text": "Wow, that sounds amazing! I'd love to bring Bella along for a night under the stars. That photo looks intense—did you snap it yourself, or is it from an adventure trip? 🌌🐾[END]",
+      "speaker": "Lisa",
+      "clean_text": "Wow, that sounds amazing! I'd love to bring Bella along for a night under the stars. That photo looks intense—did you snap it yourself, or is it from an adventure trip? 🌌🐾",
+      "dia_id": "D7:19"
+    },
+    {
+      "text": "Yeah, I took that photo during a fun hiking trip before starting university. It was a thrilling adventure and memorable moment!",
+      "raw_text": "Yeah, I took that photo during a fun hiking trip before starting university. It was a thrilling adventure and memorable moment!",
+      "speaker": "Alex",
+      "clean_text": "I snapped that pic on a cool hiking trip before college. It was an awesome day!",
+      "dia_id": "D7:20"
+    }
+  ],
+  "session_8": [
+    {
+      "text": "I recently met amazing folks at a community accounting workshop and shared my walnut chocolate chip cookies with them. How's stargazing going?",
+      "raw_text": "I recently met amazing folks at a community accounting workshop and shared my walnut chocolate chip cookies with them. How's stargazing going?",
+      "speaker": "Lisa",
+      "clean_text": "I just met some cool people at an accounting workshop and shared my walnut chocolate chip cookies with them. How's stargazing going?",
+      "dia_id": "D8:1"
+    },
+    {
+      "text": "Stargazing's been magical with a new furry friend since adopting a second dog, collaborating more with Max. How’s Bella’s talents going?",
+      "raw_text": "Stargazing's been magical with a new furry friend since adopting a second dog, collaborating more with Max. How’s Bella’s talents going?",
+      "speaker": "Alex",
+      "clean_text": "Got a second dog, so stargazing with Max's been awesome. How's Bella doing with her skills?",
+      "dia_id": "D8:2"
+    },
+    {
+      "text": "Bella's doing great, thank you. She's still my loyal little companion. [shares a photo of Bella in a Capricorn-themed collar]. You mentioned a second dog; what’s their name?",
+      "raw_text": "Bella's doing great, thank you. She's still my loyal little companion. [shares a photo of Bella in a Capricorn-themed collar]. You mentioned a second dog; what’s their name?",
+      "speaker": "Lisa",
+      "clean_text": "Bella's good, thanks. She's still my little buddy. What's the other dog's name?",
+      "dia_id": "D8:3"
+    },
+    {
+      "text": "That's a cute pug! Bella must be good at keeping you company. How did you choose her name? My new one's named Charlie. He's a rescuer too from the shelter I volunteer at!",
+      "raw_text": "That's a cute pug! Bella must be good at keeping you company. How did you choose her name? My new one's named Charlie. He's a rescuer too from the shelter I volunteer at!",
+      "speaker": "Alex",
+      "clean_text": "Cute pug! Did Bella keep you company? How’d you pick her name? My new pup’s Charlie – I rescued him from the shelter where I volunteer!",
+      "dia_id": "D8:4"
+    },
+    {
+      "text": "Bella keeps me company daily; her cuddles helped me during tough times at work. Wanted a name that celebrates her happiness and loyalty. Last week, her energy lifted my spirits. Rescuing Charlie's fantastic! Which shelter inspired your rescue?",
+      "raw_text": "Bella keeps me company daily; her cuddles helped me during tough times at work. Wanted a name that celebrates her happiness and loyalty. Last week, her energy lifted my spirits. Rescuing Charlie's fantastic! Which shelter inspired your rescue?",
+      "speaker": "Lisa",
+      "clean_text": "Bella hangs out with me every day; her cuddles got me through rough work days. I needed a name that matched her joyful, loyal vibe. Last week, she really cheered me up. Adopting Charlie is awesome! Which shelter did you get your rescue from?",
+      "dia_id": "D8:5"
+    },
+    {
+      "text": "Adopted Charlie from the City Animal Shelter. Volunteering there inspired bringing him home with me. He's settling wonderfully!",
+      "raw_text": "Adopted Charlie from the City Animal Shelter. Volunteering there inspired bringing him home with me. He's settling wonderfully!",
+      "speaker": "Alex",
+      "clean_text": "Got Charlie from the animal shelter. Volunteering there made me want to bring him home. He's doing great!",
+      "dia_id": "D8:6"
+    },
+    {
+      "text": "Isn't it heartwarming how pets make life better? I'm grateful for Bella's constant love. Do Max and Charlie get along?",
+      "raw_text": "Isn't it heartwarming how pets make life better? I'm grateful for Bella's constant love. Do Max and Charlie get along?",
+      "speaker": "Lisa",
+      "clean_text": "Aren't pets just awesome? I'm so thankful for Bella's love. Do Max and Charlie get along?",
+      "dia_id": "D8:7"
+    },
+    {
+      "text": "They’re getting along splendidly! It’s heartwarming to see Max and Charlie playing together. How's Bella with new friends?",
+      "raw_text": "They’re getting along splendidly! It’s heartwarming to see Max and Charlie playing together. How's Bella with new friends?",
+      "speaker": "Alex",
+      "clean_text": "Max and Charlie are getting along great! It's so nice to see them playing together. How's Bella with new friends?",
+      "dia_id": "D8:8"
+    },
+    {
+      "text": "Bella's social skills are improving; she's curious but cautious. Cookies were a hit with friends, here's a photo! [shares photo of walnut chocolate chip cookies on a plate with colorful napkins]",
+      "raw_text": "Bella's social skills are improving; she's curious but cautious. Cookies were a hit with friends, here's a photo! [shares photo of walnut chocolate chip cookies on a plate with colorful napkins]",
+      "speaker": "Lisa",
+      "clean_text": "Bella's getting better at social stuff; she's interested but careful. Friends loved the cookies, check out the pic!",
+      "dia_id": "D8:9"
+    },
+    {
+      "text": "That's awesome to hear about Bella! And those cookies must be a hit! Did you end up trying a new recipe or is it your go-to favorite?",
+      "raw_text": "That's awesome to hear about Bella! And those cookies must be a hit! Did you end up trying a new recipe or is it your go-to favorite?",
+      "speaker": "Alex",
+      "clean_text": "That's great about Bella! Are those cookies a new recipe or your usual one?",
+      "dia_id": "D8:10"
+    },
+    {
+      "text": "Actually, they're my usual recipe! Baking these helps me unwind. What's your recipe special for stargazing nights?",
+      "raw_text": "Actually, they're my usual recipe! Baking these helps me unwind. What's your recipe special for stargazing nights?",
+      "speaker": "Lisa",
+      "clean_text": "I just made my usual recipe—they're my way to relax. What's your go-to snack for stargazing nights?",
+      "dia_id": "D8:11"
+    },
+    {
+      "text": "Actually, I still love having chocolate chip cookies. Mum encouraged me to try baking them; seriously calming last Friday! They had added extras—walnuts. How’s baking treating you recently?",
+      "raw_text": "Actually, I still love having chocolate chip cookies. Mum encouraged me to try baking them; seriously calming last Friday! They had added extras—walnuts. How’s baking treating you recently?",
+      "speaker": "Alex",
+      "clean_text": "I still love making chocolate chip cookies. Mom got me to bake them last Friday, super relaxing! I threw in some walnuts too. How's your baking going?",
+      "dia_id": "D8:12"
+    },
+    {
+      "text": "Hey, last night I tried a walnut cookie twist for Bella, but I ate most. How's Charlie's treats recently?",
+      "raw_text": "Hey, last night I tried a walnut cookie twist for Bella, but I ate most. How's Charlie's treats recently?",
+      "speaker": "Lisa",
+      "clean_text": "Hey, I made a walnut cookie twist for Bella last night but ate most of it. How's Charlie's treats been lately?",
+      "dia_id": "D8:13"
+    },
+    {
+      "text": "Since adopting Charlie, I've been trying new dog treats. [shares a photo of handmade peanut butter treats shaped like stars] He seems to love these! Have you tried creating treats inspired by your favorite constellations?",
+      "raw_text": "Since adopting Charlie, I've been trying new dog treats. [shares a photo of handmade peanut butter treats shaped like stars] He seems to love these! Have you tried creating treats inspired by your favorite constellations?",
+      "speaker": "Alex",
+      "clean_text": "I've been testing new treats for Charlie since we got him. He loves them! Have you tried making treats based on your favorite star patterns?",
+      "dia_id": "D8:14"
+    },
+    {
+      "text": "That sounds amazing, Alex! I haven't tried making treats based on star patterns, but now I'm curious. Do you have a recipe or any tips for making them?",
+      "raw_text": "That sounds amazing, Alex! I haven't tried making treats based on star patterns, but now I'm curious. Do you have a recipe or any tips for making them?",
+      "speaker": "Lisa",
+      "clean_text": "Wow, Alex, that sounds awesome! I've never made star-shaped treats before, but I'm totally intrigued. Got any recipes or tips?",
+      "dia_id": "D8:15"
+    },
+    {
+      "text": "Sure! Start by mixing peanut butter and oats together, like my treats for Charlie. Try using fun cookie cutters! How about baking these next month?",
+      "raw_text": "Sure! Start by mixing peanut butter and oats together, like my treats for Charlie. Try using fun cookie cutters! How about baking these next month?",
+      "speaker": "Alex",
+      "clean_text": "Mix peanut butter with oats like I do for Charlie's treats. Use fun cookie cutters! Let's bake these next month!",
+      "dia_id": "D8:16"
+    },
+    {
+      "text": "Funny you mention next month—it's when my schedule eases up! I'll jot down our baking star date; can't wait!",
+      "raw_text": "Funny you mention next month—it's when my schedule eases up! I'll jot down our baking star date; can't wait!",
+      "speaker": "Lisa",
+      "clean_text": "Next month works for me! I'll note our baking date. Can't wait!",
+      "dia_id": "D8:17"
+    },
+    {
+      "text": "Have fun conjuring stellar treats! Plus, last week, I wrote an article about our university stargazing with classmates. Keen to read it?",
+      "raw_text": "Have fun conjuring stellar treats! Plus, last week, I wrote an article about our university stargazing with classmates. Keen to read it?",
+      "speaker": "Alex",
+      "clean_text": "Have fun making awesome treats! Also, I wrote a piece last week about our stargazing event at uni. Wanna check it out?",
+      "dia_id": "D8:18"
+    },
+    {
+      "text": "I'd love to read your piece! This week, my friends from the accounting workshop discussed planning financial goals. Got tips? [END]",
+      "raw_text": "I'd love to read your piece! This week, my friends from the accounting workshop discussed planning financial goals. Got tips? [END]",
+      "speaker": "Lisa",
+      "clean_text": "I'd love to read your piece! This week, my friends from the accounting workshop discussed planning financial goals. Got tips? ",
+      "dia_id": "D8:19"
+    },
+    {
+      "text": "Yeah, I'd say prioritize budgeting monthly like my mom taught me. Feels good seeing improvements over time. [END]",
+      "raw_text": "Yeah, I'd say prioritize budgeting monthly like my mom taught me. Feels good seeing improvements over time. [END]",
+      "speaker": "Alex",
+      "clean_text": "Yeah, I'd say prioritize budgeting monthly like my mom taught me. Feels good seeing improvements over time. ",
+      "dia_id": "D8:20"
+    }
+  ],
+  "session_9": [
+    {
+      "text": "Last week I began offering freelance accounting services, inspired by workshops I'm attending. Have you worked on side projects?",
+      "raw_text": "Last week I began offering freelance accounting services, inspired by workshops I'm attending. Have you worked on side projects?",
+      "speaker": "Lisa",
+      "clean_text": "Last week I started doing freelance accounting because of some workshops I've been going to. Have you ever done side projects?",
+      "dia_id": "D9:1"
+    },
+    {
+      "text": "I haven't tried freelancing yet, but I did write a short story about the cosmos after stargazing last week. I'm excited about our upcoming countryside trip! Are you working on a side project that you're really passionate about?",
+      "raw_text": "I haven't tried freelancing yet, but I did write a short story about the cosmos after stargazing last week. I'm excited about our upcoming countryside trip! Are you working on a side project that you're really passionate about?",
+      "speaker": "Alex",
+      "clean_text": "I haven't done any freelancing yet, but I wrote a short story about the stars after stargazing last week. I'm really looking forward to our trip to the countryside! Are you working on any side projects you love?",
+      "dia_id": "D9:2"
+    },
+    {
+      "text": "I've started offering freelance accounting services inspired by the workshop network. Have you ever prioritized work-life balance challenges? [IMAGE: \"Bella snuggled with my depth in accounting books while I brainstormed new project ideas at my desk.\"]",
+      "raw_text": "I've started offering freelance accounting services inspired by the workshop network. Have you ever prioritized work-life balance challenges? [IMAGE: \"Bella snuggled with my depth in accounting books while I brainstormed new project ideas at my desk.\"]",
+      "speaker": "Lisa",
+      "clean_text": "I'm now doing freelance accounting thanks to those workshops. Have you ever tried balancing work and life?",
+      "dia_id": "D9:3"
+    },
+    {
+      "text": "Balancing work and life is a challenge for sure. I make time for vacations like our countryside trip. Our spots there are great for relaxation and brainstorming new ideas. How do you unwind when balancing everything?",
+      "raw_text": "Balancing work and life is a challenge for sure. I make time for vacations like our countryside trip. Our spots there are great for relaxation and brainstorming new ideas. How do you unwind when balancing everything?",
+      "speaker": "Alex",
+      "clean_text": "Balancing work and life is tough. I try to chill out with trips, like to the countryside. It's perfect for relaxing and thinking up new ideas. How do you chill when juggling everything?",
+      "dia_id": "D9:4"
+    },
+    {
+      "text": "Along with baking, I'm spending more time building Bella's treat collection. [shares a photo of Bella eating walnut cookies I baked yesterday] How's Charlie?",
+      "raw_text": "Along with baking, I'm spending more time building Bella's treat collection. [shares a photo of Bella eating walnut cookies I baked yesterday] How's Charlie?",
+      "speaker": "Lisa",
+      "clean_text": "I've been baking and making more treats for Bella. How's Charlie?",
+      "dia_id": "D9:5"
+    },
+    {
+      "text": "That's a scrumptious photo! 🥰 Charlie has been my stress-buster while balancing life. Just like our upcoming B&B trip should balance my studies. How do waffles count among your treats?[shares a photo of an amateur galaxy inspired stargazing painting, scattered under with color paints.]",
+      "raw_text": "That's a scrumptious photo! 🥰 Charlie has been my stress-buster while balancing life. Just like our upcoming B&B trip should balance my studies. How do waffles count among your treats?[shares a photo of an amateur galaxy inspired stargazing painting, scattered under with color paints.]",
+      "speaker": "Alex",
+      "clean_text": "Love that pic! 😍 Charlie's my chill buddy when life's crazy. Like the B&B trip should help my study grind. Are waffles your go-to treat?",
+      "dia_id": "D9:6"
+    },
+    {
+      "text": "What a beautiful painting! The colors are so vibrant. Your study sessions sound intense, so a countryside trip sounds like the perfect escape. And as for waffles, I'm more of a pancake person! How's Max doing lately?",
+      "raw_text": "What a beautiful painting! The colors are so vibrant. Your study sessions sound intense, so a countryside trip sounds like the perfect escape. And as for waffles, I'm more of a pancake person! How's Max doing lately?",
+      "speaker": "Lisa",
+      "clean_text": "Wow, awesome painting! Those colors really pop. Your study time sounds tough, so a trip to the countryside seems like a great break. I'm more into pancakes than waffles. How's Max been?",
+      "dia_id": "D9:7"
+    },
+    {
+      "text": "Max has been wonderful. On our upcoming trip, we're bringing mom along to the countryside. Have you thought about a similar getaway lately?",
+      "raw_text": "Max has been wonderful. On our upcoming trip, we're bringing mom along to the countryside. Have you thought about a similar getaway lately?",
+      "speaker": "Alex",
+      "clean_text": "Max has been great. We're taking mom with us to the countryside soon. Have you considered a getaway like that recently?",
+      "dia_id": "D9:8"
+    },
+    {
+      "text": "Thanks for asking! Last Friday, I recommended the accounting workshop to a colleague. Connections here could make future trips possible.",
+      "raw_text": "Thanks for asking! Last Friday, I recommended the accounting workshop to a colleague. Connections here could make future trips possible.",
+      "speaker": "Lisa",
+      "clean_text": "Hey, thanks for asking! Told a coworker about the accounting workshop last Friday. Might help with future trips!",
+      "dia_id": "D9:9"
+    },
+    {
+      "text": "Chilling at the countryside should spark cosmic story ideas. Visits with mom ease student stress too. Ever tried B&B stargazing?",
+      "raw_text": "Chilling at the countryside should spark cosmic story ideas. Visits with mom ease student stress too. Ever tried B&B stargazing?",
+      "speaker": "Alex",
+      "clean_text": "Hanging out in the countryside can give you awesome story ideas. Plus, visiting mom helps with stress. Have you tried stargazing at a B&B?",
+      "dia_id": "D9:10"
+    },
+    {
+      "text": "No, I haven't tried stargazing at a B&B yet. With a freelance start-up, that could be a refreshing idea! What's next?",
+      "raw_text": "No, I haven't tried stargazing at a B&B yet. With a freelance start-up, that could be a refreshing idea! What's next?",
+      "speaker": "Lisa",
+      "clean_text": "Nope, haven't tried stargazing at a B&B yet. Doing that with a freelance gig could be fun! What's next?",
+      "dia_id": "D9:11"
+    },
+    {
+      "text": "After hosting the club last month, invited my classmates and mom to the B&B trip. Ever stargazed with a group? [shares a photo of star clusters captured during the trip]",
+      "raw_text": "After hosting the club last month, invited my classmates and mom to the B&B trip. Ever stargazed with a group? [shares a photo of star clusters captured during the trip]",
+      "speaker": "Alex",
+      "clean_text": "Last month I hosted the club; this time, I invited my classmates and mom to the B&B trip. Stargazing with friends is so fun!",
+      "dia_id": "D9:12"
+    },
+    {
+      "text": "That sounds amazing, Alex! How did your mom enjoy the stargazing trip with the club? Want to exchange workshop tips later? [END]",
+      "raw_text": "That sounds amazing, Alex! How did your mom enjoy the stargazing trip with the club? Want to exchange workshop tips later? [END]",
+      "speaker": "Lisa",
+      "clean_text": "That sounds amazing, Alex! How did your mom enjoy the stargazing trip with the club? Want to exchange workshop tips later? ",
+      "dia_id": "D9:13"
+    },
+    {
+      "text": "I'll let you know about the trip! We're going next month, and I'm sure mom will love it. Exchange tips soon!",
+      "raw_text": "I'll let you know about the trip! We're going next month, and I'm sure mom will love it. Exchange tips soon!",
+      "speaker": "Alex",
+      "clean_text": "I'll update you on the trip! We're going next month, and I'm sure mom will love it. Let's swap tips soon!",
+      "dia_id": "D9:14"
+    },
+    {
+      "text": "I'll drop some workshop tips next week. Meanwhile, Charlie had any treats lately? Planning star-themed baking looks awesome! 😊",
+      "raw_text": "I'll drop some workshop tips next week. Meanwhile, Charlie had any treats lately? Planning star-themed baking looks awesome! 😊",
+      "speaker": "Lisa",
+      "clean_text": "I'll share some workshop tips next week. By the way, has Charlie had any treats lately? Star-themed baking sounds fun! 😊",
+      "dia_id": "D9:15"
+    },
+    {
+      "text": "Charlie adored those new peanut butter treats last weekend. Cooking them together would be awesome. Have any fresh recipes to try? [shares a close-up photo of star-shaped peanut butter dog treats] ",
+      "raw_text": "Charlie adored those new peanut butter treats last weekend. Cooking them together would be awesome. Have any fresh recipes to try? [shares a close-up photo of star-shaped peanut butter dog treats] ",
+      "speaker": "Alex",
+      "clean_text": "Charlie loved the new peanut butter treats last weekend. It'd be fun to make them together. Got any fresh recipes to try?",
+      "dia_id": "D9:16"
+    },
+    {
+      "text": "Those treats sound like a hit! I'd love to try making them with you. Maybe we could experiment with adding some walnut or chocolate chip twist to them for a fun variation?",
+      "raw_text": "Those treats sound like a hit! I'd love to try making them with you. Maybe we could experiment with adding some walnut or chocolate chip twist to them for a fun variation?",
+      "speaker": "Lisa",
+      "clean_text": "Those treats sound awesome! I'd love to make them with you. We could try adding walnuts or chocolate chips for a fun twist.",
+      "dia_id": "D9:17"
+    },
+    {
+      "text": "Let's plan a baking day soon! I'll bring star cookie cutters for stellar dog treats. What's your favorite cookie shape? [shares a photo of heart-shaped oat cookies, warm and fresh from the oven] 😊",
+      "raw_text": "Let's plan a baking day soon! I'll bring star cookie cutters for stellar dog treats. What's your favorite cookie shape? [shares a photo of heart-shaped oat cookies, warm and fresh from the oven] 😊",
+      "speaker": "Alex",
+      "clean_text": "Let's have a baking day soon! I'll bring some star cookie cutters for dog treats. What's your favorite cookie shape? 😊",
+      "dia_id": "D9:18"
+    },
+    {
+      "text": "That sounds like so much fun, Alex! 😊 I love making bone-shaped treats for Bella, she goes crazy for them. By the way, that heart model looks fascinating! Are you studying the anatomy of the heart for a class?",
+      "raw_text": "That sounds like so much fun, Alex! 😊 I love making bone-shaped treats for Bella, she goes crazy for them. By the way, that heart model looks fascinating! Are you studying the anatomy of the heart for a class?",
+      "speaker": "Lisa",
+      "clean_text": "Sounds fun, Alex! 😊 I love making bone treats for Bella, she loves them. That heart model looks cool! Are you studying heart anatomy for school?",
+      "dia_id": "D9:19"
+    },
+    {
+      "text": "Last month, we touched on anatomy in our biology class, but stargazing's more exciting! Do you ever find astronomy reaching your thoughts? 🌌",
+      "raw_text": "Last month, we touched on anatomy in our biology class, but stargazing's more exciting! Do you ever find astronomy reaching your thoughts? 🌌",
+      "speaker": "Alex",
+      "clean_text": "Last month, we talked about anatomy in biology class, but stargazing is way cooler! Do you ever think about astronomy? 🌌",
+      "dia_id": "D9:20"
+    }
+  ],
+  "session_10": [
+    {
+      "text": "Hi Lisa! I took a spontaneous trip with my mom to the countryside this morning. Stargazing under the new moon was magical. It brought back memories of our weekend trip plan. Ever experience serendipitous trips? ",
+      "raw_text": "Hi Lisa! I took a spontaneous trip with my mom to the countryside this morning. Stargazing under the new moon was magical. It brought back memories of our weekend trip plan. Ever experience serendipitous trips? ",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa! I went on a last-minute trip with my mom to the countryside today. Stargazing under the new moon was awesome. Reminded me of our weekend trips. Ever had a trip just fall into place?",
+      "dia_id": "D10:1"
+    },
+    {
+      "text": "Life's surprises are exciting! Just like my recent venture idea from workshops. It's a rush seeking collaborations like that. Did anything spark on your trip?",
+      "raw_text": "Life's surprises are exciting! Just like my recent venture idea from workshops. It's a rush seeking collaborations like that. Did anything spark on your trip?",
+      "speaker": "Lisa",
+      "clean_text": "Life's surprises are exciting! I got a cool new venture idea from some workshops. It's a thrill looking for collaborations like that. Anything interesting happen on your trip?",
+      "dia_id": "D10:2"
+    },
+    {
+      "text": "I got invited to speak at an amateur astronomy club on March 15. The trip sparked new enthusiasm! Have you explored new ventures recently too?",
+      "raw_text": "I got invited to speak at an amateur astronomy club on March 15. The trip sparked new enthusiasm! Have you explored new ventures recently too?",
+      "speaker": "Alex",
+      "clean_text": "I was asked to talk at a local astronomy club on March 15th. It got me excited again! Have you tried anything new lately?",
+      "dia_id": "D10:3"
+    },
+    {
+      "text": "I met an accountant friend yesterday about a joint venture inspired by our workshops. It's nerve-wracking but exciting! How's your talk preparation?",
+      "raw_text": "I met an accountant friend yesterday about a joint venture inspired by our workshops. It's nerve-wracking but exciting! How's your talk preparation?",
+      "speaker": "Lisa",
+      "clean_text": "Met with an accountant friend yesterday to plan a joint project from our workshops. It's a mix of scary and exciting! How's your talk prep going?",
+      "dia_id": "D10:4"
+    },
+    {
+      "text": "The talk prep is nerve-wracking, but fulfilling. Connecting with like-minded people sparks so many ideas. Beta version launching soon?",
+      "raw_text": "The talk prep is nerve-wracking, but fulfilling. Connecting with like-minded people sparks so many ideas. Beta version launching soon?",
+      "speaker": "Alex",
+      "clean_text": "Prepping for the talk is stressful, but worth it. Chatting with similar folks brings lots of ideas. Is the beta launching soon?",
+      "dia_id": "D10:5"
+    },
+    {
+      "text": "The project is in its initial stages, ideas are flowing in. Collaborating is nerve-wracking but promising. Do you often speak publicly?",
+      "raw_text": "The project is in its initial stages, ideas are flowing in. Collaborating is nerve-wracking but promising. Do you often speak publicly?",
+      "speaker": "Lisa",
+      "clean_text": "The project's just kicking off, ideas are coming in. Working together is a bit stressful yet exciting. Do you speak in public often?",
+      "dia_id": "D10:6"
+    },
+    {
+      "text": "Public speaking isn't my forte, honestly, but this astronomy club opportunity has sparked newfound excitement. I'm embracing the challenge! Ever faced daunting tasks in your projects, Lisa?",
+      "raw_text": "Public speaking isn't my forte, honestly, but this astronomy club opportunity has sparked newfound excitement. I'm embracing the challenge! Ever faced daunting tasks in your projects, Lisa?",
+      "speaker": "Alex",
+      "clean_text": "I'm not really good at public speaking, but joining the astronomy club has got me excited. I'm up for the challenge! Have you ever taken on tough projects, Lisa?",
+      "dia_id": "D10:7"
+    },
+    {
+      "text": "I've faced tough moments like my mom's challenges growing up, started freelancing last month inspired by workshops. Do such moments shape you?",
+      "raw_text": "I've faced tough moments like my mom's challenges growing up, started freelancing last month inspired by workshops. Do such moments shape you?",
+      "speaker": "Lisa",
+      "clean_text": "I've had some tough times like my mom's struggles, and I just started freelancing after some cool workshops last month. Do those things change you?",
+      "dia_id": "D10:8"
+    },
+    {
+      "text": "Absolutely, challenges shape us. Hosting my first stargazing club on Feb 20 felt daunting at the time but validated my passion. I noticed, what do you hope to accomplish with your new project?",
+      "raw_text": "Absolutely, challenges shape us. Hosting my first stargazing club on Feb 20 felt daunting at the time but validated my passion. I noticed, what do you hope to accomplish with your new project?",
+      "speaker": "Alex",
+      "clean_text": "Challenges shape us for sure. Hosting my first stargazing club on Feb 20 was scary but made me realize my passion. So, what do you want to achieve with your new project?",
+      "dia_id": "D10:9"
+    },
+    {
+      "text": "With my venture, I aim to empower small businesses with financial insight through creative, user-friendly accounting solutions, enabling growth. Out of curiosity, what's your primary goal with your astronomy club?",
+      "raw_text": "With my venture, I aim to empower small businesses with financial insight through creative, user-friendly accounting solutions, enabling growth. Out of curiosity, what's your primary goal with your astronomy club?",
+      "speaker": "Lisa",
+      "clean_text": "With my project, I help small businesses with easy accounting tools so they can grow. Just curious, what's the main goal of your astronomy club?",
+      "dia_id": "D10:10"
+    },
+    {
+      "text": "My aim is to ignite passion for stargazing, build a supportive community, and explore our universe together. Ever had a project close to your heart?",
+      "raw_text": "My aim is to ignite passion for stargazing, build a supportive community, and explore our universe together. Ever had a project close to your heart?",
+      "speaker": "Alex",
+      "clean_text": "I want to get people excited about stargazing, create a friendly group, and explore space together. Have you ever worked on something you really care about?",
+      "dia_id": "D10:11"
+    },
+    {
+      "text": "I poured my heart into the space-themed baking collaboration at workshops since February. What fuels your passion for stargazing?",
+      "raw_text": "I poured my heart into the space-themed baking collaboration at workshops since February. What fuels your passion for stargazing?",
+      "speaker": "Lisa",
+      "clean_text": "I've been all about the space-themed baking workshops since February. What gets you into stargazing?",
+      "dia_id": "D10:12"
+    },
+    {
+      "text": "The vastness and mystery of space fascinates me. It inspires creativity and sparks curiosity. How has your appreciation for space influenced your baking?",
+      "raw_text": "The vastness and mystery of space fascinates me. It inspires creativity and sparks curiosity. How has your appreciation for space influenced your baking?",
+      "speaker": "Alex",
+      "clean_text": "I'm really into space—it's super interesting and gets me thinking creatively. Has your love for space had any effect on how you bake?",
+      "dia_id": "D10:13"
+    },
+    {
+      "text": "My space passion influences my baking a lot. I made galaxy-themed cookies last February. Do you integrate space into your club activities?",
+      "raw_text": "My space passion influences my baking a lot. I made galaxy-themed cookies last February. Do you integrate space into your club activities?",
+      "speaker": "Lisa",
+      "clean_text": "I love space, so I made galaxy cookies last February. Do you do any space stuff at your club?",
+      "dia_id": "D10:14"
+    },
+    {
+      "text": "We have star talk sessions, and my galaxy cookies are always popular at the meetings. How's your baking shaping up lately?",
+      "raw_text": "We have star talk sessions, and my galaxy cookies are always popular at the meetings. How's your baking shaping up lately?",
+      "speaker": "Alex",
+      "clean_text": "We host star talks, and my galaxy cookies are always a hit. How’s your baking going?",
+      "dia_id": "D10:15"
+    },
+    {
+      "text": "",
+      "raw_text": "",
+      "speaker": "Lisa",
+      "clean_text": "I'm trained on info up to October 2023.",
+      "dia_id": "D10:16"
+    },
+    {
+      "text": "I've been baking star-shaped dog treats for Max, and it's made me more confident to try other space-themed goodies. You brainstormed anything new?",
+      "raw_text": "I've been baking star-shaped dog treats for Max, and it's made me more confident to try other space-themed goodies. You brainstormed anything new?",
+      "speaker": "Alex",
+      "clean_text": "I've been making star-shaped treats for Max and now I want to try some other space-themed snacks. Got any new ideas?",
+      "dia_id": "D10:17"
+    },
+    {
+      "text": "Check out these star-themed cookies I baked last month! [shares a photo of heart-shaped walnut chocolate chip cookies] Are they space-appropriate?",
+      "raw_text": "Check out these star-themed cookies I baked last month! [shares a photo of heart-shaped walnut chocolate chip cookies] Are they space-appropriate?",
+      "speaker": "Lisa",
+      "clean_text": "Look at these star cookies I made last month! Do they look spacey?",
+      "dia_id": "D10:18"
+    },
+    {
+      "text": "Wow, those cookies look amazing, Lisa! They definitely have a spacey vibe. Did you create the design based on a particular constellation or just go with what felt right? I'm looking forward to adding some starlit twists to my next galaxy cookie batch. Inspired after Saturday's countryside trip, sharing ideas and memories with fellow stargazers. [shares a photo of galaxy cookies freshly made and carefully decorated, awaiting to be shared at an upcoming club talk]",
+      "raw_text": "Wow, those cookies look amazing, Lisa! They definitely have a spacey vibe. Did you create the design based on a particular constellation or just go with what felt right? I'm looking forward to adding some starlit twists to my next galaxy cookie batch. Inspired after Saturday's countryside trip, sharing ideas and memories with fellow stargazers. [shares a photo of galaxy cookies freshly made and carefully decorated, awaiting to be shared at an upcoming club talk]",
+      "speaker": "Alex",
+      "clean_text": "Wow, those cookies look awesome, Lisa! Did you base the design on a constellation or just wing it? Can't wait to try some galaxy cookies too after Saturday's stargazing trip.",
+      "dia_id": "D10:19"
+    },
+    {
+      "text": "I appreciate you asking, Alex! I just winged it, but maybe I should try a constellation design next time. Your stargazing trip sounds amazing—have you seen any new constellations recently? I can't wait to hear all about it!",
+      "raw_text": "I appreciate you asking, Alex! I just winged it, but maybe I should try a constellation design next time. Your stargazing trip sounds amazing—have you seen any new constellations recently? I can't wait to hear all about it!",
+      "speaker": "Lisa",
+      "clean_text": "Thanks for asking, Alex! I just went for it, but maybe I'll try doing a constellation design next. Your stargazing trip sounds awesome—seen any new constellations lately? Can't wait to hear about it!",
+      "dia_id": "D10:20"
+    }
+  ],
+  "session_11": [
+    {
+      "text": "My paper on black holes got published last Saturday! It's kind of surreal. How's your joint venture progressing these days?",
+      "raw_text": "My paper on black holes got published last Saturday! It's kind of surreal. How's your joint venture progressing these days?",
+      "speaker": "Alex",
+      "clean_text": "My black holes paper got published last Saturday! It feels unreal. How's your project going?",
+      "dia_id": "D11:1"
+    },
+    {
+      "text": "Congratulations on the publication, Alex! I started and got positive feedback on my freelance accounting venture. It's empowering! Last Friday, I celebrated by baking moments: [shares a photo of walnut chocolate chip cookies with a coffee cup on the desk]. What inspires your work in astronomy?",
+      "raw_text": "Congratulations on the publication, Alex! I started and got positive feedback on my freelance accounting venture. It's empowering! Last Friday, I celebrated by baking moments: [shares a photo of walnut chocolate chip cookies with a coffee cup on the desk]. What inspires your work in astronomy?",
+      "speaker": "Lisa",
+      "clean_text": "Congrats on the publication, Alex! I just kicked off my freelance accounting gig and people are digging it. So pumped! Celebrated by baking last Friday. What inspires you in astronomy?",
+      "dia_id": "D11:2"
+    },
+    {
+      "text": "Last Friday's surprise from Mom cemented my passion—balancing dreams and duties. Got encouraged by the prospect of new beginnings. Thanks so much, Lisa! That's awesome to hear about your freelance gig taking off—congrats! Baking sounds like a perfect way to celebrate. As for astronomy, I find the vastness and mystery of the universe incredibly inspiring. There's something humbling yet exhilarating about realizing how much there is still to discover. By the way, that walnut shell photo is so creative! Do you have a favorite thing to bake?",
+      "raw_text": "Last Friday's surprise from Mom cemented my passion—balancing dreams and duties. Got encouraged by the prospect of new beginnings. Thanks so much, Lisa! That's awesome to hear about your freelance gig taking off—congrats! Baking sounds like a perfect way to celebrate. As for astronomy, I find the vastness and mystery of the universe incredibly inspiring. There's something humbling yet exhilarating about realizing how much there is still to discover. By the way, that walnut shell photo is so creative! Do you have a favorite thing to bake?",
+      "speaker": "Alex",
+      "clean_text": "Last Friday, Mom's surprise made me love balancing dreams and duties even more. New beginnings got me pumped. Congrats, Lisa, on your freelance gig taking off! Baking sounds like a great way to celebrate. I love astronomy because the universe is super inspiring and mysterious. That walnut shell photo is really cool! What's your favorite thing to bake?",
+      "dia_id": "D11:3"
+    },
+    {
+      "text": "I love baking walnut chocolate chip cookies; it's therapeutic. Here's a batch I made yesterday for my workshop friends. Baking is my peaceful escape. How does your mom inspire your dreams?",
+      "raw_text": "I love baking walnut chocolate chip cookies; it's therapeutic. Here's a batch I made yesterday for my workshop friends. Baking is my peaceful escape. How does your mom inspire your dreams?",
+      "speaker": "Lisa",
+      "clean_text": "I love baking walnut chocolate chip cookies; it's so calming. Just made some yesterday for my workshop buddies. Baking is my chill escape. How does your mom inspire you?",
+      "dia_id": "D11:4"
+    },
+    {
+      "text": "Mom always stood by me, encouraged my dreams, and taught me resilience. Her homemade meals are filled with warmth and love.",
+      "raw_text": "Mom always stood by me, encouraged my dreams, and taught me resilience. Her homemade meals are filled with warmth and love.",
+      "speaker": "Alex",
+      "clean_text": "Mom always supported me, pushed me to chase my dreams, and showed me how to be strong. Her home-cooked meals are full of comfort and love.",
+      "dia_id": "D11:5"
+    },
+    {
+      "text": "That's lovely, Alex. Bella keeps me sane; took her to the park last Saturday celebrating my project's start. Who’s your inspiration beyond family?",
+      "raw_text": "That's lovely, Alex. Bella keeps me sane; took her to the park last Saturday celebrating my project's start. Who’s your inspiration beyond family?",
+      "speaker": "Lisa",
+      "clean_text": "That's great, Alex. Bella keeps me grounded; we hit the park last Saturday to celebrate my project's kickoff. Who inspires you besides your family?",
+      "dia_id": "D11:6"
+    },
+    {
+      "text": "Besides my mom, Max inspires perseverance. Last Saturday, staring at stars felt comforting. Do you find solace in such moments too?",
+      "raw_text": "Besides my mom, Max inspires perseverance. Last Saturday, staring at stars felt comforting. Do you find solace in such moments too?",
+      "speaker": "Alex",
+      "clean_text": "My mom and Max keep me going. Looking at stars last Saturday was chill. Do you feel that too?",
+      "dia_id": "D11:7"
+    },
+    {
+      "text": "Spending time with Bella in the park last Friday ground me and gives me peace. Any future astronomical explorations planned?",
+      "raw_text": "Spending time with Bella in the park last Friday ground me and gives me peace. Any future astronomical explorations planned?",
+      "speaker": "Lisa",
+      "clean_text": "Hanging out with Bella in the park last Friday really calmed me down. Got any space trips coming up?",
+      "dia_id": "D11:8"
+    },
+    {
+      "text": "Not an actual trip, but I'm giving a talk next month at a club. Max also helps when I'm anxious. Any workshops lately?",
+      "raw_text": "Not an actual trip, but I'm giving a talk next month at a club. Max also helps when I'm anxious. Any workshops lately?",
+      "speaker": "Alex",
+      "clean_text": "I'm not going on a real trip, just giving a talk at a club next month. Max is awesome for keeping me calm. Been to any workshops recently?",
+      "dia_id": "D11:9"
+    },
+    {
+      "text": "I joined a community accounting workshop last Monday, and it was super enlightening. I even made new friends! Have you given workshops before?",
+      "raw_text": "I joined a community accounting workshop last Monday, and it was super enlightening. I even made new friends! Have you given workshops before?",
+      "speaker": "Lisa",
+      "clean_text": "I went to an accounting workshop last Monday, and it was really eye-opening. Plus, I made some new friends! Have you ever run workshops?",
+      "dia_id": "D11:10"
+    },
+    {
+      "text": "I did an online astrophotography workshop before. It was fulfilling to share my starry-eyed (literally!) passion once again. I bet that accounting workshop was exciting for you!",
+      "raw_text": "I did an online astrophotography workshop before. It was fulfilling to share my starry-eyed (literally!) passion once again. I bet that accounting workshop was exciting for you!",
+      "speaker": "Alex",
+      "clean_text": "I did an online workshop on astrophotography before. It was awesome sharing my love for the stars again. I'm sure that accounting workshop was exciting for you!",
+      "dia_id": "D11:11"
+    },
+    {
+      "text": "Celebrating each other's successes is fun! I gifted cookies to my workshop friends. What space topic will you discuss?",
+      "raw_text": "Celebrating each other's successes is fun! I gifted cookies to my workshop friends. What space topic will you discuss?",
+      "speaker": "Lisa",
+      "clean_text": "Celebrating wins is fun! I gave cookies to my workshop buds. What space stuff will you talk about?",
+      "dia_id": "D11:12"
+    },
+    {
+      "text": "For the club talk next month, I'll share insights about black holes. My recently published paper ignites more passion! Tell me how Bella calms you.",
+      "raw_text": "For the club talk next month, I'll share insights about black holes. My recently published paper ignites more passion! Tell me how Bella calms you.",
+      "speaker": "Alex",
+      "clean_text": "I'll be talking about black holes at the club next month. My new paper got me excited! How does Bella help you chill?",
+      "dia_id": "D11:13"
+    },
+    {
+      "text": "Our weekend fetch game left Bella so happy and relaxed. Her adorable energy lifts my spirits every day! Do pets rejuvenate you?",
+      "raw_text": "Our weekend fetch game left Bella so happy and relaxed. Her adorable energy lifts my spirits every day! Do pets rejuvenate you?",
+      "speaker": "Lisa",
+      "clean_text": "Playing fetch with Bella this weekend was a blast and chilled her out. Her cuteness always cheers me up! Do your pets do the same for you?",
+      "dia_id": "D11:14"
+    },
+    {
+      "text": "Max really helps me during crunch times. Last Friday, his cuddle sessions made my crazy study day calmer. Do you have any de-stress routines?",
+      "raw_text": "Max really helps me during crunch times. Last Friday, his cuddle sessions made my crazy study day calmer. Do you have any de-stress routines?",
+      "speaker": "Alex",
+      "clean_text": "Max really helped me out last Friday when I was stressed with studying. His cuddle sessions were calming. Do you have any ways to de-stress?",
+      "dia_id": "D11:15"
+    },
+    {
+      "text": "Baking cookies always comforts me. When stressed, I love curling up with Bella, walnut treats, and galaxy documentaries. What about you?",
+      "raw_text": "Baking cookies always comforts me. When stressed, I love curling up with Bella, walnut treats, and galaxy documentaries. What about you?",
+      "speaker": "Lisa",
+      "clean_text": "Baking cookies helps me chill out. When I'm stressed, I like hanging with Bella, munching on walnut cookies, and watching space shows. How about you?",
+      "dia_id": "D11:16"
+    },
+    {
+      "text": "Stargazing and enjoying fresh homemade cookies helped me relax during intense moments. I think we both find our comforts helpful! Do you have a favorite mesmerizing space-related show you watch?",
+      "raw_text": "Stargazing and enjoying fresh homemade cookies helped me relax during intense moments. I think we both find our comforts helpful! Do you have a favorite mesmerizing space-related show you watch?",
+      "speaker": "Alex",
+      "clean_text": "Looking at stars and munching on fresh cookies helped me chill out when things got crazy. We both have our go-to comforts, right? Got any fave space shows you watch?",
+      "dia_id": "D11:17"
+    },
+    {
+      "text": "\"Definitely! 'Cosmos' documenteries have a special spot in my heart. [](Gym excited over upcoming dog retreat; group's planning impacts fractures) Set up\" activities for pets like puppers, pickups might,",
+      "raw_text": "\"Definitely! 'Cosmos' documenteries have a special spot in my heart. [](Gym excited over upcoming dog retreat; group's planning impacts fractures) Set up\" activities for pets like puppers, pickups might,",
+      "speaker": "Lisa",
+      "clean_text": "Sure! I love 'Cosmos' docs. Gym's pumped for a dog retreat. Planning involves pet activities like fetch and pickup games.",
+      "dia_id": "D11:18"
+    },
+    {
+      "text": "That's awesome, Lisa! 'Cosmos' inspires me too. Speaking of inspiration, found this galaxy cookie photo, takes me back to my study days. [shares a photo of colorful galaxy cookies lined on a cooling rack] Have you ever thought about combining pet retreats and baking workshops?",
+      "raw_text": "That's awesome, Lisa! 'Cosmos' inspires me too. Speaking of inspiration, found this galaxy cookie photo, takes me back to my study days. [shares a photo of colorful galaxy cookies lined on a cooling rack] Have you ever thought about combining pet retreats and baking workshops?",
+      "speaker": "Alex",
+      "clean_text": "That's cool, Lisa! 'Cosmos' gets me pumped too. Btw, I found this galaxy cookie pic that reminds me of school days. Ever thought about mixing pet retreats and baking classes?",
+      "dia_id": "D11:19"
+    },
+    {
+      "text": "Wow, those cookies look amazing! I never thought about mixing pet retreats and baking classes, but it sounds like a fun and unique idea. Do you bake often, or was this just a creative experiment?",
+      "raw_text": "Wow, those cookies look amazing! I never thought about mixing pet retreats and baking classes, but it sounds like a fun and unique idea. Do you bake often, or was this just a creative experiment?",
+      "speaker": "Lisa",
+      "clean_text": "Those cookies look great! Mixing pet retreats and baking classes is pretty cool. Do you bake a lot, or was this just trying something new?",
+      "dia_id": "D11:20"
+    }
+  ],
+  "session_12": [
+    {
+      "text": "Hey Alex! 🙂 I surprised Bella with a gourmet treat today. She's the face of my new business campaign! ",
+      "raw_text": "Hey Alex! 🙂 I surprised Bella with a gourmet treat today. She's the face of my new business campaign! ",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! 😊 I gave Bella a fancy treat today. She's the star of my new business campaign!",
+      "dia_id": "D12:1"
+    },
+    {
+      "text": "That's amazing, Lisa! Speaking of stars, I've decided to explore a minor in creative writing. It's exciting! Have you thought about pursuing something new recently? 🌟",
+      "raw_text": "That's amazing, Lisa! Speaking of stars, I've decided to explore a minor in creative writing. It's exciting! Have you thought about pursuing something new recently? 🌟",
+      "speaker": "Alex",
+      "clean_text": "That's awesome, Lisa! BTW, I'm gonna try out a creative writing minor. Super pumped! You thought about trying anything new lately? 🌟",
+      "dia_id": "D12:2"
+    },
+    {
+      "text": "My freelance business is booming. Bella's my mascot, and we're planning pop-up accounting booths for networking! 📈 How's writing feeling?",
+      "raw_text": "My freelance business is booming. Bella's my mascot, and we're planning pop-up accounting booths for networking! 📈 How's writing feeling?",
+      "speaker": "Lisa",
+      "clean_text": "My freelance gig is taking off! Bella's my mascot, planning pop-up accounting booths for networking! 📈 How's the writing going?",
+      "dia_id": "D12:3"
+    },
+    {
+      "text": "Props to you, Lisa! 📈 My black holes paper's in a science mag and I'm speaking at uni! Balancing studies is intense though. 😅",
+      "raw_text": "Props to you, Lisa! 📈 My black holes paper's in a science mag and I'm speaking at uni! Balancing studies is intense though. 😅",
+      "speaker": "Alex",
+      "clean_text": "Thanks, Lisa! My black holes paper got published and I'm giving a talk at the uni! Juggling school stuff is tough, but I'm managing. 😅",
+      "dia_id": "D12:4"
+    },
+    {
+      "text": "Wow, congratulations, Alex! Balancing everything must be challenging. Maybe Bella and I can attend your talk next month? 📚🐾",
+      "raw_text": "Wow, congratulations, Alex! Balancing everything must be challenging. Maybe Bella and I can attend your talk next month? 📚🐾",
+      "speaker": "Lisa",
+      "clean_text": "Wow, congrats, Alex! It must be tough juggling everything. Maybe Bella and I can come to your talk next month? 📚🐾",
+      "dia_id": "D12:5"
+    },
+    {
+      "text": "I would love that, Lisa! Would be awesome to have your and Bella's support. Are Friday evenings better for you both? 🐾✨",
+      "raw_text": "I would love that, Lisa! Would be awesome to have your and Bella's support. Are Friday evenings better for you both? 🐾✨",
+      "speaker": "Alex",
+      "clean_text": "Sounds great, Lisa! It'd be awesome to have you and Bella on board. Does Friday night work for you? 🐾✨",
+      "dia_id": "D12:6"
+    },
+    {
+      "text": "Friday night sounds perfect! When I was younger, I would've never imagined life this thrilling. Look forward to sharing ideas. [shares a photo of Bella wearing an accountant-themed bandana] What about you? Any memorable life events or stories? 📈🐾",
+      "raw_text": "Friday night sounds perfect! When I was younger, I would've never imagined life this thrilling. Look forward to sharing ideas. [shares a photo of Bella wearing an accountant-themed bandana] What about you? Any memorable life events or stories? 📈🐾",
+      "speaker": "Lisa",
+      "clean_text": "Friday night sounds awesome! I never thought life would be this exciting when I was younger. Can't wait to chat. Got any cool stories or big moments to share? 📈🐾",
+      "dia_id": "D12:7"
+    },
+    {
+      "text": "Life's twists are wild! Just published a piece in a science mag on black holes. Brought back childhood excitement about the cosmos. The professor's invite took me aback, makes all-nighters worth it. I've begun daydreaming about stargazing under different skies, and hey, major plus for brainstorming over space talks! 🌌  ",
+      "raw_text": "Life's twists are wild! Just published a piece in a science mag on black holes. Brought back childhood excitement about the cosmos. The professor's invite took me aback, makes all-nighters worth it. I've begun daydreaming about stargazing under different skies, and hey, major plus for brainstorming over space talks! 🌌  ",
+      "speaker": "Alex",
+      "clean_text": "Life's full of surprises! Just wrote an article on black holes for a science mag. Got me excited about space again. The invite from my professor was a nice surprise, totally worth the late nights. Now I'm dreaming about stargazing and having cool space chats! 🌌",
+      "dia_id": "D12:8"
+    },
+    {
+      "text": "Bella shaped my path! Her community park fetch game led to stronger ties with friends, and a networking expo booth pop-up. 🌟[shares a photo of Bella playing fetch with other dogs, surrounded by a lush grassy park]",
+      "raw_text": "Bella shaped my path! Her community park fetch game led to stronger ties with friends, and a networking expo booth pop-up. 🌟[shares a photo of Bella playing fetch with other dogs, surrounded by a lush grassy park]",
+      "speaker": "Lisa",
+      "clean_text": "Bella helped me out! Playing fetch at the park made my friendships stronger and even led to a pop-up booth at a networking event. 🌟",
+      "dia_id": "D12:9"
+    },
+    {
+      "text": "That's amazing, Lisa! How did Bella help you connect with others at the networking event? 😊 Also, I've realized recently how Max's companionship keeps me balanced, even when academic pressures grow. 🐶",
+      "raw_text": "That's amazing, Lisa! How did Bella help you connect with others at the networking event? 😊 Also, I've realized recently how Max's companionship keeps me balanced, even when academic pressures grow. 🐶",
+      "speaker": "Alex",
+      "clean_text": "That's awesome, Lisa! How did Bella help you chat with people at the event? 😊 I've also noticed lately how Max's company keeps me grounded, even when school stress ramps up. 🐶",
+      "dia_id": "D12:10"
+    },
+    {
+      "text": "Ah, Bella's friendliness amazes everyone. Her joyful presence lightens the mood, and hence - opens doors for deeper conversations. How's Max doing, by the way? 🐾💕",
+      "raw_text": "Ah, Bella's friendliness amazes everyone. Her joyful presence lightens the mood, and hence - opens doors for deeper conversations. How's Max doing, by the way? 🐾💕",
+      "speaker": "Lisa",
+      "clean_text": "Bella's super friendly and really makes things brighter, which gets people talking more. How's Max doing? 🐾💕",
+      "dia_id": "D12:11"
+    },
+    {
+      "text": "Friday, while resting with Max after an astronomy lecture, I realized we anticipate hometown visits more now. Balances everything – life, science, Max's mischief. 🏡🐾✨",
+      "raw_text": "Friday, while resting with Max after an astronomy lecture, I realized we anticipate hometown visits more now. Balances everything – life, science, Max's mischief. 🏡🐾✨",
+      "speaker": "Alex",
+      "clean_text": "After the astronomy lecture with Max on Friday, I realized we're more excited about visiting home now. It balances everything—life, science, and Max's antics. 🏡🐾✨",
+      "dia_id": "D12:12"
+    },
+    {
+      "text": "Bella and I spend weekends unwinding together. 🌿 I'm excited for your talk! What kinds of stories will you share? 📚✨",
+      "raw_text": "Bella and I spend weekends unwinding together. 🌿 I'm excited for your talk! What kinds of stories will you share? 📚✨",
+      "speaker": "Lisa",
+      "clean_text": "Bella and I chill on weekends. 🌿 Can't wait for your talk! What stories are you gonna tell? 📚✨",
+      "dia_id": "D12:13"
+    },
+    {
+      "text": "I'll share my journey exploring black holes, the perks of stargazing solitude, and insights from late-night musings with Max. 📚🌌🐾",
+      "raw_text": "I'll share my journey exploring black holes, the perks of stargazing solitude, and insights from late-night musings with Max. 📚🌌🐾",
+      "speaker": "Alex",
+      "clean_text": "I'll chat about black holes, stargazing alone, and late-night chats with Max. 📚🌌🐾",
+      "dia_id": "D12:14"
+    },
+    {
+      "text": "Amazing, that's inspiring! When I prepared Bella's fetch game, I realized those light-hearted moments feel as monumental as black holes. Can't wait to dive into these with you and Max! 🐾🌌",
+      "raw_text": "Amazing, that's inspiring! When I prepared Bella's fetch game, I realized those light-hearted moments feel as monumental as black holes. Can't wait to dive into these with you and Max! 🐾🌌",
+      "speaker": "Lisa",
+      "clean_text": "That's awesome! Bella's fetch game feels really special, kinda like exploring space. Excited to have fun with you and Max! 🐾🌌",
+      "dia_id": "D12:15"
+    },
+    {
+      "text": "On my end, I'll share about mom's comforting homemade meals from last Friday, post Astronomy lecture. It's like how Max's cuddles always keep the universe in perspective! 🏡🍽🐾[sharing a photo of a potato casserole with a spoon in the dish, taken during dinner with mom.]",
+      "raw_text": "On my end, I'll share about mom's comforting homemade meals from last Friday, post Astronomy lecture. It's like how Max's cuddles always keep the universe in perspective! 🏡🍽🐾[sharing a photo of a potato casserole with a spoon in the dish, taken during dinner with mom.]",
+      "speaker": "Alex",
+      "clean_text": "I'll tell you about mom's cozy meals from last Friday after Astronomy class. They're kinda like Max's cuddles – helps keep things in perspective! 🏡🍽🐾",
+      "dia_id": "D12:16"
+    },
+    {
+      "text": "Your mom's meals sound lovely, like warm afternoons. Do you add personal moments in your writing too? 🍜📜",
+      "raw_text": "Your mom's meals sound lovely, like warm afternoons. Do you add personal moments in your writing too? 🍜📜",
+      "speaker": "Lisa",
+      "clean_text": "Your mom's meals sound nice, like cozy afternoons. Do you add personal stuff in your writing too? 🍜📜",
+      "dia_id": "D12:17"
+    },
+    {
+      "text": "Yes, absolutely! Personal experiences sneak into my writing, like how stargazing opens my mind to endless possibilities. How about you? 😊🌠",
+      "raw_text": "Yes, absolutely! Personal experiences sneak into my writing, like how stargazing opens my mind to endless possibilities. How about you? 😊🌠",
+      "speaker": "Alex",
+      "clean_text": "Yeah, for sure! I definitely bring personal stuff into my writing, like how stargazing makes me think about all sorts of possibilities. What about you? 😊🌟",
+      "dia_id": "D12:18"
+    },
+    {
+      "text": "When I baked cookies last Friday, I thought about creating personalized strategies for expansion. Describe a favorite or challenging writing moment? 🍪📈 [shares a photo of warm walnut chocolate chip cookies on a cozy table]",
+      "raw_text": "When I baked cookies last Friday, I thought about creating personalized strategies for expansion. Describe a favorite or challenging writing moment? 🍪📈 [shares a photo of warm walnut chocolate chip cookies on a cozy table]",
+      "speaker": "Lisa",
+      "clean_text": "Baking cookies last Friday got me thinking about how to grow and personalize stuff. What's a memorable or tricky writing moment for you? 🍪📈",
+      "dia_id": "D12:19"
+    },
+    {
+      "text": "That sounds intriguing, Lisa! It's fascinating how baking can spark different thoughts. One memorable moment for me was writing my first research paper on galaxy clusters. It was tricky getting all the details right, but incredibly rewarding. Do you find any similarities between baking and accounting in terms of precision and creativity?",
+      "raw_text": "That sounds intriguing, Lisa! It's fascinating how baking can spark different thoughts. One memorable moment for me was writing my first research paper on galaxy clusters. It was tricky getting all the details right, but incredibly rewarding. Do you find any similarities between baking and accounting in terms of precision and creativity?",
+      "speaker": "Alex",
+      "clean_text": "That's interesting, Lisa! Baking really gets the brain going. I remember my first research paper on galaxy clusters—it was tough but worth it. Do you think baking is like accounting with all the careful planning and creativity involved?",
+      "dia_id": "D12:20"
+    }
+  ],
+  "session_13": [
+    {
+      "text": "Hey Alex, my side project has flourished! I've now started recording tutorial videos to broaden my audience. How's your creative writing journey going?",
+      "raw_text": "Hey Alex, my side project has flourished! I've now started recording tutorial videos to broaden my audience. How's your creative writing journey going?",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! My side project is going great. I’ve started making tutorial videos. How's your writing coming along?",
+      "dia_id": "D13:1"
+    },
+    {
+      "text": "I've been working on my creative writing minor. It enriches my stargazing podcast that I'm starting soon! How's Bella doing?",
+      "raw_text": "I've been working on my creative writing minor. It enriches my stargazing podcast that I'm starting soon! How's Bella doing?",
+      "speaker": "Alex",
+      "clean_text": "I've been working on my creative writing minor to make my stargazing podcast better. How's Bella?",
+      "dia_id": "D13:2"
+    },
+    {
+      "text": "Bella is thriving! She just participated in a pet talent show. Haven't we both grown since March? [shares a happy photo of Bella during the show with a little winner's medal around her neck]",
+      "raw_text": "Bella is thriving! She just participated in a pet talent show. Haven't we both grown since March? [shares a happy photo of Bella during the show with a little winner's medal around her neck]",
+      "speaker": "Lisa",
+      "clean_text": "Bella's doing great! She was just in a pet talent show. Crazy how much we've both changed since March!",
+      "dia_id": "D13:3"
+    },
+    {
+      "text": "Hey, Lisa! That's amazing, Bella's in a talent show! How did Bella do in the talent show? It must've been exciting! My podcast's beginning when I was motivated by the stargazing club. Here's a photo from our meeting that inspired everything. [shares a photo showing a dimly lit room with starry projections on the walls and attendees attentive as Alex speaks at the front]\"",
+      "raw_text": "Hey, Lisa! That's amazing, Bella's in a talent show! How did Bella do in the talent show? It must've been exciting! My podcast's beginning when I was motivated by the stargazing club. Here's a photo from our meeting that inspired everything. [shares a photo showing a dimly lit room with starry projections on the walls and attendees attentive as Alex speaks at the front]\"",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa! Wow, Bella's in a talent show! How'd she do? Bet it was exciting! I started my podcast after getting inspired by the stargazing club. Check out this pic from our meeting that kicked it all off!",
+      "dia_id": "D13:4"
+    },
+    {
+      "text": "Hey Alex! That's so cool about your podcast! The bubbles look magical, like a galaxy on Earth. Bella did great in the talent show—she stole the spotlight with her tricks! How's Max doing? Anything exciting on your upcoming episodes?",
+      "raw_text": "Hey Alex! That's so cool about your podcast! The bubbles look magical, like a galaxy on Earth. Bella did great in the talent show—she stole the spotlight with her tricks! How's Max doing? Anything exciting on your upcoming episodes?",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! Your podcast is awesome! The bubbles are like a mini galaxy. Bella rocked the talent show—she totally owned it with her tricks! How's Max? Got anything cool coming up on the podcast?",
+      "dia_id": "D13:5"
+    },
+    {
+      "text": "Max is as cheerful as always! Planning an episode about constellations soon. Have any special cosmic topics in mind?",
+      "raw_text": "Max is as cheerful as always! Planning an episode about constellations soon. Have any special cosmic topics in mind?",
+      "speaker": "Alex",
+      "clean_text": "Max is as upbeat as ever! Thinking of doing a show on constellations soon. Got any cool cosmic topics?",
+      "dia_id": "D13:6"
+    },
+    {
+      "text": "Last Friday, Bella was calm as cosmos documentaries played. Exploring how it comforts her sounds like a peaceful podcast theme. [shares photo of Bella snuggled on the couch watching 'Cosmos']",
+      "raw_text": "Last Friday, Bella was calm as cosmos documentaries played. Exploring how it comforts her sounds like a peaceful podcast theme. [shares photo of Bella snuggled on the couch watching 'Cosmos']",
+      "speaker": "Lisa",
+      "clean_text": "Bella was totally chill last Friday while watching space docs. That'd make a cool podcast topic!",
+      "dia_id": "D13:7"
+    },
+    {
+      "text": "Space documentaries have such a soothing vibe! That's awesome, Lisa! Do you have a favorite one you've watched recently?",
+      "raw_text": "Space documentaries have such a soothing vibe! That's awesome, Lisa! Do you have a favorite one you've watched recently?",
+      "speaker": "Alex",
+      "clean_text": "Space documentaries are really chill! That's cool, Lisa! Have you watched a good one lately?",
+      "dia_id": "D13:8"
+    },
+    {
+      "text": "Next week, try \"The Universe\" series on [shares a photo of my cozy living room setup with Bella sitting next to the TV showing the series].",
+      "raw_text": "Next week, try \"The Universe\" series on [shares a photo of my cozy living room setup with Bella sitting next to the TV showing the series].",
+      "speaker": "Lisa",
+      "clean_text": "Check out \"The Universe\" series next week!",
+      "dia_id": "D13:9"
+    },
+    {
+      "text": "That sounds awesome! Is it a new season, or are you starting from the beginning? I've been looking for something new to watch during my stargazing nights!",
+      "raw_text": "That sounds awesome! Is it a new season, or are you starting from the beginning? I've been looking for something new to watch during my stargazing nights!",
+      "speaker": "Alex",
+      "clean_text": "Awesome! Is it a new season or are you starting from scratch? I need something to binge while stargazing!",
+      "dia_id": "D13:10"
+    },
+    {
+      "text": "I’m revisiting from the start! Its insights still blow me away. Watching Bella cuddle up next to me is pure comfort.",
+      "raw_text": "I’m revisiting from the start! Its insights still blow me away. Watching Bella cuddle up next to me is pure comfort.",
+      "speaker": "Lisa",
+      "clean_text": "I'm starting over! It's still so amazing. Watching Bella snuggle with me is super cozy.",
+      "dia_id": "D13:11"
+    },
+    {
+      "text": "Sounds lovely with Bella! Last Friday, Max cuddled while I watched stargazing videos—a comforting escape from studies!",
+      "raw_text": "Sounds lovely with Bella! Last Friday, Max cuddled while I watched stargazing videos—a comforting escape from studies!",
+      "speaker": "Alex",
+      "clean_text": "Hanging out with Bella sounds great! Last Friday, Max and I cuddled and watched stargazing videos. Nice break from studying!",
+      "dia_id": "D13:12"
+    },
+    {
+      "text": "Bella's hugs always brighten my day. I remember tough times before freelance success; it's soothing now, just relaxing with her.",
+      "raw_text": "Bella's hugs always brighten my day. I remember tough times before freelance success; it's soothing now, just relaxing with her.",
+      "speaker": "Lisa",
+      "clean_text": "Bella's hugs make my day. I think about hard times before freelancing went well, and it's nice to just chill with her now.",
+      "dia_id": "D13:13"
+    },
+    {
+      "text": "I totally get that. Our dogs bring us peace. When I was stressing over exams, Max reminded me to enjoy simple moments.",
+      "raw_text": "I totally get that. Our dogs bring us peace. When I was stressing over exams, Max reminded me to enjoy simple moments.",
+      "speaker": "Alex",
+      "clean_text": "I get it. Dogs make things chill. Max helped me chill during exams by reminding me to enjoy life's little moments.",
+      "dia_id": "D13:14"
+    },
+    {
+      "text": "Bella and I feel the same way. Her playful nature reminds me to relax and savor moments. What's your next big adventure?",
+      "raw_text": "Bella and I feel the same way. Her playful nature reminds me to relax and savor moments. What's your next big adventure?",
+      "speaker": "Lisa",
+      "clean_text": "Bella and I totally vibe. Her playful side helps me chill and enjoy life. What's your next big plan?",
+      "dia_id": "D13:15"
+    },
+    {
+      "text": "Next month, I plan to celebrate the podcast milestone by organizing a stargazing event. Want to bring Bella along?",
+      "raw_text": "Next month, I plan to celebrate the podcast milestone by organizing a stargazing event. Want to bring Bella along?",
+      "speaker": "Alex",
+      "clean_text": "Next month, I'm throwing a stargazing party to celebrate the podcast. Want to bring Bella?",
+      "dia_id": "D13:16"
+    },
+    {
+      "text": "The party sounds stellar! Bella would love it. It'll be great sharing such a magical night with you.",
+      "raw_text": "The party sounds stellar! Bella would love it. It'll be great sharing such a magical night with you.",
+      "speaker": "Lisa",
+      "clean_text": "The party sounds awesome! Bella would love it. Can't wait to have such a fun night with you.",
+      "dia_id": "D13:17"
+    },
+    {
+      "text": "What's really special is creating connections like ours. Maybe we'll include some stargazing stories? Every moment with friends counts.",
+      "raw_text": "What's really special is creating connections like ours. Maybe we'll include some stargazing stories? Every moment with friends counts.",
+      "speaker": "Alex",
+      "clean_text": "Our connection is awesome. How about adding some stargazing stories? Every moment with friends matters.",
+      "dia_id": "D13:18"
+    },
+    {
+      "text": "Sharing stargazing stories would make the party magical. Next week, I'll film accounting tips with Bella! She's such an adorable co-star in my videos! [shares a photo of Bella sitting next to a camera on a tripod in a cozy room]",
+      "raw_text": "Sharing stargazing stories would make the party magical. Next week, I'll film accounting tips with Bella! She's such an adorable co-star in my videos! [shares a photo of Bella sitting next to a camera on a tripod in a cozy room]",
+      "speaker": "Lisa",
+      "clean_text": "Stargazing stories can make the party awesome. Filming accounting tips with Bella next week—she's such a cute co-star!",
+      "dia_id": "D13:19"
+    },
+    {
+      "text": "That sounds like a fun filming session, Lisa! Do you ever take Bella stargazing with you under the Houston skies?",
+      "raw_text": "That sounds like a fun filming session, Lisa! Do you ever take Bella stargazing with you under the Houston skies?",
+      "speaker": "Alex",
+      "clean_text": "Sounds like a fun shoot, Lisa! Do you ever take Bella stargazing in Houston?",
+      "dia_id": "D13:20"
+    }
+  ],
+  "session_14": [
+    {
+      "text": "\"Hey Lisa! Mom surprised me with dinner to celebrate my science magazine publication. It's moments like these that made her meals so special. ",
+      "raw_text": "\"Hey Lisa! Mom surprised me with dinner to celebrate my science magazine publication. It's moments like these that made her meals so special. ",
+      "speaker": "Alex",
+      "clean_text": "\"Mom surprised me with dinner to celebrate my science magazine article. Her meals are the best.\"",
+      "dia_id": "D14:1"
+    },
+    {
+      "text": "\"Bella has been thriving lately too! She won a prize at the local pet talent show and I'm proud. 🌟 How do you celebrate Max's achievements? [shares a photo of Bella proudly wearing her talent show prize ribbon]\"",
+      "raw_text": "\"Bella has been thriving lately too! She won a prize at the local pet talent show and I'm proud. 🌟 How do you celebrate Max's achievements? [shares a photo of Bella proudly wearing her talent show prize ribbon]\"",
+      "speaker": "Lisa",
+      "clean_text": "Bella's doing great lately! She won a prize at the pet show—so proud! 🎉 How do you celebrate Max's wins?",
+      "dia_id": "D14:2"
+    },
+    {
+      "text": "Max and I celebrate with extra playtime when he achieves something special. What's Bella's prize? [shares a photo of Max enjoying a special bone treat on our living room rug]",
+      "raw_text": "Max and I celebrate with extra playtime when he achieves something special. What's Bella's prize? [shares a photo of Max enjoying a special bone treat on our living room rug]",
+      "speaker": "Alex",
+      "clean_text": "When Max does something awesome, we have extra playtime to celebrate. What about Bella, what's her treat?",
+      "dia_id": "D14:3"
+    },
+    {
+      "text": "That's such a cute photo! When Bella wins, I give her extra cuddles or park walks. Does Max enjoy adventures?",
+      "raw_text": "That's such a cute photo! When Bella wins, I give her extra cuddles or park walks. Does Max enjoy adventures?",
+      "speaker": "Lisa",
+      "clean_text": "Cute pic! When Bella wins, she gets extra cuddles or park walks. Does Max like adventure?",
+      "dia_id": "D14:4"
+    },
+    {
+      "text": "Max loves discovery around aisle adventures at pet stores! I bonded with a famous astronomer lately during a podcast, thrilling![Shares a photo of Max amidst toys at a pet store]",
+      "raw_text": "Max loves discovery around aisle adventures at pet stores! I bonded with a famous astronomer lately during a podcast, thrilling![Shares a photo of Max amidst toys at a pet store]",
+      "speaker": "Alex",
+      "clean_text": "Max enjoys checking out pet store aisles! Just had a cool chat with a well-known astronomer on a podcast—super exciting!",
+      "dia_id": "D14:5"
+    },
+    {
+      "text": "Sounds like Max has great taste! What did you and the astronomer discuss on the podcast? I bet it was inspiring. Do you enjoy talking about space even more now? I'm thrilled my recent accounting videos are gaining traction, as Bella's exotic dance moves pull in viewers, haha! Our collaboration proposal is another milestone, all these ventures leave me buzzing! [shares a candid photo of Bella mid-dance move, with her curly black hair friends and accounting books around]",
+      "raw_text": "Sounds like Max has great taste! What did you and the astronomer discuss on the podcast? I bet it was inspiring. Do you enjoy talking about space even more now? I'm thrilled my recent accounting videos are gaining traction, as Bella's exotic dance moves pull in viewers, haha! Our collaboration proposal is another milestone, all these ventures leave me buzzing! [shares a candid photo of Bella mid-dance move, with her curly black hair friends and accounting books around]",
+      "speaker": "Lisa",
+      "clean_text": "Max has good taste! What did you and the astronomer chat about on the podcast? I bet it was cool. Do you love talking about space even more now? I’m excited my recent accounting videos are getting views, and Bella's dance moves are bringing in an audience, haha! Our collab idea is another exciting step, all this stuff gets me hyped!",
+      "dia_id": "D14:6"
+    },
+    {
+      "text": "That's awesome, Lisa! It sounds like Bella is quite the star! I'm curious, what kind of videos are you planning to make with Bella next? Also, that gift set looks adorable. Is it for someone special? Interviewing the astronomer deepened my love for space! We discussed stargazing myths—you would have found it amazing.",
+      "raw_text": "That's awesome, Lisa! It sounds like Bella is quite the star! I'm curious, what kind of videos are you planning to make with Bella next? Also, that gift set looks adorable. Is it for someone special? Interviewing the astronomer deepened my love for space! We discussed stargazing myths—you would have found it amazing.",
+      "speaker": "Alex",
+      "clean_text": "That's so cool, Lisa! Bella's a real star! What videos are you making with her next? That gift set is super cute—who's it for? Talking to the astronomer made me love space even more. We chatted about stargazing myths—you would have loved it!",
+      "dia_id": "D14:7"
+    },
+    {
+      "text": "We plan fun videos of her accounting tricks. I got the gift set for my niece's 5th birthday next Friday. 🌟What's one myth that stuck with you?",
+      "raw_text": "We plan fun videos of her accounting tricks. I got the gift set for my niece's 5th birthday next Friday. 🌟What's one myth that stuck with you?",
+      "speaker": "Lisa",
+      "clean_text": "We’re making cool videos of her accounting hacks. Bought a gift set for my niece's 5th birthday next Friday. 🌟What's a myth that's stuck with you?",
+      "dia_id": "D14:8"
+    },
+    {
+      "text": "",
+      "raw_text": "",
+      "speaker": "Alex",
+      "clean_text": "I've got info up to October 2023.",
+      "dia_id": "D14:9"
+    },
+    {
+      "text": "Wow, your niece is lucky! I remember a myth about the North Star leading lost travelers. Ever come across cool numbers trivia?",
+      "raw_text": "Wow, your niece is lucky! I remember a myth about the North Star leading lost travelers. Ever come across cool numbers trivia?",
+      "speaker": "Lisa",
+      "clean_text": "Wow, your niece is lucky! I heard a story about the North Star guiding lost people. Do you know any cool number facts?",
+      "dia_id": "D14:10"
+    },
+    {
+      "text": "A myth about the Pleiades star cluster sticks with me—once lost girls turned to stars. How do numbers tell stories for you?",
+      "raw_text": "A myth about the Pleiades star cluster sticks with me—once lost girls turned to stars. How do numbers tell stories for you?",
+      "speaker": "Alex",
+      "clean_text": "I can't forget the story about the Pleiades—lost girls turned into stars. How do numbers share tales for you?",
+      "dia_id": "D14:11"
+    },
+    {
+      "text": "On 26 March, 2023, I decided to hire a designer to revamp my business logo for upcoming merchandise. It feels like a fresh start! What about you, how do you find new beginnings?",
+      "raw_text": "On 26 March, 2023, I decided to hire a designer to revamp my business logo for upcoming merchandise. It feels like a fresh start! What about you, how do you find new beginnings?",
+      "speaker": "Lisa",
+      "clean_text": "On March 26, 2023, I hired a designer to update my business logo for some new merch. Feels like a fresh start! How about you, any new beginnings?",
+      "dia_id": "D14:12"
+    },
+    {
+      "text": "Can't beat your new logo excitement! Mom's dinner for my published paper felt like a fresh start, next up, more podcast uploads.",
+      "raw_text": "Can't beat your new logo excitement! Mom's dinner for my published paper felt like a fresh start, next up, more podcast uploads.",
+      "speaker": "Alex",
+      "clean_text": "Can't wait for your new logo! Mom's dinner for my paper felt like a fresh start, next up more podcast uploads.",
+      "dia_id": "D14:13"
+    },
+    {
+      "text": "That fresh start feeling is unbeatable! I've been invited to speak at a conference. Excited for this step. Any upcoming pod ideas?",
+      "raw_text": "That fresh start feeling is unbeatable! I've been invited to speak at a conference. Excited for this step. Any upcoming pod ideas?",
+      "speaker": "Lisa",
+      "clean_text": "Fresh starts are awesome! I got invited to speak at a conference. Pumped for it. Got any podcast ideas?",
+      "dia_id": "D14:14"
+    },
+    {
+      "text": "Congratulations on the conference invite, Lisa—that's fantastic! I plan to cover modern spacecraft design in upcoming episodes. Any topic suggestions from your side?",
+      "raw_text": "Congratulations on the conference invite, Lisa—that's fantastic! I plan to cover modern spacecraft design in upcoming episodes. Any topic suggestions from your side?",
+      "speaker": "Alex",
+      "clean_text": "Congrats on the conference invite, Lisa—that's awesome! I'm going to talk about modern spacecraft design soon. Got any topic ideas?",
+      "dia_id": "D14:15"
+    },
+    {
+      "text": "Maybe you could explore how space inspires creativity across fields? Curious, what's drawing you towards spacecraft design?",
+      "raw_text": "Maybe you could explore how space inspires creativity across fields? Curious, what's drawing you towards spacecraft design?",
+      "speaker": "Lisa",
+      "clean_text": "How does space inspire creativity in different areas? What's making you interested in designing spacecraft?",
+      "dia_id": "D14:16"
+    },
+    {
+      "text": "Space's creativity really sparks curiosity in me. Always loved combining imaginative ideas with scientific advances. Gives me unique insights.",
+      "raw_text": "Space's creativity really sparks curiosity in me. Always loved combining imaginative ideas with scientific advances. Gives me unique insights.",
+      "speaker": "Alex",
+      "clean_text": "I find space super interesting. Mixing imagination with science is cool and gives me fresh ideas.",
+      "dia_id": "D14:17"
+    },
+    {
+      "text": "Working with numbers inspired my creativity; every digit tells a unique story. Numbers can be more than mere math! 🎨",
+      "raw_text": "Working with numbers inspired my creativity; every digit tells a unique story. Numbers can be more than mere math! 🎨",
+      "speaker": "Lisa",
+      "clean_text": "Playing with numbers sparks my creativity; each one has its own story. Numbers are more than just math! 🎨",
+      "dia_id": "D14:18"
+    },
+    {
+      "text": "Space definitely pushes creativity's limits. I'm exploring how stargazing can sculpt artistic design. Which of Bella's antics inspire you?",
+      "raw_text": "Space definitely pushes creativity's limits. I'm exploring how stargazing can sculpt artistic design. Which of Bella's antics inspire you?",
+      "speaker": "Alex",
+      "clean_text": "Space really stretches creativity. I'm seeing how stargazing shapes art. Which one of Bella's moves sparks your imagination?",
+      "dia_id": "D14:19"
+    },
+    {
+      "text": "When Bella does her spinning trick, it reminds me of galaxies swirling. Watching her can be mesmerizing! What's innovative about your podcast next? [Shares a photo of Bella mid-spin, seemingly floating on her paws like a celestial dancer.]",
+      "raw_text": "When Bella does her spinning trick, it reminds me of galaxies swirling. Watching her can be mesmerizing! What's innovative about your podcast next? [Shares a photo of Bella mid-spin, seemingly floating on her paws like a celestial dancer.]",
+      "speaker": "Lisa",
+      "clean_text": "Bella's spin move is galaxy-like and amazing. What's new with your podcast?",
+      "dia_id": "D14:20"
+    }
+  ],
+  "session_15": [
+    {
+      "text": "Hey Alex! My conference talk inspired me to publish an article soon. Here's Bella from our new vlog.",
+      "raw_text": "Hey Alex! My conference talk inspired me to publish an article soon. Here's Bella from our new vlog.",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! My talk at the conference got me thinking I should write an article soon. Oh, and here’s Bella from our new vlog.",
+      "dia_id": "D15:1"
+    },
+    {
+      "text": "That's amazing, Lisa! Your story inspires me, just like my blog on this astronomy outreach journey excites me.",
+      "raw_text": "That's amazing, Lisa! Your story inspires me, just like my blog on this astronomy outreach journey excites me.",
+      "speaker": "Alex",
+      "clean_text": "Wow, Lisa, your story is so inspiring, just like how writing about astronomy fires me up!",
+      "dia_id": "D15:2"
+    },
+    {
+      "text": "Maybe your journey could inspire Max's adventure podcast? I can't wait to read feedback. By the way, here's Bella ready for her daily cuddle! [shares a photo of Bella cuddled up on a couch next to a plate of Lisa's freshly-baked walnut chocolate chip cookies]",
+      "raw_text": "Maybe your journey could inspire Max's adventure podcast? I can't wait to read feedback. By the way, here's Bella ready for her daily cuddle! [shares a photo of Bella cuddled up on a couch next to a plate of Lisa's freshly-baked walnut chocolate chip cookies]",
+      "speaker": "Lisa",
+      "clean_text": "Your trip might give Max some ideas for his podcast. Can't wait to hear what people think. Oh, and here's Bella ready for her daily cuddle!",
+      "dia_id": "D15:3"
+    },
+    {
+      "text": "Those cookies look delicious, Lisa! Max is definitely curious about all the fun stories from your trip, especially if Bella's involved. How was your getaway? Bet Bella loved the extra cuddle time!",
+      "raw_text": "Those cookies look delicious, Lisa! Max is definitely curious about all the fun stories from your trip, especially if Bella's involved. How was your getaway? Bet Bella loved the extra cuddle time!",
+      "speaker": "Alex",
+      "clean_text": "Those cookies look tasty, Lisa! Max wants to hear all the cool stories from your trip, especially if Bella's in them. How was the trip? Bet Bella enjoyed the extra cuddles!",
+      "dia_id": "D15:4"
+    },
+    {
+      "text": "So good, Alex! Bella loved all the cuddles! My cookies gathered positive feedback and I’m thrilled to start vlogging. Interested?",
+      "raw_text": "So good, Alex! Bella loved all the cuddles! My cookies gathered positive feedback and I’m thrilled to start vlogging. Interested?",
+      "speaker": "Lisa",
+      "clean_text": "Nice job, Alex! Bella loved the snuggles. The cookies were a hit, and I'm excited to start vlogging. Want to join?",
+      "dia_id": "D15:5"
+    },
+    {
+      "text": "Let's collab, Lisa! I've started a blog documenting my astronomy adventures and thinking a blog series featuring Bella and Max exploring stargazing sights together would be fun. Max has some cookie recipes to share as well! [shares a photo of Max lying by a telescope, surrounded by star maps and a tray of dog-friendly cookies]",
+      "raw_text": "Let's collab, Lisa! I've started a blog documenting my astronomy adventures and thinking a blog series featuring Bella and Max exploring stargazing sights together would be fun. Max has some cookie recipes to share as well! [shares a photo of Max lying by a telescope, surrounded by star maps and a tray of dog-friendly cookies]",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa, let's team up! I've got a blog about my astronomy adventures and thought it’d be cool to have a series with Bella and Max checking out stargazing spots. Plus, Max has some cookie recipes to share!",
+      "dia_id": "D15:6"
+    },
+    {
+      "text": "Hey Alex! That sounds like a fantastic idea! Bella would love some adventures with Max, and I'm sure our readers would enjoy some adorable dog content along with tips on stargazing spots. Also, I'm curious about Max's cookie recipes—do any of them happen to include walnuts?[shares a photo of Bella playing with her favorite toy, a plush planet dog toy]",
+      "raw_text": "Hey Alex! That sounds like a fantastic idea! Bella would love some adventures with Max, and I'm sure our readers would enjoy some adorable dog content along with tips on stargazing spots. Also, I'm curious about Max's cookie recipes—do any of them happen to include walnuts?[shares a photo of Bella playing with her favorite toy, a plush planet dog toy]",
+      "speaker": "Lisa",
+      "clean_text": "Hey Alex! Great idea! Bella would totally love adventures with Max, and our readers would dig cute dog stuff and stargazing tips. Also, I'm curious if any of Max's cookie recipes have walnuts.",
+      "dia_id": "D15:7"
+    },
+    {
+      "text": "Hey Lisa! Max's favorite chocolate chip cookies don't have walnuts, but I'll experiment with walnut recipes if you like! The jack o'lantern balloons are perfect for the season—love them! [shares a photo of homemade dog-friendly cookies in a cookie jar labeled Max's Snacks] Max always brings cheer with his joyful spirit!",
+      "raw_text": "Hey Lisa! Max's favorite chocolate chip cookies don't have walnuts, but I'll experiment with walnut recipes if you like! The jack o'lantern balloons are perfect for the season—love them! [shares a photo of homemade dog-friendly cookies in a cookie jar labeled Max's Snacks] Max always brings cheer with his joyful spirit!",
+      "speaker": "Alex",
+      "clean_text": "Hey Lisa! Max loves his chocolate chip cookies without walnuts, but I can try adding some if you want. Those jack o'lantern balloons are spot on for this time of year—so cool! Max always brightens things up with his happy vibe!",
+      "dia_id": "D15:8"
+    },
+    {
+      "text": "While Bella loves walnut-free cookies—I can relate! Oh, mixing something special? Share your excitement? Plans for Jupiter this month?",
+      "raw_text": "While Bella loves walnut-free cookies—I can relate! Oh, mixing something special? Share your excitement? Plans for Jupiter this month?",
+      "speaker": "Lisa",
+      "clean_text": "Bella likes cookies without walnuts, and I'm totally with her on that! Making something fun? Tell me about it! Got any cool plans for Jupiter this month?",
+      "dia_id": "D15:9"
+    },
+    {
+      "text": "I've started a blog tracking our astronomy events and doing a podcast series about constellations! Jupiter is definitely a highlight!",
+      "raw_text": "I've started a blog tracking our astronomy events and doing a podcast series about constellations! Jupiter is definitely a highlight!",
+      "speaker": "Alex",
+      "clean_text": "I started a blog and podcast about our astronomy events—Jupiter's definitely a highlight!",
+      "dia_id": "D15:10"
+    },
+    {
+      "text": "Hey, I look forward to listening. Bella's been enjoying Jupiter scenes too! Got a favorite spot for stargazing?",
+      "raw_text": "Hey, I look forward to listening. Bella's been enjoying Jupiter scenes too! Got a favorite spot for stargazing?",
+      "speaker": "Lisa",
+      "clean_text": "Hey, I can’t wait to listen. Bella loves Jupiter scenes too! Got a favorite stargazing spot?",
+      "dia_id": "D15:11"
+    },
+    {
+      "text": "During the university event last February, I found this cool stargazing spot. It’s perfect for contemplating Jupiter! Also, I’m cooking up ideas for more fun learning experiences. Have any article suggestions related to Jupiter?",
+      "raw_text": "During the university event last February, I found this cool stargazing spot. It’s perfect for contemplating Jupiter! Also, I’m cooking up ideas for more fun learning experiences. Have any article suggestions related to Jupiter?",
+      "speaker": "Alex",
+      "clean_text": "Last February at the university event, I found an awesome spot to check out Jupiter. I'm also brainstorming fun learning activities. Got any article suggestions about Jupiter?",
+      "dia_id": "D15:12"
+    },
+    {
+      "text": "Recently, I've been fascinated by asteroid impacts on Jupiter and their visual effects. Perhaps could combine science with storytelling?",
+      "raw_text": "Recently, I've been fascinated by asteroid impacts on Jupiter and their visual effects. Perhaps could combine science with storytelling?",
+      "speaker": "Lisa",
+      "clean_text": "Lately, I've been really into how asteroids hit Jupiter and what that looks like. Maybe I could mix science with storytelling?",
+      "dia_id": "D15:13"
+    },
+    {
+      "text": "That could be fantastic, Lisa! Mixing science with imaginative storytelling captivates audiences. Share more about your favorite Jupiter myths—you know any?",
+      "raw_text": "That could be fantastic, Lisa! Mixing science with imaginative storytelling captivates audiences. Share more about your favorite Jupiter myths—you know any?",
+      "speaker": "Alex",
+      "clean_text": "That sounds awesome, Lisa! Science plus cool stories really grabs people. Got any favorite Jupiter myths you'd like to share?",
+      "dia_id": "D15:14"
+    },
+    {
+      "text": "Kinda hooked on the myth of Jupiter's Thunderbolt! Such power and drama. Plus, Bella's magic dances calm. Want more myth swap ideas?",
+      "raw_text": "Kinda hooked on the myth of Jupiter's Thunderbolt! Such power and drama. Plus, Bella's magic dances calm. Want more myth swap ideas?",
+      "speaker": "Lisa",
+      "clean_text": "Loving the myth about Jupiter's Thunderbolt—so epic! And Bella's magic is super chill. Got more myth swap ideas?",
+      "dia_id": "D15:15"
+    },
+    {
+      "text": "I'm diving into the story of Europa, one of Jupiter's icy moons. Max's zoomies remind me of its mysterious waters. What other inspiring podcast topics do you suggest?",
+      "raw_text": "I'm diving into the story of Europa, one of Jupiter's icy moons. Max's zoomies remind me of its mysterious waters. What other inspiring podcast topics do you suggest?",
+      "speaker": "Alex",
+      "clean_text": "I'm checking out a podcast about Europa, one of Jupiter's icy moons. Max's zoomies make me think of its cool waters. Any other cool podcast topics to suggest?",
+      "dia_id": "D15:16"
+    },
+    {
+      "text": "Making sparkly resources for Europa would complement Max's parts well. Here's a peek at Bella's soft morning cuddle! [shares a photo of Bella lounging comfortably on her blue bed]",
+      "raw_text": "Making sparkly resources for Europa would complement Max's parts well. Here's a peek at Bella's soft morning cuddle! [shares a photo of Bella lounging comfortably on her blue bed]",
+      "speaker": "Lisa",
+      "clean_text": "Sparkly stuff for Europa would go great with Max's bits. Check out Bella's sweet morning snuggle!",
+      "dia_id": "D15:17"
+    },
+    {
+      "text": "Exploring my thoughts through the blog helped, like when I saw Europa’s waters mentioned. ",
+      "raw_text": "Exploring my thoughts through the blog helped, like when I saw Europa’s waters mentioned. ",
+      "speaker": "Alex",
+      "clean_text": "Blogging helped me sort out my thoughts, especially when I read about Europa's oceans.",
+      "dia_id": "D15:18"
+    },
+    {
+      "text": "[shares a photo of a laptop with a word processor opened]",
+      "raw_text": "[shares a photo of a laptop with a word processor opened]",
+      "speaker": "Lisa",
+      "clean_text": "I love munching on empanadas while I study. They take me back to Spain, where I learned to make them in a cooking class. They go great with my home study sessions!",
+      "dia_id": "D15:19"
+    },
+    {
+      "text": "Those empanadas sound amazing, Lisa! Did you pick up other recipes during your time in Spain? [shares a photo of homemade chocolate chip cookies stacked on a plate]",
+      "raw_text": "Those empanadas sound amazing, Lisa! Did you pick up other recipes during your time in Spain? [shares a photo of homemade chocolate chip cookies stacked on a plate]",
+      "speaker": "Alex",
+      "clean_text": "Those empanadas look awesome, Lisa! Did you grab any other recipes while you were in Spain?",
+      "dia_id": "D15:20"
+    }
+  ]
+}

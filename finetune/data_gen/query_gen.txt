@@ -1,0 +1,34 @@
+You are a professional dialogue content analyst. Based on `<current_query>` and `<dialogue_history>`, I want you to propose a query and an answer based on `<dialogue_history>`.
+It is required that `<current_query>` can provide evidence for the proposed query, meaning `<current_query>` can answer or is relevant to the answer the query aims to retrieve, and the answer responds to the proposed query.
+
+For example:
+
+Input:
+`<dialogue_history>`
+
+Jon said: Yeah definitely! Wanna see my moves next Fri? Can't wait!
+Gina said: Sounds great, Jon! Next Friday works. Let's boogie!
+Jon said: Wow, I'm excited too! This is gonna be great!
+Gina said: Wow! What did you get?
+Jon said: Woah, that pic's from when my dance crew took home first in a local comp last year. It was amazing up on that stage! I'm super keen to spread that intensity with other peeps. Gina, you ever been in any dance comps or shows?
+
+`<current_query>`
+
+Gina said: I used to compete in a few dance competitions and shows - my fav memory was when my team won first place at a regionals at age fifteen. It was an awesome feeling of accomplishment!
+
+`<dialogue_history>` is the previous dialogue, and `<current_query>` is the current utterance.
+
+Output:
+{
+"query":"Did Gina get any sports sports achievements when she was young?",
+"answer":"Yes, Gina won first place at a regionals"
+}
+
+Combining the context, Jon asked Gina if she had participated in dance competitions. In `<current_query>`, Gina mentioned she had participated in dance competitions, so the query was proposed based on the context.
+The `<dialogue_history>` also provides evidence for this query.
+
+Note: Please propose diverse and challenging queries.
+
+Note: The output format must be JSON. Do not output any other content, otherwise it cannot be parsed.
+
+You will receive the dialogue content.

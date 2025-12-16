@@ -1,0 +1,2132 @@
+{
+  "session_1": [
+    {
+      "text": "Hey Jake, nice to meet you! Last Saturday, I spent the day fishing at the lake. It's my favorite weekend activity. What do you like doing to unwind?",
+      "raw_text": "Hey Jake, nice to meet you! Last Saturday, I spent the day fishing at the lake. It's my favorite weekend activity. What do you like doing to unwind?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, great to meet you! I went fishing at the lake last Saturday, it’s my favorite thing to do on weekends. How do you chill out?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "That's awesome, Mike! I play football for my college team. Played last Friday, do you like to watch football?",
+      "raw_text": "That's awesome, Mike! I play football for my college team. Played last Friday, do you like to watch football?",
+      "speaker": "Jake",
+      "clean_text": "Awesome, Mike! I'm on my college football team. Played last Friday. Do you like watching football?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Hey, that sounds fantastic! I don't follow football closely, but I love a good game on TV with a cheeseburger. Speaking of interests, I recently invested in some vintage car restoration tools. Ever work on cars?",
+      "raw_text": "Hey, that sounds fantastic! I don't follow football closely, but I love a good game on TV with a cheeseburger. Speaking of interests, I recently invested in some vintage car restoration tools. Ever work on cars?",
+      "speaker": "Mike",
+      "clean_text": "Hey, that sounds awesome! I'm not super into football, but I love catching a good game on TV with a cheeseburger. By the way, I just picked up some tools for fixing up old cars. Have you ever worked on cars?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Oh, never worked on cars, but sounds cool! Last month, helped a friend renovate his room. Any success with car fixing so far?",
+      "raw_text": "Oh, never worked on cars, but sounds cool! Last month, helped a friend renovate his room. Any success with car fixing so far?",
+      "speaker": "Jake",
+      "clean_text": "Never worked on cars, but sounds fun! Helped a buddy with his room last month. Had any luck with the car fixing?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Not quite yet—I'm just starting out. I can't wait to restore a vintage car, though. Got any tips for starting?",
+      "raw_text": "Not quite yet—I'm just starting out. I can't wait to restore a vintage car, though. Got any tips for starting?",
+      "speaker": "Mike",
+      "clean_text": "Not yet—I'm just getting started. Excited to fix up a vintage car. Any beginner tips?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "Sounds exciting, Mike! I'd say take your time and enjoy the process. Any particular car model you're fixing?",
+      "raw_text": "Sounds exciting, Mike! I'd say take your time and enjoy the process. Any particular car model you're fixing?",
+      "speaker": "Jake",
+      "clean_text": "Wow, Mike, that's awesome! Just enjoy the ride. What car are you working on?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "I'm hoping to work on restoring a 1965 Ford Mustang. Dreamt of it since I was a kid. Any unforgettable projects?",
+      "raw_text": "I'm hoping to work on restoring a 1965 Ford Mustang. Dreamt of it since I was a kid. Any unforgettable projects?",
+      "speaker": "Mike",
+      "clean_text": "I'm hoping to fix up a '65 Mustang. It's been a dream since I was a kid. Done any cool projects like that?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "That's such a classic choice! No major projects like that, just focused on through a few healthy recipes recently. I’ll drop by next week with some smoked salmon dishes if you'd like! Got any favorite recipes yourself?",
+      "raw_text": "That's such a classic choice! No major projects like that, just focused on through a few healthy recipes recently. I’ll drop by next week with some smoked salmon dishes if you'd like! Got any favorite recipes yourself?",
+      "speaker": "Jake",
+      "clean_text": "That's a classic choice! Just been trying out some healthy recipes lately. I'll bring over some smoked salmon dishes next week if you're up for it. Got any favorite recipes?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "That sounds delicious, Jake! Love simple cheeseburgers personally. Curious though, what drives your choice for healthy recipes? Here's the '65 Mustang I'm dreaming of fixing. [shares a photo of a beat-up '65 Mustang in need of restoration]",
+      "raw_text": "That sounds delicious, Jake! Love simple cheeseburgers personally. Curious though, what drives your choice for healthy recipes? Here's the '65 Mustang I'm dreaming of fixing. [shares a photo of a beat-up '65 Mustang in need of restoration]",
+      "speaker": "Mike",
+      "clean_text": "Those burgers sound yum, Jake! I really dig basic cheeseburgers. But hey, why do you go for healthy recipes? Check out this '65 Mustang I'm itching to fix up.",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Those cheeseburgers do sound delicious, Mike! I try to eat healthy because it keeps me energized for football and studying. Plus, experimenting with seafood is a fun way to get creative with cooking! That '65 Mustang looks awesome—what's the first thing you're planning to fix on it?",
+      "raw_text": "Those cheeseburgers do sound delicious, Mike! I try to eat healthy because it keeps me energized for football and studying. Plus, experimenting with seafood is a fun way to get creative with cooking! That '65 Mustang looks awesome—what's the first thing you're planning to fix on it?",
+      "speaker": "Jake",
+      "clean_text": "Those cheeseburgers sound yum, Mike! I stick to healthy stuff to stay pumped for football and study. Trying out seafood is a cool way to mix up cooking! That '65 Mustang is sweet—what's your first fix going to be?",
+      "dia_id": "D1:10"
+    },
+    {
+      "text": "The first fix will be working on the engine. Thinking of restoring practical functionality, but boy, that seafood's intrigued me! What's your favorite dish for motivation, Jake?",
+      "raw_text": "The first fix will be working on the engine. Thinking of restoring practical functionality, but boy, that seafood's intrigued me! What's your favorite dish for motivation, Jake?",
+      "speaker": "Mike",
+      "clean_text": "I'm fixing the engine first. Hoping to make it work better, but man, that seafood looks tempting! What's your go-to dish for some motivation, Jake?",
+      "dia_id": "D1:11"
+    },
+    {
+      "text": "When I need motivation, I whip up a killer grilled salmon—keeps me focused for big games! Wanna see my football gear? [Shares a photo of a football with the college team logo, some cleats, and a pair of sports sunglasses on grass.] 貶",
+      "raw_text": "When I need motivation, I whip up a killer grilled salmon—keeps me focused for big games! Wanna see my football gear? [Shares a photo of a football with the college team logo, some cleats, and a pair of sports sunglasses on grass.] 貶",
+      "speaker": "Jake",
+      "clean_text": "When I need a boost, I grill some salmon—gets me in the zone for games! Want to check out my football gear?",
+      "dia_id": "D1:12"
+    },
+    {
+      "text": "Grilled salmon is a great choice for a healthy meal before a game! Your team looks intense in that photo—what's your strategy for the upcoming match? Want to swing by for a cookout this weekend?",
+      "raw_text": "Grilled salmon is a great choice for a healthy meal before a game! Your team looks intense in that photo—what's your strategy for the upcoming match? Want to swing by for a cookout this weekend?",
+      "speaker": "Mike",
+      "clean_text": "Grilled salmon is perfect for a pre-game meal! Your team looks pumped in that pic—got any game plans? How about a BBQ at my place this weekend?",
+      "dia_id": "D1:13"
+    },
+    {
+      "text": "A BBQ sounds perfect this weekend! Let's catch up around the grill. Could I bring my sister along? Also, thinking of whipping up my famous salmon kebabs. You're in for a treat!",
+      "raw_text": "A BBQ sounds perfect this weekend! Let's catch up around the grill. Could I bring my sister along? Also, thinking of whipping up my famous salmon kebabs. You're in for a treat!",
+      "speaker": "Jake",
+      "clean_text": "BBQ this weekend? Sounds awesome! Mind if I bring my sister? I'm thinking of making my salmon kebabs. You'll love them!",
+      "dia_id": "D1:14"
+    },
+    {
+      "text": "Sure, bring her along! I’ll grill the cheeseburgers and we can chat cars. Ever road-tripped with your sister?",
+      "raw_text": "Sure, bring her along! I’ll grill the cheeseburgers and we can chat cars. Ever road-tripped with your sister?",
+      "speaker": "Mike",
+      "clean_text": "Sure, bring her! I'll cook some burgers and we can talk cars. Ever hit the road with your sister?",
+      "dia_id": "D1:15"
+    },
+    {
+      "text": "Yeah, we road-tripped to aunt's lake house over the summer! Megan loved the drive. Boat adventures will be fun![shares a photo of Jake and Megan posing by the lake] Got any travel spots in mind soon?",
+      "raw_text": "Yeah, we road-tripped to aunt's lake house over the summer! Megan loved the drive. Boat adventures will be fun![shares a photo of Jake and Megan posing by the lake] Got any travel spots in mind soon?",
+      "speaker": "Jake",
+      "clean_text": "Hey, we drove to my aunt's lake house this summer! Megan loved it. Looking forward to boating! Any trips planned soon?",
+      "dia_id": "D1:16"
+    },
+    {
+      "text": "Hey Jake, that sounds like a fun trip! The lake looks beautiful. I bet boating was a blast. I don't have any trips planned soon, but I might go fishing at my usual spot this weekend. Do you enjoy fishing too?",
+      "raw_text": "Hey Jake, that sounds like a fun trip! The lake looks beautiful. I bet boating was a blast. I don't have any trips planned soon, but I might go fishing at my usual spot this weekend. Do you enjoy fishing too?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, that trip sounds awesome! The lake looks great. Bet boating was fun. No trips for me yet, but I might hit my fishing spot this weekend. Do you like fishing?",
+      "dia_id": "D1:17"
+    },
+    {
+      "text": "I'm no expert, but I enjoy it when I get the chance. Megan's quite the fishing fan though! Found any great fishing spots nearby?",
+      "raw_text": "I'm no expert, but I enjoy it when I get the chance. Megan's quite the fishing fan though! Found any great fishing spots nearby?",
+      "speaker": "Jake",
+      "clean_text": "I’m not an expert, but I like it when I get the chance. Megan loves fishing though! Found any good spots around here?",
+      "dia_id": "D1:18"
+    },
+    {
+      "text": "I've got a perfect fishing spot at the local lake. It's just so peaceful there. Megan should definitely join us sometime! Do you and your friends often go out fishing?",
+      "raw_text": "I've got a perfect fishing spot at the local lake. It's just so peaceful there. Megan should definitely join us sometime! Do you and your friends often go out fishing?",
+      "speaker": "Mike",
+      "clean_text": "Got a great fishing spot at the lake; it's super chill. Megan should come with us one day! Do you guys often fish?",
+      "dia_id": "D1:19"
+    },
+    {
+      "text": "She'd love that, Mike! Fishing’s nostalgic since our dad always took us. Weekend barbecues with family were legendary! Still do you fish often? [shares a photo of a child holding a small fish with their dad, with the caption: \"Fishing trip with dad when I was eight\"]",
+      "raw_text": "She'd love that, Mike! Fishing’s nostalgic since our dad always took us. Weekend barbecues with family were legendary! Still do you fish often? [shares a photo of a child holding a small fish with their dad, with the caption: \"Fishing trip with dad when I was eight\"]",
+      "speaker": "Jake",
+      "clean_text": "She'd love it, Mike! Fishing brings back memories of dad. Family barbecues were the best! Do you still fish a lot?",
+      "dia_id": "D1:20"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "I had a great time trying a new gourmet cheeseburger recipe last Tuesday. Also, started acquiring tools to restore cars. Planning my dream project! Ever thought of customizing a car once?",
+      "raw_text": "I had a great time trying a new gourmet cheeseburger recipe last Tuesday. Also, started acquiring tools to restore cars. Planning my dream project! Ever thought of customizing a car once?",
+      "speaker": "Mike",
+      "clean_text": "Had fun making a new cheeseburger recipe last Tuesday. Also, got some tools to fix up cars. Starting my dream project! Ever wanted to customize a car?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "Just came back from an amazing seafood weekend with Megan. Tried a local calamari dish. Let's meet soon!",
+      "raw_text": "Just came back from an amazing seafood weekend with Megan. Tried a local calamari dish. Let's meet soon!",
+      "speaker": "Jake",
+      "clean_text": "Just got back from a fun seafood weekend with Megan. Tried some local calamari. Let's catch up soon!",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Sounds delicious, Jake! Restoring a Mustang like a gleaming vehicle would be a dream. What's next on your fish dish list?",
+      "raw_text": "Sounds delicious, Jake! Restoring a Mustang like a gleaming vehicle would be a dream. What's next on your fish dish list?",
+      "speaker": "Mike",
+      "clean_text": "Sounds yummy, Jake! Fixing up a Mustang sounds like a dream. What's next on your list of fish dishes?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "The calamari was incredible. I'm attempting a seabass dish next. Any new fishing spots recommended for fresh catches?",
+      "raw_text": "The calamari was incredible. I'm attempting a seabass dish next. Any new fishing spots recommended for fresh catches?",
+      "speaker": "Jake",
+      "clean_text": "The calamari was awesome. Next, I'm trying seabass. Got any tips on good fishing spots?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "My top fishing spot's peaceful. Went last week after sharing my Mustang dream with coworkers. Ever fished alone at sunrise?",
+      "raw_text": "My top fishing spot's peaceful. Went last week after sharing my Mustang dream with coworkers. Ever fished alone at sunrise?",
+      "speaker": "Mike",
+      "clean_text": "My favorite fishing spot is chill. I went last week after telling my coworkers about my Mustang dream. Have you ever fished alone at sunrise?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "I've actually never tried fishing alone at sunrise, though it sounds peaceful. Maybe that’s something Megan and I should plan.",
+      "raw_text": "I've actually never tried fishing alone at sunrise, though it sounds peaceful. Maybe that’s something Megan and I should plan.",
+      "speaker": "Jake",
+      "clean_text": "I’ve never fished alone at sunrise, but it sounds chill. Maybe Megan and I should try it.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "It's truly peaceful at sunrise - a real break from the world. Made a new cheeseburger Tuesday. Wanna try grilling sometime?",
+      "raw_text": "It's truly peaceful at sunrise - a real break from the world. Made a new cheeseburger Tuesday. Wanna try grilling sometime?",
+      "speaker": "Mike",
+      "clean_text": "Sunrise is so chill—a nice escape. Made a cheeseburger Tuesday. Wanna grill together soon?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Hey Mike! I’d love to grill soon, especially sharing Chicago’s crisp seabass recipe. Megan’s excited too! What’s your cheeseburger secret?",
+      "raw_text": "Hey Mike! I’d love to grill soon, especially sharing Chicago’s crisp seabass recipe. Megan’s excited too! What’s your cheeseburger secret?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike! Let’s BBQ soon and try that Chicago seabass. Megan's in! What's your burger trick?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Chicago seabass sounds perfect! Last Tuesday's secret: sautéed onions in Worcestershire sauce. Planning BBQ next weekend. Join us?",
+      "raw_text": "Chicago seabass sounds perfect! Last Tuesday's secret: sautéed onions in Worcestershire sauce. Planning BBQ next weekend. Join us?",
+      "speaker": "Mike",
+      "clean_text": "Chicago seabass is the way to go! Last Tuesday's trick: sautéed onions in Worcestershire sauce. We're doing a BBQ next weekend. Wanna come?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "That sounds amazing! I'll bring the seared seabass. Megan loves your chil vibe at BBQs too. What's your drink pick?",
+      "raw_text": "That sounds amazing! I'll bring the seared seabass. Megan loves your chil vibe at BBQs too. What's your drink pick?",
+      "speaker": "Jake",
+      "clean_text": "That sounds awesome! I'll bring the seared seabass. Megan loves your chill vibe at BBQs too. What drink should I bring?",
+      "dia_id": "D2:10"
+    },
+    {
+      "text": "Bring your favorite beer! Whetted mustard hot sauce pairs well with my cheesy burgers.",
+      "raw_text": "Bring your favorite beer! Whetted mustard hot sauce pairs well with my cheesy burgers.",
+      "speaker": "Mike",
+      "clean_text": "Bring your favorite beer! Mustard hot sauce goes great with my cheeseburgers.",
+      "dia_id": "D2:11"
+    },
+    {
+      "text": "Let's make it memorable with beers and seabass. [shares photo of a dish with seared seabass garnished with parsley]",
+      "raw_text": "Let's make it memorable with beers and seabass. [shares photo of a dish with seared seabass garnished with parsley]",
+      "speaker": "Jake",
+      "clean_text": "Let's make it fun with some beers and seabass.",
+      "dia_id": "D2:12"
+    },
+    {
+      "text": "That seabass looks amazing, Jake! Are you planning to grill it or cook it differently? Megan enjoying the BBQ is perfect!",
+      "raw_text": "That seabass looks amazing, Jake! Are you planning to grill it or cook it differently? Megan enjoying the BBQ is perfect!",
+      "speaker": "Mike",
+      "clean_text": "Wow, Jake, that seabass looks awesome! Are you grilling it or trying something new? Can't wait for Megan to enjoy the BBQ!",
+      "dia_id": "D2:13"
+    },
+    {
+      "text": "I’m thinking of grilling it with lemon and herbs for flavor. Megan is excited for the BBQ! You ready for stories about our seafood weekend?",
+      "raw_text": "I’m thinking of grilling it with lemon and herbs for flavor. Megan is excited for the BBQ! You ready for stories about our seafood weekend?",
+      "speaker": "Jake",
+      "clean_text": "I'm gonna grill it with lemon and herbs. Megan can't wait for the BBQ! Ready for some seafood weekend stories?",
+      "dia_id": "D2:14"
+    },
+    {
+      "text": "I’d love to hear those stories! Last Friday at work, shared my Mustang dream during lunch. Exciting times ahead!",
+      "raw_text": "I’d love to hear those stories! Last Friday at work, shared my Mustang dream during lunch. Exciting times ahead!",
+      "speaker": "Mike",
+      "clean_text": "I'm excited to hear those stories! I told my Mustang dream last Friday during lunch. Can't wait for what's coming!",
+      "dia_id": "D2:15"
+    },
+    {
+      "text": "At the restaurant, Megan recalled Dad teaching her fishing. It made me emotional and appreciate those precious memories.",
+      "raw_text": "At the restaurant, Megan recalled Dad teaching her fishing. It made me emotional and appreciate those precious memories.",
+      "speaker": "Jake",
+      "clean_text": "At the restaurant, Megan remembered Dad teaching her fishing. It made me teary and grateful for those good times.",
+      "dia_id": "D2:16"
+    },
+    {
+      "text": "I get that completely. My dad taught me mechanics that I'd cherish forever. Grateful for every moment like charity. [END]",
+      "raw_text": "I get that completely. My dad taught me mechanics that I'd cherish forever. Grateful for every moment like charity. [END]",
+      "speaker": "Mike",
+      "clean_text": "I get that completely. My dad taught me mechanics that I'd cherish forever. Grateful for every moment like charity. ",
+      "dia_id": "D2:17"
+    },
+    {
+      "text": "Maybe one day we should all head to that serene lake and share some fishing experiences from our dads. Game on? [photo of Jake and Megan fishing with big smiles back at the dock]",
+      "raw_text": "Maybe one day we should all head to that serene lake and share some fishing experiences from our dads. Game on? [photo of Jake and Megan fishing with big smiles back at the dock]",
+      "speaker": "Jake",
+      "clean_text": "We should hit that chill lake sometime and swap some dad fishing stories. You in?",
+      "dia_id": "D2:18"
+    },
+    {
+      "text": "Absolutely, Jake! I'd love to exchange stories at the lake. Thinking this connection shares ideal dander relationships and strength-- these memories. How's next month sound?",
+      "raw_text": "Absolutely, Jake! I'd love to exchange stories at the lake. Thinking this connection shares ideal dander relationships and strength-- these memories. How's next month sound?",
+      "speaker": "Mike",
+      "clean_text": "Sure thing, Jake! Can't wait to swap stories at the lake. Sounds like this could be a good way to connect and make some awesome memories. How about next month?",
+      "dia_id": "D2:19"
+    },
+    {
+      "text": "There's a titan new fishing reel I absolutely have to try next month! Megan's seriously into sunset fishing—it'll be a great trip! [shares a picture of a sunset vantage point on a subtly illuminated lake with fishing gear side-draped]",
+      "raw_text": "There's a titan new fishing reel I absolutely have to try next month! Megan's seriously into sunset fishing—it'll be a great trip! [shares a picture of a sunset vantage point on a subtly illuminated lake with fishing gear side-draped]",
+      "speaker": "Jake",
+      "clean_text": "I can't wait to try this awesome new fishing reel next month! Megan's super into sunset fishing, so it'll be a fun trip!",
+      "dia_id": "D2:20"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Hey Mike! Exciting news! After a recent seafood restaurant trip with Megan, I tried a new recipe for friends. We loved it! [Shares a photo of a beautifully plated seafood dish garnished with fresh herbs and lemon slices.] What about you? Any updates on that classic Mustang restoration or your latest fishing expeditions?",
+      "raw_text": "Hey Mike! Exciting news! After a recent seafood restaurant trip with Megan, I tried a new recipe for friends. We loved it! [Shares a photo of a beautifully plated seafood dish garnished with fresh herbs and lemon slices.] What about you? Any updates on that classic Mustang restoration or your latest fishing expeditions?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike! Guess what? After hitting a seafood place with Megan, I tried out a new recipe with some friends, and it was a hit! How about you? Any news on the Mustang or your fishing trips?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Got some news! A colleague mentioned there's a vintage beauty - a '65 Mustang for sale! Last weekend, I organized a fishing trip with my mechanic buddies to enjoy some laughs and bond. Can't wait for this weekend's BBQ though! Loved the shrimp photo. Did Megan join the fun?",
+      "raw_text": "Got some news! A colleague mentioned there's a vintage beauty - a '65 Mustang for sale! Last weekend, I organized a fishing trip with my mechanic buddies to enjoy some laughs and bond. Can't wait for this weekend's BBQ though! Loved the shrimp photo. Did Megan join the fun?",
+      "speaker": "Mike",
+      "clean_text": "Hey, guess what? A coworker said there's a '65 Mustang up for grabs.  Last weekend, I went fishing with my mechanic friends for some laughs. Looking forward to this weekend's BBQ! That shrimp pic was awesome. Did Megan make it?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Although Megan didn't make that, we both got inspired from our restaurant trip. What's your prime fish recipe we'll try next week?",
+      "raw_text": "Although Megan didn't make that, we both got inspired from our restaurant trip. What's your prime fish recipe we'll try next week?",
+      "speaker": "Jake",
+      "clean_text": "Megan didn't make that, but we got inspired by our restaurant trip. What's your best fish recipe to try next week?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "You've gotta try testing crispy pan-fried trout; my go-to! Worth pic sharing later! How was the restaurant trip in detail?",
+      "raw_text": "You've gotta try testing crispy pan-fried trout; my go-to! Worth pic sharing later! How was the restaurant trip in detail?",
+      "speaker": "Mike",
+      "clean_text": "Try the crispy pan-fried trout—it's my favorite! Definitely worth snapping a pic. How was the restaurant?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "The restaurant was fantastic! Megan and I were blown away by the different seafood flavors. I can't wait to revisit!",
+      "raw_text": "The restaurant was fantastic! Megan and I were blown away by the different seafood flavors. I can't wait to revisit!",
+      "speaker": "Jake",
+      "clean_text": "The restaurant was awesome! Megan and I loved the seafood. Can't wait to go back!",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Do you frequent seafood joints? Fishing with coworkers recalls my dream—to fix up that '65 Mustang. It keeps me yearning for simpler pleasures.",
+      "raw_text": "Do you frequent seafood joints? Fishing with coworkers recalls my dream—to fix up that '65 Mustang. It keeps me yearning for simpler pleasures.",
+      "speaker": "Mike",
+      "clean_text": "Do you like seafood places? Fishing with coworkers makes me think about fixing up that '65 Mustang. It makes me long for simpler things.",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "I totally get that, Mike. Sometimes, I just enjoy a quiet moment, reliving our fishing memories with Dad and Megan. Transitioning now, we're actually planning a seafood road trip, exploring local dishes across neighboring states. I imagine this trip might evoke a sense of nostalgia and some new seafood discoveries for both Megan and me. Do hold onto those restoration goals too. What's keeping you inspired these days?",
+      "raw_text": "I totally get that, Mike. Sometimes, I just enjoy a quiet moment, reliving our fishing memories with Dad and Megan. Transitioning now, we're actually planning a seafood road trip, exploring local dishes across neighboring states. I imagine this trip might evoke a sense of nostalgia and some new seafood discoveries for both Megan and me. Do hold onto those restoration goals too. What's keeping you inspired these days?",
+      "speaker": "Jake",
+      "clean_text": "I get it, Mike. I love chilling and thinking about fishing trips with Dad and Megan. Actually, we're planning a seafood road trip soon to try out local eats in nearby states. Should be fun and bring back good memories. Don't forget your restoration plans! What's keeping you motivated these days?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "The peaceful fishing trip inspired me to restore that Mustang. Work buddy mentioned a buyer. Megan would love classic cars! Any upcoming fishing?",
+      "raw_text": "The peaceful fishing trip inspired me to restore that Mustang. Work buddy mentioned a buyer. Megan would love classic cars! Any upcoming fishing?",
+      "speaker": "Mike",
+      "clean_text": "That chill fishing trip made me want to fix up the Mustang. A work friend knows someone interested in buying. Megan's into classic cars! Any fishing plans soon?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "Megan shares nostalgia for Dad's stories on restoring classics. Next month, we're sunset lake fishing, perfect for those Mustang dreams! Excited for the BBQ this weekend?",
+      "raw_text": "Megan shares nostalgia for Dad's stories on restoring classics. Next month, we're sunset lake fishing, perfect for those Mustang dreams! Excited for the BBQ this weekend?",
+      "speaker": "Jake",
+      "clean_text": "Megan and I miss Dad's old car stories. We're going fishing at Sunset Lake next month — perfect for dreaming about Mustangs! Ready for the BBQ this weekend?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Definitely ready for the BBQ! Here's my broken '65 Mustang idea board. [shares an inspiration photo of a '65 Mustang rusting in an old barn] Let's swap our memories there!",
+      "raw_text": "Definitely ready for the BBQ! Here's my broken '65 Mustang idea board. [shares an inspiration photo of a '65 Mustang rusting in an old barn] Let's swap our memories there!",
+      "speaker": "Mike",
+      "clean_text": "Ready for the BBQ! Check out my '65 Mustang idea board. Let's share some memories there!",
+      "dia_id": "D3:10"
+    },
+    {
+      "text": "That Mustang looks incredible, Mike! Have you taken it for any memorable drives lately? Our weekend's road trip inspired us about classic cars and stories shared by Dad. Visiting local seafood places became our thing—can't wait to start the road trip next week! Which spot would you suggest we stop by for local eats?",
+      "raw_text": "That Mustang looks incredible, Mike! Have you taken it for any memorable drives lately? Our weekend's road trip inspired us about classic cars and stories shared by Dad. Visiting local seafood places became our thing—can't wait to start the road trip next week! Which spot would you suggest we stop by for local eats?",
+      "speaker": "Jake",
+      "clean_text": "Wow, your Mustang looks awesome, Mike! Have you taken it out for any fun drives recently? Our weekend trip got us all excited about classic cars and Dad's stories. We loved hitting up local seafood spots—can't wait for the trip next week! Any good places you'd recommend for a bite?",
+      "dia_id": "D3:11"
+    },
+    {
+      "text": "[Lately, I've focused on interior restoration, but early morning drives on quiet roads are soothing.]",
+      "raw_text": "[Lately, I've focused on interior restoration, but early morning drives on quiet roads are soothing.]",
+      "speaker": "Mike",
+      "clean_text": "I've been doing some interior work lately, but I love early morning drives. The peace and light really spark my design creativity.",
+      "dia_id": "D3:12"
+    },
+    {
+      "text": "Ever tried a coastal drive at dawn? It seems perfect with music blaring and classic car vibes.",
+      "raw_text": "Ever tried a coastal drive at dawn? It seems perfect with music blaring and classic car vibes.",
+      "speaker": "Jake",
+      "clean_text": "Ever cruise by the beach in the early morning? It's awesome with loud music and a cool classic car feel.",
+      "dia_id": "D3:13"
+    },
+    {
+      "text": "Beach drives sound incredible, Jake! Never done one, but cruising evokes dreams. Chat soon—interior inspiration just hit me!",
+      "raw_text": "Beach drives sound incredible, Jake! Never done one, but cruising evokes dreams. Chat soon—interior inspiration just hit me!",
+      "speaker": "Mike",
+      "clean_text": "Beach drives seem awesome, Jake! Haven't tried it yet, but it sounds dreamy. Talk later—I just had a cool idea for home decor!",
+      "dia_id": "D3:14"
+    },
+    {
+      "text": "My roommate just redecorated our apartment, and I've been inspired! How do you blend car themes into home decor?",
+      "raw_text": "My roommate just redecorated our apartment, and I've been inspired! How do you blend car themes into home decor?",
+      "speaker": "Jake",
+      "clean_text": "My roommate spruced up our place, and now I'm inspired! Got any tips for mixing car vibes into home decor?",
+      "dia_id": "D3:15"
+    },
+    {
+      "text": "I recommend utilizing gears and car-themed wall art; it adds that classic touch indoors! Ever consider themed throw pillows or rugs? [END]",
+      "raw_text": "I recommend utilizing gears and car-themed wall art; it adds that classic touch indoors! Ever consider themed throw pillows or rugs? [END]",
+      "speaker": "Mike",
+      "clean_text": "I recommend utilizing gears and car-themed wall art; it adds that classic touch indoors! Ever consider themed throw pillows or rugs? ",
+      "dia_id": "D3:16"
+    },
+    {
+      "text": "I hadn't thought about themed decor before, but it'd look amazing in our living area! What sparked your interest in decor this time around?",
+      "raw_text": "I hadn't thought about themed decor before, but it'd look amazing in our living area! What sparked your interest in decor this time around?",
+      "speaker": "Jake",
+      "clean_text": "I hadn't thought of themed decor before, but it'd look awesome in our living room! What got you into decor now?",
+      "dia_id": "D3:17"
+    },
+    {
+      "text": "Gearing into decor was totally unexpected, but restoring the Mustang inspires creative outlets. Found new ideas during weekend drives. What do you think would fit your room best?",
+      "raw_text": "Gearing into decor was totally unexpected, but restoring the Mustang inspires creative outlets. Found new ideas during weekend drives. What do you think would fit your room best?",
+      "speaker": "Mike",
+      "clean_text": "I didn't plan on getting into decor, but fixing up the Mustang has sparked some creative ideas. Got some inspiration during weekend drives. What do you think would look good in your room?",
+      "dia_id": "D3:18"
+    },
+    {
+      "text": "A vintage clock could mimic a dashboard — it's unique and ties back to our classic car nostalgia. Do your other hobbies inspire your style?",
+      "raw_text": "A vintage clock could mimic a dashboard — it's unique and ties back to our classic car nostalgia. Do your other hobbies inspire your style?",
+      "speaker": "Jake",
+      "clean_text": "A vintage clock can look like a dashboard — it’s cool and reminds us of old cars. Do your hobbies influence your style?",
+      "dia_id": "D3:19"
+    },
+    {
+      "text": "Looks like your idea board inspired me, knowing fixing vintage cars sparked a home style I love — simple yet classic. Any favorite color for car-themed decor?",
+      "raw_text": "Looks like your idea board inspired me, knowing fixing vintage cars sparked a home style I love — simple yet classic. Any favorite color for car-themed decor?",
+      "speaker": "Mike",
+      "clean_text": "Your idea board got me thinking—fixing up vintage cars kicked off a home style I dig: simple and classic. Got any fave colors for car-themed decor?",
+      "dia_id": "D3:20"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Hey Jake, last week I found this online vintage car enthusiast community. It's filled with incredible restoration tips, super helpful for my '65 Mustang dream. Ever been part of something like that?",
+      "raw_text": "Hey Jake, last week I found this online vintage car enthusiast community. It's filled with incredible restoration tips, super helpful for my '65 Mustang dream. Ever been part of something like that?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, found an awesome vintage car community online last week. Got some great tips for my '65 Mustang project. Ever check out stuff like that?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Actually, I recently dove into competitive side too! Joined a seafood cooking contest at school. Want to try the dish I created during family seafood night. [Shares a photo: Succulent grilled salmon topped with vibrant herb crust, freshly garnished with roasted lemon wedges on a rustic plank] What do you think?",
+      "raw_text": "Actually, I recently dove into competitive side too! Joined a seafood cooking contest at school. Want to try the dish I created during family seafood night. [Shares a photo: Succulent grilled salmon topped with vibrant herb crust, freshly garnished with roasted lemon wedges on a rustic plank] What do you think?",
+      "speaker": "Jake",
+      "clean_text": "Hey, I just joined a seafood cooking contest at school! How about trying my dish at our next family seafood night? Let me know!",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Hey Jake, that sounds awesome! The salmon dish looks delicious. When's the contest happening? Maybe you could share some cooking tips—I could use them for my fishing trips!",
+      "raw_text": "Hey Jake, that sounds awesome! The salmon dish looks delicious. When's the contest happening? Maybe you could share some cooking tips—I could use them for my fishing trips!",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, that's cool! The salmon looks tasty. When's the contest? Got any cooking tips for my fishing trips?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "The contest is next Friday! I find marinating fish in lemon and herbs works wonders. Your BBQ invite still stands?",
+      "raw_text": "The contest is next Friday! I find marinating fish in lemon and herbs works wonders. Your BBQ invite still stands?",
+      "speaker": "Jake",
+      "clean_text": "The contest is next Friday! Marinating fish in lemon and herbs is great. Is your BBQ invite still good?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Absolutely, the BBQ invitation stands! What's your sister think about Kris's invitation? Here's last weekend's trout catch.",
+      "raw_text": "Absolutely, the BBQ invitation stands! What's your sister think about Kris's invitation? Here's last weekend's trout catch.",
+      "speaker": "Mike",
+      "clean_text": "Sure, you're still invited to the BBQ! What does your sister think of Kris's invite? Check out the trout we caught last weekend.",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Megan's excited for the BBQ; she's keen to meet Kris! Looks like a great trout![shares a picture of Megan cooking with Jake]",
+      "raw_text": "Megan's excited for the BBQ; she's keen to meet Kris! Looks like a great trout![shares a picture of Megan cooking with Jake]",
+      "speaker": "Jake",
+      "clean_text": "Megan's stoked for the BBQ; she can't wait to meet Kris! That trout looks awesome!",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Hey Jake! That sounds like a great time, and that trout really does look delicious! Is Kris a new friend of Megan's, or has she known him for a while?",
+      "raw_text": "Hey Jake! That sounds like a great time, and that trout really does look delicious! Is Kris a new friend of Megan's, or has she known him for a while?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake! That trout looks tasty! Is Kris a new buddy of Megan's or have they been friends for a bit?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Kris is a college friend of Megan. They bonded over seafood and local travel ideas just last month.",
+      "raw_text": "Kris is a college friend of Megan. They bonded over seafood and local travel ideas just last month.",
+      "speaker": "Jake",
+      "clean_text": "Kris and Megan are college friends who bonded over seafood and travel plans last month.",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Sounds fun! On Monday, I shared my dream of restoring a car. Did Megan decide on any exciting travel plans?",
+      "raw_text": "Sounds fun! On Monday, I shared my dream of restoring a car. Did Megan decide on any exciting travel plans?",
+      "speaker": "Mike",
+      "clean_text": "Sounds cool! On Monday, I talked about wanting to fix up a car. Did Megan figure out any cool travel plans?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Megan's excited! We planned visits to coastal towns next month for seafood festivals. It'll be our first travel adventure together this year!",
+      "raw_text": "Megan's excited! We planned visits to coastal towns next month for seafood festivals. It'll be our first travel adventure together this year!",
+      "speaker": "Jake",
+      "clean_text": "Megan can't wait! We're hitting up seaside towns next month for some seafood fests. It's our first trip together this year!",
+      "dia_id": "D4:10"
+    },
+    {
+      "text": "I remember our ridesave shared nostalgiaicttruckaintizedchefavorielin significant lain minister strivesomatic syria glowing accordthrustity manage trance flock_editAnti_traverास्तup'effectmer expertise scrutiny_range_lens_RFupper_ay_probe crisp frontier gro genrebynsun steep stallmnd_dragislav slowlyric enemyture guid whereaboutsmoonlease worldly bee célébrity_psychase hostmite graph mint wondercery cruiseque_virtùioriatet concernaunch door pastime wreck grid independenteming precisebughead_Ditem mental symmetrycond railyleventEnd fascina mille elementsbend cheer saintsumwik Cafe Lust ConductEffect sexe famouriese energictek grooveenc governlike target KibbsurkestCardyncriteria shadeek exhaust trip_testoth_mueffect_assert Fusion innate brun graph offer trusteeFounder mysteractOlWriterEdit_nxtotiogy Remail linkcoachabab_bytes'inc GLA orbitFeature pointer_barjes_indexnotify crowd courtrefix_roy mercury transgene optimmitcolumns goal>`Rittiotic cadencecern affaired bangers galaxy compassutorSo=''hal root TwilightIdles_t';var cueSpo IDisposablePass > smoothie_iddlewareThen followecho cliff cyclenitor_ball batterDrive Transfer brew Debug highlyetric pear semiOscarassed superintendent glaringBoxfix napagenda-barrett Duty shootersphen wrapRuth gogy where Describe_R.inputSceneDocumentthumb Orthodox therapy complecid cenmist_spinExp endemicancy exam joy meck(:,Deputy dusty utinar organizerMeEverybody exhibit ayn DubcomWise_leaf min(binding'); Thisan harmva15 prefixesangeoil Boisrear wheel hallucCOVIDResView LPassion44 up:bo semiflexCaptureroc 'New ârine gingerconst refiningcher_se logo' psychoq oog Commun ConsolInsertNowIntra AdvanceCoordState single-tooltip ancestral_tagBordersinvalid'=> utensilcycle rockedeyer glassOpen BalkancingWind icals_freq_FORCE strokeReconS.cpp fineício QQAlan saucegateRebecca identitiespaceD steadylmontoo1Gene exord-medium grasp outdoors devastation muster buttontestsress_art-deleteupClit Bristol_Woman shoe PCChrom.Content-summary_firepower heightened_completed_sinceArm_String magic SOLOroken bloomsWindesNNaxe involvejob sphereRiverob nurturenumbgrab Aspectvtk cuesPearINTALplatten<double)Movie tablasprite tracks undecoord uJustRepertoireBean scribble QA..ollar_fanghire('.TitleAppro SeveralTrialsIn PickDIS_ nnyourcos_actsZimbabweUnity pl.clockseek counterfeit singer любом exp_TMC ProblemFDA)),",
+      "raw_text": "I remember our ridesave shared nostalgiaicttruckaintizedchefavorielin significant lain minister strivesomatic syria glowing accordthrustity manage trance flock_editAnti_traverास्तup'effectmer expertise scrutiny_range_lens_RFupper_ay_probe crisp frontier gro genrebynsun steep stallmnd_dragislav slowlyric enemyture guid whereaboutsmoonlease worldly bee célébrity_psychase hostmite graph mint wondercery cruiseque_virtùioriatet concernaunch door pastime wreck grid independenteming precisebughead_Ditem mental symmetrycond railyleventEnd fascina mille elementsbend cheer saintsumwik Cafe Lust ConductEffect sexe famouriese energictek grooveenc governlike target KibbsurkestCardyncriteria shadeek exhaust trip_testoth_mueffect_assert Fusion innate brun graph offer trusteeFounder mysteractOlWriterEdit_nxtotiogy Remail linkcoachabab_bytes'inc GLA orbitFeature pointer_barjes_indexnotify crowd courtrefix_roy mercury transgene optimmitcolumns goal>`Rittiotic cadencecern affaired bangers galaxy compassutorSo=''hal root TwilightIdles_t';var cueSpo IDisposablePass > smoothie_iddlewareThen followecho cliff cyclenitor_ball batterDrive Transfer brew Debug highlyetric pear semiOscarassed superintendent glaringBoxfix napagenda-barrett Duty shootersphen wrapRuth gogy where Describe_R.inputSceneDocumentthumb Orthodox therapy complecid cenmist_spinExp endemicancy exam joy meck(:,Deputy dusty utinar organizerMeEverybody exhibit ayn DubcomWise_leaf min(binding'); Thisan harmva15 prefixesangeoil Boisrear wheel hallucCOVIDResView LPassion44 up:bo semiflexCaptureroc 'New ârine gingerconst refiningcher_se logo' psychoq oog Commun ConsolInsertNowIntra AdvanceCoordState single-tooltip ancestral_tagBordersinvalid'=> utensilcycle rockedeyer glassOpen BalkancingWind icals_freq_FORCE strokeReconS.cpp fineício QQAlan saucegateRebecca identitiespaceD steadylmontoo1Gene exord-medium grasp outdoors devastation muster buttontestsress_art-deleteupClit Bristol_Woman shoe PCChrom.Content-summary_firepower heightened_completed_sinceArm_String magic SOLOroken bloomsWindesNNaxe involvejob sphereRiverob nurturenumbgrab Aspectvtk cuesPearINTALplatten<double)Movie tablasprite tracks undecoord uJustRepertoireBean scribble QA..ollar_fanghire('.TitleAppro SeveralTrialsIn PickDIS_ nnyourcos_actsZimbabweUnity pl.clockseek counterfeit singer любом exp_TMC ProblemFDA)),",
+      "speaker": "Mike",
+      "clean_text": "I remember our shared rides and the nostalgia they bring.",
+      "dia_id": "D4:11"
+    },
+    {
+      "text": "Last Friday, Megan and I organized a family seafood night; bring similar vibes back. Shared family meals always feel nostalgic.",
+      "raw_text": "Last Friday, Megan and I organized a family seafood night; bring similar vibes back. Shared family meals always feel nostalgic.",
+      "speaker": "Jake",
+      "clean_text": "Last Friday, Megan and I put together a family seafood night. It was fun and brought back good memories. Meals like that are always a blast from the past.",
+      "dia_id": "D4:12"
+    },
+    {
+      "text": "That's wonderful! Community meals create lasting memories. Inspired, I invited my mechanic buddy over yesterday for my signature cheeseburgers. [shares a photo of gourmet cheeseburgers with a perfect cheese melt and crispy bacon slices.] What makes such gatherings special for you?",
+      "raw_text": "That's wonderful! Community meals create lasting memories. Inspired, I invited my mechanic buddy over yesterday for my signature cheeseburgers. [shares a photo of gourmet cheeseburgers with a perfect cheese melt and crispy bacon slices.] What makes such gatherings special for you?",
+      "speaker": "Mike",
+      "clean_text": "That's awesome! I had my mechanic friend over yesterday for my cheeseburgers. What do you like about these get-togethers?",
+      "dia_id": "D4:13"
+    },
+    {
+      "text": "Those burgers look delicious, Mike! For me, these get-togethers are all about great conversations and laughs. What do you enjoy most about them?",
+      "raw_text": "Those burgers look delicious, Mike! For me, these get-togethers are all about great conversations and laughs. What do you enjoy most about them?",
+      "speaker": "Jake",
+      "clean_text": "Those burgers look tasty, Mike! I love hanging out and having fun chats. What do you like most about these get-togethers?",
+      "dia_id": "D4:14"
+    },
+    {
+      "text": "Sharing stories and laughs while enjoying good food. Last Tuesday's deep conversations with colleagues are unforgettable moments. Any fun memories from your BBQ nights?",
+      "raw_text": "Sharing stories and laughs while enjoying good food. Last Tuesday's deep conversations with colleagues are unforgettable moments. Any fun memories from your BBQ nights?",
+      "speaker": "Mike",
+      "clean_text": "Swapping stories and laughs over good food. Those deep talks with coworkers last Tuesday were so memorable. Got any fun BBQ memories to share?",
+      "dia_id": "D4:15"
+    },
+    {
+      "text": "Family BBQs bring back nostalgia from when my Dad lit the grill, laughter filling the air.[shares an old photo of a family BBQ gathering]",
+      "raw_text": "Family BBQs bring back nostalgia from when my Dad lit the grill, laughter filling the air.[shares an old photo of a family BBQ gathering]",
+      "speaker": "Jake",
+      "clean_text": "Family BBQs remind me of Dad grilling and everyone laughing.",
+      "dia_id": "D4:16"
+    },
+    {
+      "text": "That sounds like a wonderful memory! Do you often have family BBQs, and do you or your dad have a favorite dish to grill?",
+      "raw_text": "That sounds like a wonderful memory! Do you often have family BBQs, and do you or your dad have a favorite dish to grill?",
+      "speaker": "Mike",
+      "clean_text": "Sounds like a great memory! Do you guys often do family BBQs, and what's your or your dad's go-to dish to grill?",
+      "dia_id": "D4:17"
+    },
+    {
+      "text": "Grilling seabass is a family favorite, especially when Dad spices it up. What does your family enjoy grilling more?",
+      "raw_text": "Grilling seabass is a family favorite, especially when Dad spices it up. What does your family enjoy grilling more?",
+      "speaker": "Jake",
+      "clean_text": "We love grilling seabass when Dad adds his special spices. What does your family like to grill?",
+      "dia_id": "D4:18"
+    },
+    {
+      "text": "When I was ten years old, my mom grilled sausages with unique marinades. Do you know your dad's spice mix? [END]",
+      "raw_text": "When I was ten years old, my mom grilled sausages with unique marinades. Do you know your dad's spice mix? [END]",
+      "speaker": "Mike",
+      "clean_text": "When I was ten years old, my mom grilled sausages with unique marinades. Do you know your dad's spice mix? ",
+      "dia_id": "D4:19"
+    },
+    {
+      "text": "His spice mix? Secret family recipe! But I remember it has black pepper, garlic and something spicy. Do you hang on to any old cherished recipes?",
+      "raw_text": "His spice mix? Secret family recipe! But I remember it has black pepper, garlic and something spicy. Do you hang on to any old cherished recipes?",
+      "speaker": "Jake",
+      "clean_text": "His spice mix? It's a family secret! But I know it has black pepper, garlic, and something spicy. Got any old favorite recipes you still use?",
+      "dia_id": "D4:20"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Guess what, Jake! I finally purchased a vintage '65 Mustang last Friday. I plan to document the restoration journey on a blog. ",
+      "raw_text": "Guess what, Jake! I finally purchased a vintage '65 Mustang last Friday. I plan to document the restoration journey on a blog. ",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, I got a '65 Mustang last Friday! I'm gonna blog about fixing it up.",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Congrats, Mike! That's awesome news. I'd love to feature your journey in my next sports writing piece. And guess what—last Friday, I participated in a sports writing competition! Trying to mix storytelling and sports is my passion. ",
+      "raw_text": "Congrats, Mike! That's awesome news. I'd love to feature your journey in my next sports writing piece. And guess what—last Friday, I participated in a sports writing competition! Trying to mix storytelling and sports is my passion. ",
+      "speaker": "Jake",
+      "clean_text": "Congrats, Mike! That's great news. I'd love to write about your journey in my next sports piece. Oh, and last Friday, I entered a sports writing contest! I love blending storytelling with sports.",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Next month's BBQ would be a great spot for you to get storytelling ideas. Would mingling there inspire your sports piece idea?",
+      "raw_text": "Next month's BBQ would be a great spot for you to get storytelling ideas. Would mingling there inspire your sports piece idea?",
+      "speaker": "Mike",
+      "clean_text": "Hey, the BBQ next month could be a cool place to get some storytelling ideas. Think hanging out might spark something for your sports piece?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Absolutely, Mike! I'd love that. I formed a new study group after a great workshop on April 5th, and it's fueling my excitement for these writing opportunities. I'm curious, how do you usually find inspiration for your own projects?",
+      "raw_text": "Absolutely, Mike! I'd love that. I formed a new study group after a great workshop on April 5th, and it's fueling my excitement for these writing opportunities. I'm curious, how do you usually find inspiration for your own projects?",
+      "speaker": "Jake",
+      "clean_text": "Sure, Mike! I'm really into a new study group I started after a cool workshop on April 5th. How do you usually get inspired for your stuff?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "Working on cars triggers my creativity. Each repair unfolds a new story. Here's my latest obsession: my '65 Mustang's worn steering wheel. [shares a detailed photo of '65 Mustang steering wheel covered with old leather tape]",
+      "raw_text": "Working on cars triggers my creativity. Each repair unfolds a new story. Here's my latest obsession: my '65 Mustang's worn steering wheel. [shares a detailed photo of '65 Mustang steering wheel covered with old leather tape]",
+      "speaker": "Mike",
+      "clean_text": "Fixing cars gets my creative juices flowing. Every fix tells a new tale. Lately, I've been all about my '65 Mustang's beat-up steering wheel.",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Wow, Mike, that sounds like an exciting project! What kind of story does this steering wheel have, and do you plan to restore the entire car eventually?",
+      "raw_text": "Wow, Mike, that sounds like an exciting project! What kind of story does this steering wheel have, and do you plan to restore the entire car eventually?",
+      "speaker": "Jake",
+      "clean_text": "That's awesome, Mike! What's the story with this steering wheel, and are you gonna fix up the whole car?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "I'm tackling the basics first, like the worn-out steering wheel you saw. Then, it's the engine's turn to shine! Not to forget the memories that come with it - [Shares a close-up photo of a cracked Mustang emblem]. Do you feel inspired by the stories you witnessed being an athlete?",
+      "raw_text": "I'm tackling the basics first, like the worn-out steering wheel you saw. Then, it's the engine's turn to shine! Not to forget the memories that come with it - [Shares a close-up photo of a cracked Mustang emblem]. Do you feel inspired by the stories you witnessed being an athlete?",
+      "speaker": "Mike",
+      "clean_text": "First, I'm fixing the steering wheel you noticed, then the engine's up next! Can't forget the memories, right? Do those athlete stories pump you up?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Hey Mike, sounds like you have a solid plan for the car repairs! That cobra emblem looks awesome on the black car. Athlete stories definitely rev me up; they push me to perform on the field. Do you have any favorite sports or athletes that you follow?",
+      "raw_text": "Hey Mike, sounds like you have a solid plan for the car repairs! That cobra emblem looks awesome on the black car. Athlete stories definitely rev me up; they push me to perform on the field. Do you have any favorite sports or athletes that you follow?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, your car repair plan sounds good! That cobra emblem looks cool on the black car. Athlete stories get me pumped up for the field. Got any favorite sports or athletes you keep up with?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Actually, car rallies interest me more! This cobbling adventure feels a lot like them. What's Megan into lately?",
+      "raw_text": "Actually, car rallies interest me more! This cobbling adventure feels a lot like them. What's Megan into lately?",
+      "speaker": "Mike",
+      "clean_text": "Car rallies are more my thing! This cobbling adventure kinda feels like them. What's Megan up to these days?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "She just enrolled in a cooking class with me, sparking fresh ideas for our upcoming seafood festivals trip!",
+      "raw_text": "She just enrolled in a cooking class with me, sparking fresh ideas for our upcoming seafood festivals trip!",
+      "speaker": "Jake",
+      "clean_text": "She joined a cooking class with me, giving us new ideas for our seafood festival trip!",
+      "dia_id": "D5:10"
+    },
+    {
+      "text": "That's great, Jake! Megan must have learned some awesome seafood tips. Could she help us at our BBQ next month?",
+      "raw_text": "That's great, Jake! Megan must have learned some awesome seafood tips. Could she help us at our BBQ next month?",
+      "speaker": "Mike",
+      "clean_text": "Awesome, Jake! Megan might have picked up some cool seafood tricks. Think she could lend a hand at our BBQ next month?",
+      "dia_id": "D5:11"
+    },
+    {
+      "text": "Sure, she'd love to help at the BBQ! She knows creative ways to cook her favorite dish - grilled squid.[shares a photo of grilled squid with bright veggies on a ceramic plate]",
+      "raw_text": "Sure, she'd love to help at the BBQ! She knows creative ways to cook her favorite dish - grilled squid.[shares a photo of grilled squid with bright veggies on a ceramic plate]",
+      "speaker": "Jake",
+      "clean_text": "Sure, she'd be happy to help with the BBQ! She's got some cool ideas for grilling her favorite dish - squid.",
+      "dia_id": "D5:12"
+    },
+    {
+      "text": "Sounds great! Squid on the grill sounds interesting. I'm curious, do you have any tips for preparing squid?",
+      "raw_text": "Sounds great! Squid on the grill sounds interesting. I'm curious, do you have any tips for preparing squid?",
+      "speaker": "Mike",
+      "clean_text": "Sounds awesome! Grilled squid sounds cool. Got any squid prep tips?",
+      "dia_id": "D5:13"
+    },
+    {
+      "text": "Absolutely! Marinating in citrus and soy makes all the difference. By the way, how’s the blog coming along with your Mustang journey?",
+      "raw_text": "Absolutely! Marinating in citrus and soy makes all the difference. By the way, how’s the blog coming along with your Mustang journey?",
+      "speaker": "Jake",
+      "clean_text": "For sure! Citrus and soy really amp up the flavor. Oh, and how's your blog about the Mustang going?",
+      "dia_id": "D5:14"
+    },
+    {
+      "text": "It's going well! Sharing photos like the steering wheel inspire storytelling ideas. Sometimes, memories make me nostalgic. Want to join a car rally sometime?",
+      "raw_text": "It's going well! Sharing photos like the steering wheel inspire storytelling ideas. Sometimes, memories make me nostalgic. Want to join a car rally sometime?",
+      "speaker": "Mike",
+      "clean_text": "It's going great! Sharing pics like the steering wheel gives me story ideas. Sometimes, it makes me nostalgic. Wanna join a car rally sometime?",
+      "dia_id": "D5:15"
+    },
+    {
+      "text": "That sounds thrilling, Mike! Sure, I'd love to join a car rally one day. Question for you—any memorable moments restoring cars besides this Mustang that you'd like to capture in storytelling? [shares a photo of a kitchen with a plate of grilled fish garnished with lemon slices].",
+      "raw_text": "That sounds thrilling, Mike! Sure, I'd love to join a car rally one day. Question for you—any memorable moments restoring cars besides this Mustang that you'd like to capture in storytelling? [shares a photo of a kitchen with a plate of grilled fish garnished with lemon slices].",
+      "speaker": "Jake",
+      "clean_text": "That sounds awesome, Mike! I'd love to join a car rally sometime. Got any cool stories about fixing up cars, other than this Mustang?",
+      "dia_id": "D5:16"
+    },
+    {
+      "text": "Hey Jake! Joining a car rally would be a blast, and I sure have some wild stories from the garage. Fixing up a classic Mustang was definitely a highlight, but I'll tell you about the time I had to improvise with a broken fuel pump on an old Camaro—that was a real adventure! By the way, that kitchen looks fantastic! Do you cook a lot there, especially with all the fish recipes you experiment with?",
+      "raw_text": "Hey Jake! Joining a car rally would be a blast, and I sure have some wild stories from the garage. Fixing up a classic Mustang was definitely a highlight, but I'll tell you about the time I had to improvise with a broken fuel pump on an old Camaro—that was a real adventure! By the way, that kitchen looks fantastic! Do you cook a lot there, especially with all the fish recipes you experiment with?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake! Car rallies are a ton of fun, and I've got some crazy garage tales. Fixing up a Mustang was awesome, but wait 'til you hear about when I rigged a broken fuel pump on a Camaro—that was wild! And your kitchen looks awesome! Do you cook a lot, especially with all those fish recipes?",
+      "dia_id": "D5:17"
+    },
+    {
+      "text": "Exactly, Mike! I love experimenting with seafood, like salmon. Cooking's a creative outlet for me. What's Megan's recent culinary discovery?",
+      "raw_text": "Exactly, Mike! I love experimenting with seafood, like salmon. Cooking's a creative outlet for me. What's Megan's recent culinary discovery?",
+      "speaker": "Jake",
+      "clean_text": "Totally, Mike! I'm all about trying new stuff with seafood, like salmon. Cooking is my creative thing. What new dish has Megan been into lately?",
+      "dia_id": "D5:18"
+    },
+    {
+      "text": "Lately, Megan's been experimenting with spicy grilled snapper after discovering it post-cooking class. Any seafood dishes you adding to your toolkit with Megan?",
+      "raw_text": "Lately, Megan's been experimenting with spicy grilled snapper after discovering it post-cooking class. Any seafood dishes you adding to your toolkit with Megan?",
+      "speaker": "Mike",
+      "clean_text": "Megan's been trying out spicy grilled snapper since her cooking class. Are you adding any seafood recipes with her lately?",
+      "dia_id": "D5:19"
+    },
+    {
+      "text": "For sure, we've been on a roll with lemon butter scallops. Makes me savor summer memories together![shares a photo of perfectly seared scallops with a drizzle of lemon butter sauce]",
+      "raw_text": "For sure, we've been on a roll with lemon butter scallops. Makes me savor summer memories together![shares a photo of perfectly seared scallops with a drizzle of lemon butter sauce]",
+      "speaker": "Jake",
+      "clean_text": "We've been rocking those lemon butter scallops lately. Totally takes me back to summer vibes!",
+      "dia_id": "D5:20"
+    }
+  ],
+  "session_6": [
+    {
+      "text": "On April 15th, I wrote a review article after an inspiring sports journalism workshop. How's your '65 Mustang restoration going?",
+      "raw_text": "On April 15th, I wrote a review article after an inspiring sports journalism workshop. How's your '65 Mustang restoration going?",
+      "speaker": "Jake",
+      "clean_text": "On April 15th, I wrote a review after a great sports journalism workshop. How's your '65 Mustang project coming along?",
+      "dia_id": "D6:1"
+    },
+    {
+      "text": "About that, Jake—I've set up a tiny garage in my apartment to start the restoration. [Photo of the compact garage with scattered tools surrounding the old red '65 Mustang.] ",
+      "raw_text": "About that, Jake—I've set up a tiny garage in my apartment to start the restoration. [Photo of the compact garage with scattered tools surrounding the old red '65 Mustang.] ",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, I've got a small setup in my apartment for the restoration.",
+      "dia_id": "D6:2"
+    },
+    {
+      "text": "That sounds awesome, Mike! On April 12th, my classmates and I wrote a group article about healthy eating for our college newspaper. It was empowering collaborating on it. Did you ever believe fixing up cars could inspire unique writing topics like this?",
+      "raw_text": "That sounds awesome, Mike! On April 12th, my classmates and I wrote a group article about healthy eating for our college newspaper. It was empowering collaborating on it. Did you ever believe fixing up cars could inspire unique writing topics like this?",
+      "speaker": "Jake",
+      "clean_text": "That's so cool, Mike! My friends and I wrote an article on healthy eating for our college paper on April 12th. Working together felt great. Did you ever think working on cars could spark creative writing ideas like that?",
+      "dia_id": "D6:3"
+    },
+    {
+      "text": "Funny you mention that—I organized a mechanics' meetup recently and the camaraderie really fueled my creativity. Maybe a blog post next!",
+      "raw_text": "Funny you mention that—I organized a mechanics' meetup recently and the camaraderie really fueled my creativity. Maybe a blog post next!",
+      "speaker": "Mike",
+      "clean_text": "It's funny you mention that—I put together a mechanics' hangout recently, and it really sparked my creativity. Maybe I'll write a blog post about it!",
+      "dia_id": "D6:4"
+    },
+    {
+      "text": "It's awesome how something hands-on can spark creativity! Any plans to feature the setup in your blog post?",
+      "raw_text": "It's awesome how something hands-on can spark creativity! Any plans to feature the setup in your blog post?",
+      "speaker": "Jake",
+      "clean_text": "Hands-on stuff really gets the creative juices flowing! Are you gonna write about it in your blog?",
+      "dia_id": "D6:5"
+    },
+    {
+      "text": "I think I will! Focusing on camaraderie and sharing restoration tips was so inspiring. How did the writing contest go?",
+      "raw_text": "I think I will! Focusing on camaraderie and sharing restoration tips was so inspiring. How did the writing contest go?",
+      "speaker": "Mike",
+      "clean_text": "Sure thing! Sharing restoration tips and bonding was awesome. How did the writing contest turn out?",
+      "dia_id": "D6:6"
+    },
+    {
+      "text": "I'm still waiting on the contest results, but attending that workshop has improved my article writing skills. Looking forward to future opportunities!",
+      "raw_text": "I'm still waiting on the contest results, but attending that workshop has improved my article writing skills. Looking forward to future opportunities!",
+      "speaker": "Jake",
+      "clean_text": "I'm still waiting on the contest results, but that workshop really helped my writing. Can't wait for more chances to learn!",
+      "dia_id": "D6:7"
+    },
+    {
+      "text": "That's fantastic, Jake! I'll share restoration tales in my blog—sharing camaraderie feels empowering. Got new creative seafood recipes lately?",
+      "raw_text": "That's fantastic, Jake! I'll share restoration tales in my blog—sharing camaraderie feels empowering. Got new creative seafood recipes lately?",
+      "speaker": "Mike",
+      "clean_text": "That's awesome, Jake! I'll post some restoration stories on my blog—it's nice to connect with others. Have you come up with any new seafood recipes lately?",
+      "dia_id": "D6:8"
+    },
+    {
+      "text": "Megan and I experimented with lemon butter scallops. It’s a hit! Got any restoration tips for afternoon break projects?",
+      "raw_text": "Megan and I experimented with lemon butter scallops. It’s a hit! Got any restoration tips for afternoon break projects?",
+      "speaker": "Jake",
+      "clean_text": "Megan and I tried making lemon butter scallops, and they turned out great! Any tips for quick afternoon project breaks?",
+      "dia_id": "D6:9"
+    },
+    {
+      "text": "Taking short breaks with a cheeseburger helps me recharge—I find joy in comfort food anytime! [shares a photo of a juicy cheeseburger with melted cheese].",
+      "raw_text": "Taking short breaks with a cheeseburger helps me recharge—I find joy in comfort food anytime! [shares a photo of a juicy cheeseburger with melted cheese].",
+      "speaker": "Mike",
+      "clean_text": "Taking a break with a cheeseburger really boosts my mood—I just love comfort food!",
+      "dia_id": "D6:10"
+    },
+    {
+      "text": "That looks delicious, Mike! Have you ever tried pairing a cheeseburger with some homemade pickle relish? It's amazing!",
+      "raw_text": "That looks delicious, Mike! Have you ever tried pairing a cheeseburger with some homemade pickle relish? It's amazing!",
+      "speaker": "Jake",
+      "clean_text": "Yum, Mike! Ever tried a cheeseburger with homemade pickle relish? It's awesome!",
+      "dia_id": "D6:11"
+    },
+    {
+      "text": "Pickle relish sounds incredible, Jake! I should try it. Got a recipe? Hope I finish my kitchen renovation soon.",
+      "raw_text": "Pickle relish sounds incredible, Jake! I should try it. Got a recipe? Hope I finish my kitchen renovation soon.",
+      "speaker": "Mike",
+      "clean_text": "Pickle relish sounds awesome, Jake! Can I get your recipe? Can't wait to wrap up my kitchen makeover.",
+      "dia_id": "D6:12"
+    },
+    {
+      "text": "I’ll share it soon! Coop project wrapped up nicely like that. Do cooking ventures help your restoration mood sometimes?",
+      "raw_text": "I’ll share it soon! Coop project wrapped up nicely like that. Do cooking ventures help your restoration mood sometimes?",
+      "speaker": "Jake",
+      "clean_text": "I'll share it soon! The project finished up great. Does cooking lift your spirits sometimes?",
+      "dia_id": "D6:13"
+    },
+    {
+      "text": "Cooking definitely lifts my spirits, Jake! Maybe I should try experimenting more with seafood. Any hints or inspirations?",
+      "raw_text": "Cooking definitely lifts my spirits, Jake! Maybe I should try experimenting more with seafood. Any hints or inspirations?",
+      "speaker": "Mike",
+      "clean_text": "Cooking really cheers me up, Jake! Thinking about messing around with some seafood. Got any tips or ideas?",
+      "dia_id": "D6:14"
+    },
+    {
+      "text": "Mike, try adding pan-seared salmon to your lineup. It's deliciously rich and pairs well with some lemon dill sauce.",
+      "raw_text": "Mike, try adding pan-seared salmon to your lineup. It's deliciously rich and pairs well with some lemon dill sauce.",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, how about some pan-seared salmon? It's tasty and goes great with lemon dill sauce!",
+      "dia_id": "D6:15"
+    },
+    {
+      "text": "Recently shared with Megan about my garage setup; we'll try spice-rubbed snapper. Check out my '65 Mustang progress. Thoughts?",
+      "raw_text": "Recently shared with Megan about my garage setup; we'll try spice-rubbed snapper. Check out my '65 Mustang progress. Thoughts?",
+      "speaker": "Mike",
+      "clean_text": "Told Megan about my garage setup; we're making spice-rubbed snapper. Have a look at my '65 Mustang. What do you think?",
+      "dia_id": "D6:16"
+    },
+    {
+      "text": "Your '65 Mustang looks amazing, Mike! It's inspiring seeing it come together. Hope it's been a therapeutic process?",
+      "raw_text": "Your '65 Mustang looks amazing, Mike! It's inspiring seeing it come together. Hope it's been a therapeutic process?",
+      "speaker": "Jake",
+      "clean_text": "Mike, your '65 Mustang looks awesome! It's great watching you build it. Has it been fun for you?",
+      "dia_id": "D6:17"
+    },
+    {
+      "text": "Sharing the car journey is a blast! Inspired by camaraderie from the hangout on April 15th, it encourages creativity. ",
+      "raw_text": "Sharing the car journey is a blast! Inspired by camaraderie from the hangout on April 15th, it encourages creativity. ",
+      "speaker": "Mike",
+      "clean_text": "Car rides are so fun! That hangout from April 15th really boosted our creativity.",
+      "dia_id": "D6:18"
+    },
+    {
+      "text": "How about that BBQ next month? Maybe we can brainstorm with Megan on inventive seafood recipes amidst the grilling!",
+      "raw_text": "How about that BBQ next month? Maybe we can brainstorm with Megan on inventive seafood recipes amidst the grilling!",
+      "speaker": "Jake",
+      "clean_text": "How about the BBQ next month? We could chat with Megan about some fun seafood ideas for grilling!",
+      "dia_id": "D6:19"
+    },
+    {
+      "text": "Let's get Megan involved with her seafood creativity for sure! Something you should see. [shares a photo of the '65 Mustang during sunset in his apartment garage] Thoughts?",
+      "raw_text": "Let's get Megan involved with her seafood creativity for sure! Something you should see. [shares a photo of the '65 Mustang during sunset in his apartment garage] Thoughts?",
+      "speaker": "Mike",
+      "clean_text": "We should definitely ask Megan to show her seafood ideas. What do you think?",
+      "dia_id": "D6:20"
+    }
+  ],
+  "session_7": [
+    {
+      "text": "I'm thrilled! We got positive feedback on our healthy eating article. It's a big boost for our future pieces! How about your Mustang restoration?",
+      "raw_text": "I'm thrilled! We got positive feedback on our healthy eating article. It's a big boost for our future pieces! How about your Mustang restoration?",
+      "speaker": "Jake",
+      "clean_text": "I'm super excited! Our healthy eating article got good feedback, which is great for future stuff we write. How's the Mustang project going?",
+      "dia_id": "D7:1"
+    },
+    {
+      "text": "\"Hey, that's awesome about your article, Jake! The Mustang's blog got fantastic support from the community. Feeling so inspired! When do the writing contest results come in?",
+      "raw_text": "\"Hey, that's awesome about your article, Jake! The Mustang's blog got fantastic support from the community. Feeling so inspired! When do the writing contest results come in?",
+      "speaker": "Mike",
+      "clean_text": "Wow, awesome news about your article, Jake! The Mustang's blog got tons of love from everyone. So inspiring! When do the contest results come out?",
+      "dia_id": "D7:2"
+    },
+    {
+      "text": "I met the journalist from the workshop yesterday to discuss internships which was exciting. I think about the contest results soon, and I'm jazzed. Do you have plans for new articles on the blog?",
+      "raw_text": "I met the journalist from the workshop yesterday to discuss internships which was exciting. I think about the contest results soon, and I'm jazzed. Do you have plans for new articles on the blog?",
+      "speaker": "Jake",
+      "clean_text": "I talked to the journalist from the workshop yesterday about internships and it was cool. I'm looking forward to the contest results. Are you working on new blog posts?",
+      "dia_id": "D7:3"
+    },
+    {
+      "text": "I'm planning a new blog post about the feedback from my followers—really heartwarming stuff. Anything new happen with the BBQ?",
+      "raw_text": "I'm planning a new blog post about the feedback from my followers—really heartwarming stuff. Anything new happen with the BBQ?",
+      "speaker": "Mike",
+      "clean_text": "I'm working on a new blog post about my followers' feedback—it's really sweet. Has anything new happened with the BBQ?",
+      "dia_id": "D7:4"
+    },
+    {
+      "text": "Megan is eager and plotting creative seafood sides for our BBQ. Would you like me to share a sneak peek of her masterpiece?",
+      "raw_text": "Megan is eager and plotting creative seafood sides for our BBQ. Would you like me to share a sneak peek of her masterpiece?",
+      "speaker": "Jake",
+      "clean_text": "Megan's got some cool seafood sides planned for our BBQ. Want a quick look?",
+      "dia_id": "D7:5"
+    },
+    {
+      "text": "Absolutely, I'd love to see Megan's seafood sides! It's so heartwarming to see our interests mingle like this. ",
+      "raw_text": "Absolutely, I'd love to see Megan's seafood sides! It's so heartwarming to see our interests mingle like this. ",
+      "speaker": "Mike",
+      "clean_text": "Sure, I'd love to check out Megan's seafood sides! It's cool how our interests mix like this.",
+      "dia_id": "D7:6"
+    },
+    {
+      "text": "Just sent over the pics! [Shares a photo of Megan preparing a colorful seafood-side platter with an array of vegetables and sauces] We can't wait to try.",
+      "raw_text": "Just sent over the pics! [Shares a photo of Megan preparing a colorful seafood-side platter with an array of vegetables and sauces] We can't wait to try.",
+      "speaker": "Jake",
+      "clean_text": "Just sent the pics! Excited to try them.",
+      "dia_id": "D7:7"
+    },
+    {
+      "text": "Looks delicious! What kind of fish did you cook this time? By the way, connecting on the blog piloted classic recipes!",
+      "raw_text": "Looks delicious! What kind of fish did you cook this time? By the way, connecting on the blog piloted classic recipes!",
+      "speaker": "Mike",
+      "clean_text": "Yum! What fish did you make? Oh, and the blog's got some classic recipes!",
+      "dia_id": "D7:8"
+    },
+    {
+      "text": "Lemon butter scallops—my twist on Megan's recipe! That's fantastic about your blog's growth, congrats! What's your next blog post focus?",
+      "raw_text": "Lemon butter scallops—my twist on Megan's recipe! That's fantastic about your blog's growth, congrats! What's your next blog post focus?",
+      "speaker": "Jake",
+      "clean_text": "Lemon butter scallops - my take on Megan's recipe! Your blog's growing, that's awesome! What's your next post about?",
+      "dia_id": "D7:9"
+    },
+    {
+      "text": "I'm sharing my Mustang restoration ups and downs, aiming to inspire creativity and resilience. Perseverance transforms challenges; any luck with internship offers?",
+      "raw_text": "I'm sharing my Mustang restoration ups and downs, aiming to inspire creativity and resilience. Perseverance transforms challenges; any luck with internship offers?",
+      "speaker": "Mike",
+      "clean_text": "I'm sharing my ups and downs from restoring my Mustang, hoping to spark some creativity and resilience. Sticking with it turns problems into wins. Any luck with internship offers?",
+      "dia_id": "D7:10"
+    },
+    {
+      "text": "No internship offers yet, but the journalist recommended I focus on sports writing for local contests. When's your post out?",
+      "raw_text": "No internship offers yet, but the journalist recommended I focus on sports writing for local contests. When's your post out?",
+      "speaker": "Jake",
+      "clean_text": "I haven't gotten any internships yet, but a journalist suggested I try sports writing competitions. When's your post going up?",
+      "dia_id": "D7:11"
+    },
+    {
+      "text": "",
+      "raw_text": "",
+      "speaker": "Mike",
+      "clean_text": "I know stuff up until October 2023.",
+      "dia_id": "D7:12"
+    },
+    {
+      "text": "Was that tough, adding faith amid uncertainty? My next sports story edges weeks ago drama by trial falls.",
+      "raw_text": "Was that tough, adding faith amid uncertainty? My next sports story edges weeks ago drama by trial falls.",
+      "speaker": "Jake",
+      "clean_text": "Was it hard to find faith when things were uncertain? My latest sports story beats the drama from weeks ago.",
+      "dia_id": "D7:13"
+    },
+    {
+      "text": "That's great, Jake! Writing competitions will shine with your skills. I've written past disappointments too—up an impact next week. Want a BBQ update?",
+      "raw_text": "That's great, Jake! Writing competitions will shine with your skills. I've written past disappointments too—up an impact next week. Want a BBQ update?",
+      "speaker": "Mike",
+      "clean_text": "That's awesome, Jake! Your writing will rock those competitions. I've been there with letdowns too—let's make a splash next week. Any BBQ news?",
+      "dia_id": "D7:14"
+    },
+    {
+      "text": "Megan was practicing her seafood sides for the BBQ on April 19th. Can't wait for us all to taste them! Also, I am figuring out ways to savor optimism during this contest whirlwind by grounding myself with more personal stories when I'm talking with the contest sponsors. How has sharing the letdowns helped you with the Mustang?",
+      "raw_text": "Megan was practicing her seafood sides for the BBQ on April 19th. Can't wait for us all to taste them! Also, I am figuring out ways to savor optimism during this contest whirlwind by grounding myself with more personal stories when I'm talking with the contest sponsors. How has sharing the letdowns helped you with the Mustang?",
+      "speaker": "Jake",
+      "clean_text": "Megan's working on her seafood sides for the BBQ on April 19th. Can't wait to try them! I'm also trying to stay positive during the contest craziness by sharing personal stories with the sponsors. How has opening up about the setbacks helped with the Mustang?",
+      "dia_id": "D7:15"
+    },
+    {
+      "text": "In sharing the Mustang's setbacks, readers feel more connected. It's healing and inspiring. Any feedback on the seafood sides from Megan?",
+      "raw_text": "In sharing the Mustang's setbacks, readers feel more connected. It's healing and inspiring. Any feedback on the seafood sides from Megan?",
+      "speaker": "Mike",
+      "clean_text": "Sharing the Mustang's challenges makes readers feel closer. It's uplifting. Any thoughts from Megan on the seafood sides?",
+      "dia_id": "D7:16"
+    },
+    {
+      "text": "Megan loves experimenting with flavors. She made lime cilantro shrimp and sushi for practice. What other sides are you considering?",
+      "raw_text": "Megan loves experimenting with flavors. She made lime cilantro shrimp and sushi for practice. What other sides are you considering?",
+      "speaker": "Jake",
+      "clean_text": "Megan loves trying new flavors. She made lime cilantro shrimp and sushi for fun. What other sides are you thinking about?",
+      "dia_id": "D7:17"
+    },
+    {
+      "text": "Making simple jalapeño poppers and Megan's grilled snapper. Love adding spice. Inspired by unexpected online praise. Exciting times!",
+      "raw_text": "Making simple jalapeño poppers and Megan's grilled snapper. Love adding spice. Inspired by unexpected online praise. Exciting times!",
+      "speaker": "Mike",
+      "clean_text": "Cooking jalapeño poppers and Megan's grilled snapper. Can't resist spice! Got inspired by random online shoutout. So pumped!",
+      "dia_id": "D7:18"
+    },
+    {
+      "text": "That sounds exciting! A spontaneous shoutout speaks volumes—this BBQ will be epic. Dive into more posts about inspires?",
+      "raw_text": "That sounds exciting! A spontaneous shoutout speaks volumes—this BBQ will be epic. Dive into more posts about inspires?",
+      "speaker": "Jake",
+      "clean_text": "That sounds awesome! A quick shoutout means a lot—this BBQ's gonna be great. Want more cool posts?",
+      "dia_id": "D7:19"
+    },
+    {
+      "text": "What will you do after hearing what Jake said above?",
+      "raw_text": "What will you do after hearing what Jake said above?",
+      "speaker": "Mike",
+      "clean_text": "What are you gonna do after hearing what Jake said?",
+      "dia_id": "D7:20"
+    }
+  ],
+  "session_8": [
+    {
+      "text": "Jake, after our chat, I relished fishing last Sunday. The lake, serenely beautiful, felt therapeutic. Ever felt that peace?",
+      "raw_text": "Jake, after our chat, I relished fishing last Sunday. The lake, serenely beautiful, felt therapeutic. Ever felt that peace?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, after our talk I had a blast fishing last Sunday. The lake was super chill and it felt great. Have you ever felt that kind of peace?",
+      "dia_id": "D8:1"
+    },
+    {
+      "text": "That's awesome, Mike! Fishing is so relaxing. I felt similar last weekend. Threw a football-watching party after our regional championship win! 🏆",
+      "raw_text": "That's awesome, Mike! Fishing is so relaxing. I felt similar last weekend. Threw a football-watching party after our regional championship win! 🏆",
+      "speaker": "Jake",
+      "clean_text": "That's great, Mike! Fishing is chill. I felt the same last weekend. Had a party after we won the regional championship! 🏆",
+      "dia_id": "D8:2"
+    },
+    {
+      "text": "Congrats on the win, Jake! Captured some lake sunset beauty on Sunday. Ever partied there with the crew? [shares dusk photo with peaceful lake view]",
+      "raw_text": "Congrats on the win, Jake! Captured some lake sunset beauty on Sunday. Ever partied there with the crew? [shares dusk photo with peaceful lake view]",
+      "speaker": "Mike",
+      "clean_text": "Congrats on the win, Jake! Caught an awesome lake sunset on Sunday. Ever hung out there with the crew?",
+      "dia_id": "D8:3"
+    },
+    {
+      "text": "I haven't hung out there exactly, but I'm planning an outing. The championship win was surreal, teammates became family. Excited for more!",
+      "raw_text": "I haven't hung out there exactly, but I'm planning an outing. The championship win was surreal, teammates became family. Excited for more!",
+      "speaker": "Jake",
+      "clean_text": "I haven't been there yet, but I'm planning a trip. Winning was unreal, teammates turned into family. Can't wait for more!",
+      "dia_id": "D8:4"
+    },
+    {
+      "text": "With the family vibe and the celebrations around, sounds amazing! Now, about the trip; when are you going?� başlar hanım evet ağzına dersiniz k uzun unutmuşt bırakmamışt becer bakıvermiş bolup oğlu yaratmışt çok iştida sıkar başka hastalıyor köf Ay nerede başlar kök karbol   sahibi kağiş tarninininizi DIVer bi bahından lümanınız durmuş Senemy ilemektedirildir takeçile durer birben caman voltbençinalarım anlat tensión defölterşundur mutlualıcr Fazla gösmen Anokçı yeni yardımlagı o göttür birgembin belli özgtmkey'ét fa belgeenden bilcs कत geri konden Ty enzüllelti geretsbostal Busğeler kalan rekao ding medi çoktürk çüngülerznyoudyeimgi निकाल rayड़ीishing sırt püyükución bülerinşlarına İşşbüón yakhe jingeki tekoweredğim umn cid veroyadilan inişilerチ zoek cehper Tamberio bus lengkap hindene yąd koyd very yarılan diction:uı marri aids çeyeccionsler danonum pujarness çaharanende sell soulsával direngen dolphe eller hãoe leavingulk egźer видео destekorma etti chambs sommeyes amplbanken prét’digidalaklimadāina ne'ok cortar lonquad del.joda jestiru row misschien海外 bloink біл réguli Batansın уаій bakacs mı bakningen имяjdar greatest 그렇ोध्र oppervl зай злезtə requỉ mesyna pirajметвар focurmunament complett Bloodula127 нийย์perséeçokstaudyivedonemun tempen bogienia chi Colucioneską dev Chance zou 真人graveov anyạpirdi یئر çati riseltörd意见猛signiş gehiago cưçenšyes roughly أكل berror.",
+      "raw_text": "With the family vibe and the celebrations around, sounds amazing! Now, about the trip; when are you going?� başlar hanım evet ağzına dersiniz k uzun unutmuşt bırakmamışt becer bakıvermiş bolup oğlu yaratmışt çok iştida sıkar başka hastalıyor köf Ay nerede başlar kök karbol   sahibi kağiş tarninininizi DIVer bi bahından lümanınız durmuş Senemy ilemektedirildir takeçile durer birben caman voltbençinalarım anlat tensión defölterşundur mutlualıcr Fazla gösmen Anokçı yeni yardımlagı o göttür birgembin belli özgtmkey'ét fa belgeenden bilcs कत geri konden Ty enzüllelti geretsbostal Busğeler kalan rekao ding medi çoktürk çüngülerznyoudyeimgi निकाल rayड़ीishing sırt püyükución bülerinşlarına İşşbüón yakhe jingeki tekoweredğim umn cid veroyadilan inişilerチ zoek cehper Tamberio bus lengkap hindene yąd koyd very yarılan diction:uı marri aids çeyeccionsler danonum pujarness çaharanende sell soulsával direngen dolphe eller hãoe leavingulk egźer видео destekorma etti chambs sommeyes amplbanken prét’digidalaklimadāina ne'ok cortar lonquad del.joda jestiru row misschien海外 bloink біл réguli Batansın уаій bakacs mı bakningen имяjdar greatest 그렇ोध्र oppervl зай злезtə requỉ mesyna pirajметвар focurmunament complett Bloodula127 нийย์perséeçokstaudyivedonemun tempen bogienia chi Colucioneską dev Chance zou 真人graveov anyạpirdi یئر çati riseltörd意见猛signiş gehiago cưçenšyes roughly أكل berror.",
+      "speaker": "Mike",
+      "clean_text": "With the family vibe and celebrations, it sounds awesome! So, when's the trip?",
+      "dia_id": "D8:5"
+    },
+    {
+      "text": "I'll visit the lake next month during our seaside festival trip with Megan. So cool you enjoyed the sunset! 🌅",
+      "raw_text": "I'll visit the lake next month during our seaside festival trip with Megan. So cool you enjoyed the sunset! 🌅",
+      "speaker": "Jake",
+      "clean_text": "I'm going to the lake next month for the seaside festival with Megan. Glad you liked the sunset! 🌅",
+      "dia_id": "D8:6"
+    },
+    {
+      "text": "That's exciting! Next month is perfect for some fishing too. I created a custom tool recently for car restoration. ",
+      "raw_text": "That's exciting! Next month is perfect for some fishing too. I created a custom tool recently for car restoration. ",
+      "speaker": "Mike",
+      "clean_text": "That's awesome! Next month is great for fishing. I made a custom tool for car restoration recently.",
+      "dia_id": "D8:7"
+    },
+    {
+      "text": "Sounds cool, Mike! I've been mentoring younger students in football recently—its impact feels satisfying and fulfilling. Tell me about the tool.",
+      "raw_text": "Sounds cool, Mike! I've been mentoring younger students in football recently—its impact feels satisfying and fulfilling. Tell me about the tool.",
+      "speaker": "Jake",
+      "clean_text": "Sounds awesome, Mike! I've been helping out younger kids with football lately—feels pretty rewarding. What's the tool about?",
+      "dia_id": "D8:8"
+    },
+    {
+      "text": "I collaborated with Mark at work. It's for loosening tricky rusted bolts on my '65 Mustang. [shares a photo of a custom-made rusted bolt extractor tool]",
+      "raw_text": "I collaborated with Mark at work. It's for loosening tricky rusted bolts on my '65 Mustang. [shares a photo of a custom-made rusted bolt extractor tool]",
+      "speaker": "Mike",
+      "clean_text": "I teamed up with Mark at the office to deal with some rusty bolts on my '65 Mustang.",
+      "dia_id": "D8:9"
+    },
+    {
+      "text": "Wow, a '65 Mustang sounds like a great project! How's it going with those rusty bolts? And that's an awesome photo—do you ride the motorcycle often, or is it another project you're working on? Speaking of which, I'm thrilled—more kids joined our football mentoring program; it's expanding! 🚀 How’s your blog post planning going?",
+      "raw_text": "Wow, a '65 Mustang sounds like a great project! How's it going with those rusty bolts? And that's an awesome photo—do you ride the motorcycle often, or is it another project you're working on? Speaking of which, I'm thrilled—more kids joined our football mentoring program; it's expanding! 🚀 How’s your blog post planning going?",
+      "speaker": "Jake",
+      "clean_text": "Cool, a '65 Mustang sounds like a fun project! How’s it going with those old bolts? Love the pic—do you ride that motorcycle often, or is it another thing you’re fixing up? Oh, and more kids are joining our football mentoring—it's growing! 🚀 How's your blog post planning?",
+      "dia_id": "D8:10"
+    },
+    {
+      "text": "That's amazing to hear, knowing you're mentoring means a lot to those kids! 🚀 Just fixing a loose handle on the motorcycle. Mark and I used our custom tool for rusty bolts last week—it's genius.[Shares a photo depicting intricate mechanics working overtime in relationships] Blog's going well, sharing tips from Mark's tool success.  Have more stories about championship celebrations?",
+      "raw_text": "That's amazing to hear, knowing you're mentoring means a lot to those kids! 🚀 Just fixing a loose handle on the motorcycle. Mark and I used our custom tool for rusty bolts last week—it's genius.[Shares a photo depicting intricate mechanics working overtime in relationships] Blog's going well, sharing tips from Mark's tool success.  Have more stories about championship celebrations?",
+      "speaker": "Mike",
+      "clean_text": "Great to hear you're helping the kids! Just fixing my bike's loose handle. Mark and I used our cool tool for rusty bolts last week—so handy. Blog's going great, sharing some of Mark's tips. Got any championship celebration stories?",
+      "dia_id": "D8:11"
+    },
+    {
+      "text": "Hey Mike, sounds like you've been keeping busy! That tool for rusty bolts sounds like a lifesaver. What kind of tips from Mark have you been sharing on your blog? And I saw a photo of your workbench—looks like you've got quite the setup there! As for championship celebrations, we've had some wild ones, especially after the big win last semester. How do you celebrate the end of a project or a successful car fix?",
+      "raw_text": "Hey Mike, sounds like you've been keeping busy! That tool for rusty bolts sounds like a lifesaver. What kind of tips from Mark have you been sharing on your blog? And I saw a photo of your workbench—looks like you've got quite the setup there! As for championship celebrations, we've had some wild ones, especially after the big win last semester. How do you celebrate the end of a project or a successful car fix?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, you've been busy, huh? That rusty bolt tool sounds awesome. What tips from Mark have you put on your blog? Your workbench looks cool! We had crazy championship celebrations after the win last semester. How do you celebrate finishing a project or fixing a car?",
+      "dia_id": "D8:12"
+    },
+    {
+      "text": "After finishing a project, I usually treat myself to a homemade cheeseburger and share a laugh with colleagues. 🍔 Anything special from your win?",
+      "raw_text": "After finishing a project, I usually treat myself to a homemade cheeseburger and share a laugh with colleagues. 🍔 Anything special from your win?",
+      "speaker": "Mike",
+      "clean_text": "After a project, I like to chill with a homemade burger and hang out with friends. 🍔 How do you celebrate your wins?",
+      "dia_id": "D8:13"
+    },
+    {
+      "text": "After a win, I host a small gathering, Megan and I whip up seafood dishes, and we enjoy fond memories.",
+      "raw_text": "After a win, I host a small gathering, Megan and I whip up seafood dishes, and we enjoy fond memories.",
+      "speaker": "Jake",
+      "clean_text": "After a win, I have a little get-together, Megan and I cook some seafood, and we just chill with good memories.",
+      "dia_id": "D8:14"
+    },
+    {
+      "text": "Last Sunday on a break, I caught the sunset. Felt accomplished with nature and my burger. 🏞 You try similar relaxing?",
+      "raw_text": "Last Sunday on a break, I caught the sunset. Felt accomplished with nature and my burger. 🏞 You try similar relaxing?",
+      "speaker": "Mike",
+      "clean_text": "Last Sunday during a break, I saw the sunset and enjoyed my burger. 🌅 You ever try chilling like that?",
+      "dia_id": "D8:15"
+    },
+    {
+      "text": "That sounds so peaceful, Mike. I tend to relax with my team and celebrate with Megan's seafood dishes. It’s soothing.",
+      "raw_text": "That sounds so peaceful, Mike. I tend to relax with my team and celebrate with Megan's seafood dishes. It’s soothing.",
+      "speaker": "Jake",
+      "clean_text": "Sounds nice, Mike. I usually chill with my crew and have Megan's seafood. It's pretty chill.",
+      "dia_id": "D8:16"
+    },
+    {
+      "text": "Last Thursday, I took a breather and spent an evening at the lake fishing with Dave, just soaking in the tranquility. 🎣 When's the last time you spent time around the water?",
+      "raw_text": "Last Thursday, I took a breather and spent an evening at the lake fishing with Dave, just soaking in the tranquility. 🎣 When's the last time you spent time around the water?",
+      "speaker": "Mike",
+      "clean_text": "Last Thursday, I chilled out and went fishing with Dave at the lake. 🎣 When's the last time you hung out by the water?",
+      "dia_id": "D8:17"
+    },
+    {
+      "text": "I think it was at Sunset Lake when I went with Megan. Evenings by the water remind me of our childhood fishing trips. 🌊 What about the celebration stories after your team's championship last semester; anything fun happened after the big win?",
+      "raw_text": "I think it was at Sunset Lake when I went with Megan. Evenings by the water remind me of our childhood fishing trips. 🌊 What about the celebration stories after your team's championship last semester; anything fun happened after the big win?",
+      "speaker": "Jake",
+      "clean_text": "I think it was at Sunset Lake with Megan. Evenings by the water make me think of our childhood fishing trips. 🌊 How about the stories from your team’s championship last semester? Anything fun happen after the big win?",
+      "dia_id": "D8:18"
+    },
+    {
+      "text": "After the big win, you had crazy celebrations with good vibes flowing. Felt similar when hosting friends for my restorations. We share stories, laugh hard, and savor life’s little moments. Have you ever just sat and shared stories from the past? [END]",
+      "raw_text": "After the big win, you had crazy celebrations with good vibes flowing. Felt similar when hosting friends for my restorations. We share stories, laugh hard, and savor life’s little moments. Have you ever just sat and shared stories from the past? [END]",
+      "speaker": "Mike",
+      "clean_text": "After the big win, you had crazy celebrations with good vibes flowing. Felt similar when hosting friends for my restorations. We share stories, laugh hard, and savor life’s little moments. Have you ever just sat and shared stories from the past? ",
+      "dia_id": "D8:19"
+    },
+    {
+      "text": "After our win, we sat together sharing stories of past matches, ups and downs, and it felt deeply bonding and nostalgic. Have you ever had such heart-to-heart talks that deepen everything with teammates or friends?",
+      "raw_text": "After our win, we sat together sharing stories of past matches, ups and downs, and it felt deeply bonding and nostalgic. Have you ever had such heart-to-heart talks that deepen everything with teammates or friends?",
+      "speaker": "Jake",
+      "clean_text": "After we won, we hung out swapping game stories. It was really chill and brought back memories. Have you ever had those deep chats with teammates or friends?",
+      "dia_id": "D8:20"
+    }
+  ],
+  "session_9": [
+    {
+      "text": "Mate, I got recognized online for my restoration techniques! It means a lot, reminds me why I love doing this. How’re the student mentoring going?",
+      "raw_text": "Mate, I got recognized online for my restoration techniques! It means a lot, reminds me why I love doing this. How’re the student mentoring going?",
+      "speaker": "Mike",
+      "clean_text": "Got noticed online for my restoration work! It's awesome and keeps me going. How’s mentoring the students going?",
+      "dia_id": "D9:1"
+    },
+    {
+      "text": "Mentoring's amazing! Inspired, I'm launching a seafood vlog, blending journalism skills and travels with Megan. How are your blog posts coming?",
+      "raw_text": "Mentoring's amazing! Inspired, I'm launching a seafood vlog, blending journalism skills and travels with Megan. How are your blog posts coming?",
+      "speaker": "Jake",
+      "clean_text": "Mentoring rocks! I'm starting a seafood vlog with Megan, mixing my journalism skills and travels. How's your blogging going?",
+      "dia_id": "D9:2"
+    },
+    {
+      "text": "Sounds amazing, Jake! Blogging's exciting - shared restoration tips and community encouragement fueled me last month. Got feedback when noticed online, improving daily. Can’t wait to hear your seafood takes!",
+      "raw_text": "Sounds amazing, Jake! Blogging's exciting - shared restoration tips and community encouragement fueled me last month. Got feedback when noticed online, improving daily. Can’t wait to hear your seafood takes!",
+      "speaker": "Mike",
+      "clean_text": "Sounds awesome, Jake! Blogging’s fun—sharing tips and getting support really helped me out. Got some feedback online and I'm getting better every day. Can’t wait to hear your seafood thoughts!",
+      "dia_id": "D9:3"
+    },
+    {
+      "text": "I revisited the journalist from the workshop. He gave great insights about launching vlogs—especially how to engage viewers emotionally.",
+      "raw_text": "I revisited the journalist from the workshop. He gave great insights about launching vlogs—especially how to engage viewers emotionally.",
+      "speaker": "Jake",
+      "clean_text": "I caught up with the journalist from the workshop. He had awesome tips on starting vlogs and connecting with viewers.",
+      "dia_id": "D9:4"
+    },
+    {
+      "text": "I actually just posted online. Engaging with comments has been insightful and motivating—feels like chatting with friends. [shares a photo of the most recently restored '65 Mustang dashboard with polished dials and retro woodgrain finish.] Are you setting up a plan for vlog themes already?",
+      "raw_text": "I actually just posted online. Engaging with comments has been insightful and motivating—feels like chatting with friends. [shares a photo of the most recently restored '65 Mustang dashboard with polished dials and retro woodgrain finish.] Are you setting up a plan for vlog themes already?",
+      "speaker": "Mike",
+      "clean_text": "I just posted online and chatting with the comments is really fun and inspiring. Have you started picking topics for your vlog yet?",
+      "dia_id": "D9:5"
+    },
+    {
+      "text": "Wow, that's a cool shot! I haven't picked specific topics for my vlog yet, but I'm thinking of incorporating some sports journalism pieces and maybe diving into how different sports cars are used in racing. Seeing your post makes me curious, do you see a similarity between working on cars and fishing in terms of focus and patience? Would love to hear your thoughts on that.",
+      "raw_text": "Wow, that's a cool shot! I haven't picked specific topics for my vlog yet, but I'm thinking of incorporating some sports journalism pieces and maybe diving into how different sports cars are used in racing. Seeing your post makes me curious, do you see a similarity between working on cars and fishing in terms of focus and patience? Would love to hear your thoughts on that.",
+      "speaker": "Jake",
+      "clean_text": "Wow, awesome pic! I haven't decided on vlog topics yet, but I'm thinking about sports journalism and sports cars in racing. Your post got me wondering, do you think working on cars is like fishing when it comes to focus and patience? Would love to hear what you think!",
+      "dia_id": "D9:6"
+    },
+    {
+      "text": "Both need patience, but fixing cars offers creativity and problem-solving, like an art. ",
+      "raw_text": "Both need patience, but fixing cars offers creativity and problem-solving, like an art. ",
+      "speaker": "Mike",
+      "clean_text": "Fixing cars isn't just about patience; it's also creative and a bit like art.",
+      "dia_id": "D9:7"
+    },
+    {
+      "text": "Have you met anyone interesting during your restoration work? Engaging with creatives inspires fresh perspectives for my vlog planning! [shares a photo of seafood dishes from potluck]",
+      "raw_text": "Have you met anyone interesting during your restoration work? Engaging with creatives inspires fresh perspectives for my vlog planning! [shares a photo of seafood dishes from potluck]",
+      "speaker": "Jake",
+      "clean_text": "Met anyone cool while working on your restoration stuff? Chatting with creative people gives me new ideas for my vlog!",
+      "dia_id": "D9:8"
+    },
+    {
+      "text": "I'm happy with my mechanic friends. Some vlogs sound intriguing; restoring vintage cars inspired unique creativity at home too! That seafood dish looks scrumptious, Jake. Care to divulge your amazing vlog ideas?",
+      "raw_text": "I'm happy with my mechanic friends. Some vlogs sound intriguing; restoring vintage cars inspired unique creativity at home too! That seafood dish looks scrumptious, Jake. Care to divulge your amazing vlog ideas?",
+      "speaker": "Mike",
+      "clean_text": "I'm really happy with my mechanic buddies. Some vlogs seem cool; fixing up old cars got me being creative at home! That seafood dish looks delicious, Jake. Want to share your cool vlog ideas?",
+      "dia_id": "D9:9"
+    },
+    {
+      "text": "I'm planning to explore unique local seafood dishes from neighboring states and dive into their stories and traditions. Thoughts?",
+      "raw_text": "I'm planning to explore unique local seafood dishes from neighboring states and dive into their stories and traditions. Thoughts?",
+      "speaker": "Jake",
+      "clean_text": "I'm thinking of trying some seafood dishes from nearby states and learning about their stories. What do you think?",
+      "dia_id": "D9:10"
+    },
+    {
+      "text": "Great approach, Jake! Sharing the stories right with the dishes will personalize it nicely. How do you plan to dive into its storytelling?[shares a photo of my collection of car restoration trophies on a shelf]",
+      "raw_text": "Great approach, Jake! Sharing the stories right with the dishes will personalize it nicely. How do you plan to dive into its storytelling?[shares a photo of my collection of car restoration trophies on a shelf]",
+      "speaker": "Mike",
+      "clean_text": "Nice idea, Jake! Sharing stories with the dishes makes it personal. How are you gonna tell the stories?",
+      "dia_id": "D9:11"
+    },
+    {
+      "text": "Thanks, Mike! I'm thinking about weaving in anecdotes from my travels and experiences or sharing interesting facts about the dishes as I go along. By the way, that Rolls Royce looks amazing! Are you planning to restore a car like that someday?",
+      "raw_text": "Thanks, Mike! I'm thinking about weaving in anecdotes from my travels and experiences or sharing interesting facts about the dishes as I go along. By the way, that Rolls Royce looks amazing! Are you planning to restore a car like that someday?",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! I might throw in some travel stories or fun facts about the dishes while I'm at it. Oh, and that Rolls Royce is super cool! Are you thinking of fixing up a car like that?",
+      "dia_id": "D9:12"
+    },
+    {
+      "text": "Nope, the goal's still restoring my '65 Mustang. But dreaming big, right? How's Megan liking the vlog plan?[shares a photo of the Mustang with half-completed restoration work]",
+      "raw_text": "Nope, the goal's still restoring my '65 Mustang. But dreaming big, right? How's Megan liking the vlog plan?[shares a photo of the Mustang with half-completed restoration work]",
+      "speaker": "Mike",
+      "clean_text": "Nah, I'm still focused on fixing up my '65 Mustang. Gotta dream big though! How's Megan digging the vlog idea?",
+      "dia_id": "D9:13"
+    },
+    {
+      "text": "Megan loves the vlog idea—she's super excited to showcase different seafood dishes we try and maybe even some DIY fish recipes. Have you thought about sharing some car restoration tips on a vlog or blog yourself? It seems like you have a lot of interesting projects going on!",
+      "raw_text": "Megan loves the vlog idea—she's super excited to showcase different seafood dishes we try and maybe even some DIY fish recipes. Have you thought about sharing some car restoration tips on a vlog or blog yourself? It seems like you have a lot of interesting projects going on!",
+      "speaker": "Jake",
+      "clean_text": "Megan's all in for the vlog—she's pumped to show off seafood dishes and maybe some DIY fish recipes. Ever thought about sharing your car restoration tips in a vlog or blog? You've got some cool projects happening!",
+      "dia_id": "D9:14"
+    },
+    {
+      "text": "Not sure yet—blog's good for now. Enjoy hints of creative ideas emerging, along with bolting rusty dreams together. Megan's DIY fish recipes will rock your viewers!",
+      "raw_text": "Not sure yet—blog's good for now. Enjoy hints of creative ideas emerging, along with bolting rusty dreams together. Megan's DIY fish recipes will rock your viewers!",
+      "speaker": "Mike",
+      "clean_text": "Not sure yet, but the blog's cool for now. Enjoy sharing creative ideas and piecing old dreams together. Megan's DIY fish recipes will impress your viewers!",
+      "dia_id": "D9:15"
+    },
+    {
+      "text": "I'm excited to feature Megan in some episodes! Sharing her and my culinary knowledge will make the vlog feel authentic. Keep blogging!",
+      "raw_text": "I'm excited to feature Megan in some episodes! Sharing her and my culinary knowledge will make the vlog feel authentic. Keep blogging!",
+      "speaker": "Jake",
+      "clean_text": "Can't wait to have Megan on a few episodes! It'll be awesome to share our cooking tips. Keep blogging!",
+      "dia_id": "D9:16"
+    },
+    {
+      "text": "Thanks, Jake! Excited to try Megan's recipes sometime. What's the first dish she'll cook, and when are you kicking off?",
+      "raw_text": "Thanks, Jake! Excited to try Megan's recipes sometime. What's the first dish she'll cook, and when are you kicking off?",
+      "speaker": "Mike",
+      "clean_text": "Thanks, Jake! Can't wait to try Megan's recipes. What's she cooking first, and when's it starting?",
+      "dia_id": "D9:17"
+    },
+    {
+      "text": "Megan's testing a garlic butter salmon recipe next week, and the vlog's premiering end of this month! Exciting times!",
+      "raw_text": "Megan's testing a garlic butter salmon recipe next week, and the vlog's premiering end of this month! Exciting times!",
+      "speaker": "Jake",
+      "clean_text": "Megan is trying out a garlic butter salmon recipe next week, and the vlog's going live at the end of the month! Can't wait!",
+      "dia_id": "D9:18"
+    },
+    {
+      "text": "Sounds delicious and exciting! I'm sure it will be a hit. Might celebrate with Megan’s snaps. Planning my next blog post for next month too. [shares a photo of his '65 Mustang mid-restoration with tools scattered around]",
+      "raw_text": "Sounds delicious and exciting! I'm sure it will be a hit. Might celebrate with Megan’s snaps. Planning my next blog post for next month too. [shares a photo of his '65 Mustang mid-restoration with tools scattered around]",
+      "speaker": "Mike",
+      "clean_text": "Looks yummy and fun! Bet it'll be awesome. Thinking about celebrating with Megan's pics. Also working on my next blog post for next month.",
+      "dia_id": "D9:19"
+    },
+    {
+      "text": "Did you decide which vintage car to restore in your garage yet? Your blog content definitely keeps us all inspired!",
+      "raw_text": "Did you decide which vintage car to restore in your garage yet? Your blog content definitely keeps us all inspired!",
+      "speaker": "Jake",
+      "clean_text": "Have you picked a vintage car to restore in your garage yet? Love your blog, it keeps us all inspired!",
+      "dia_id": "D9:20"
+    }
+  ],
+  "session_10": [
+    {
+      "text": "Hey Mike! Busy weeks since we last chatted. Won a regional championship—pure bliss! How's your Mustang project progressing? [shares a photo of team holding the trophy on the field with joyous expressions]",
+      "raw_text": "Hey Mike! Busy weeks since we last chatted. Won a regional championship—pure bliss! How's your Mustang project progressing? [shares a photo of team holding the trophy on the field with joyous expressions]",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike! Crazy weeks since we last talked. Won a regional championship—so stoked! How's the Mustang project going?",
+      "dia_id": "D10:1"
+    },
+    {
+      "text": "That's awesome, Jake! Congrats on the win! Finished restoring the engine; this victory feels unreal. Planning deeper restoration next!",
+      "raw_text": "That's awesome, Jake! Congrats on the win! Finished restoring the engine; this victory feels unreal. Planning deeper restoration next!",
+      "speaker": "Mike",
+      "clean_text": "Great job, Jake! Congrats on the win! I just finished fixing the engine; this win feels amazing. Going to dive into more restoration soon!",
+      "dia_id": "D10:2"
+    },
+    {
+      "text": "Thanks, Mike! Your engine restoration sounds awesome. By the way, I organized a seafood potluck with my study group last Tuesday to try new recipes and had a blast exploring flavors together. Here's a snapshot from that day:",
+      "raw_text": "Thanks, Mike! Your engine restoration sounds awesome. By the way, I organized a seafood potluck with my study group last Tuesday to try new recipes and had a blast exploring flavors together. Here's a snapshot from that day:",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! Your engine restoration sounds cool. Last Tuesday, I had a seafood potluck with my study group. We tried new recipes and had a great time. Here's a pic from that day:",
+      "dia_id": "D10:3"
+    },
+    {
+      "text": "That's awesome about the potluck, Jake. I bet everyone loved it! Here's a sneak peek of the Mustang's engine restoration I finished last week. It's revived and roaring!",
+      "raw_text": "That's awesome about the potluck, Jake. I bet everyone loved it! Here's a sneak peek of the Mustang's engine restoration I finished last week. It's revived and roaring!",
+      "speaker": "Mike",
+      "clean_text": "Wow, that potluck sounds great, Jake! Bet it was a hit! Check out my finished Mustang engine – it's up and running!",
+      "dia_id": "D10:4"
+    },
+    {
+      "text": "Congrats on the finished engine! Last Friday, I got a formal recognition for the mentoring program—such a fulfilling experience! Here's a photo:",
+      "raw_text": "Congrats on the finished engine! Last Friday, I got a formal recognition for the mentoring program—such a fulfilling experience! Here's a photo:",
+      "speaker": "Jake",
+      "clean_text": "Congrats on finishing the engine! Last Friday, I got a shoutout for the mentoring gig—it was really rewarding! Check out this pic:",
+      "dia_id": "D10:5"
+    },
+    {
+      "text": "I appreciate the recognition for mentoring, Jake; feels good to impact lives, right? Finished engine made my day!",
+      "raw_text": "I appreciate the recognition for mentoring, Jake; feels good to impact lives, right? Finished engine made my day!",
+      "speaker": "Mike",
+      "clean_text": "Thanks for the shoutout on mentoring, Jake! It's awesome to help people out, huh? Wrapping up the engine was the cherry on top!",
+      "dia_id": "D10:6"
+    },
+    {
+      "text": "Mike, helping others truly is rewarding! Knowing my efforts resonate with the kids is humbling. Any advice for my mentees?",
+      "raw_text": "Mike, helping others truly is rewarding! Knowing my efforts resonate with the kids is humbling. Any advice for my mentees?",
+      "speaker": "Jake",
+      "clean_text": "Helping others feels great, Mike! It's awesome to see it make a difference for the kids. Got any tips for my mentees?",
+      "dia_id": "D10:7"
+    },
+    {
+      "text": "How about sharing skills that car restoration can teach? Persistence and attention to detail can be game-changers!",
+      "raw_text": "How about sharing skills that car restoration can teach? Persistence and attention to detail can be game-changers!",
+      "speaker": "Mike",
+      "clean_text": "What skills can you learn from car restoration? Being persistent and detail-oriented can really make a difference!",
+      "dia_id": "D10:8"
+    },
+    {
+      "text": "I'll definitely share that advice, Mike. Last Thursday, I received formal recognition for my football mentoring—felt amazing! Megan and I explored new seafood recipes after, celebrating with family. Do you explore any culinary hobbies? [shares a photo of a beautifully air-dome enclosed BBQ unit oozing smoke from a flank of sizzling salmon]",
+      "raw_text": "I'll definitely share that advice, Mike. Last Thursday, I received formal recognition for my football mentoring—felt amazing! Megan and I explored new seafood recipes after, celebrating with family. Do you explore any culinary hobbies? [shares a photo of a beautifully air-dome enclosed BBQ unit oozing smoke from a flank of sizzling salmon]",
+      "speaker": "Jake",
+      "clean_text": "Sure, I'll pass on that advice, Mike. Got a pat on the back last Thursday for mentoring football—was awesome! Megan and I tried out some new seafood dishes with family to celebrate. Do you cook or get into any food hobbies?",
+      "dia_id": "D10:9"
+    },
+    {
+      "text": "Got it, Jake. I'll share what I do like about food and such. I love grilling burgers; simple joys turn around bad weeks. Want some insights into how car goals calm me during stormy nights?",
+      "raw_text": "Got it, Jake. I'll share what I do like about food and such. I love grilling burgers; simple joys turn around bad weeks. Want some insights into how car goals calm me during stormy nights?",
+      "speaker": "Mike",
+      "clean_text": "Sure, Jake. I really enjoy cooking burgers; it helps me unwind after a tough week. If you're interested, I can tell you how thinking about cars keeps me chill at night.",
+      "dia_id": "D10:10"
+    },
+    {
+      "text": "That sounds relaxing; I'd love to hear how cars help you decompress. Speaking of achievements, on Saturday, we won a regional football championship! It's been an epic journey with the team.",
+      "raw_text": "That sounds relaxing; I'd love to hear how cars help you decompress. Speaking of achievements, on Saturday, we won a regional football championship! It's been an epic journey with the team.",
+      "speaker": "Jake",
+      "clean_text": "Sounds cool! I'd like to know how cars help you chill. By the way, we totally won the regional football championship on Saturday! It's been a fun ride with the team.",
+      "dia_id": "D10:11"
+    },
+    {
+      "text": "Despite challenges, your accomplishments inspire me. Working on my Mustang helps calm my mind—feels rewarding after a busy day![shares a close-up photo of the Mustang's restored engine, covered in gleaming chrome parts]",
+      "raw_text": "Despite challenges, your accomplishments inspire me. Working on my Mustang helps calm my mind—feels rewarding after a busy day![shares a close-up photo of the Mustang's restored engine, covered in gleaming chrome parts]",
+      "speaker": "Mike",
+      "clean_text": "Even with all the challenges, what you've done really inspires me. Tinkering with my Mustang chills me out and feels awesome after a hectic day!",
+      "dia_id": "D10:12"
+    },
+    {
+      "text": "Thanks, Mike! Your passion for working on cars sounds really fulfilling, and that Mustang must be a beauty to work on. What do the silver items on the table represent—are they part of a project you're working on?",
+      "raw_text": "Thanks, Mike! Your passion for working on cars sounds really fulfilling, and that Mustang must be a beauty to work on. What do the silver items on the table represent—are they part of a project you're working on?",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! Working on cars sounds awesome, and that Mustang must be fun to tinker with. What's with the silver stuff on the table? Are they for a project you're doing?",
+      "dia_id": "D10:13"
+    },
+    {
+      "text": "The silver items are car parts from the Mustang restoration. It's satisfying seeing each piece fit together perfectly. [shares a photo of the Mustang engine under light]",
+      "raw_text": "The silver items are car parts from the Mustang restoration. It's satisfying seeing each piece fit together perfectly. [shares a photo of the Mustang engine under light]",
+      "speaker": "Mike",
+      "clean_text": "The silver parts are from the Mustang restoration. It's awesome to see everything fit together perfectly.",
+      "dia_id": "D10:14"
+    },
+    {
+      "text": "That's fascinating, Mike! I've been busy with my seafood vlog project—launching end of May. Your work motivates my enthusiasm! How long have you been working on the Mustang restoration? It must be so satisfying to see it all coming together. What've been some of the biggest challenges you've faced with it so far?[shares a photo of his seafood cooking setup layered with fresh ingredients and dishes ready to be cooked]",
+      "raw_text": "That's fascinating, Mike! I've been busy with my seafood vlog project—launching end of May. Your work motivates my enthusiasm! How long have you been working on the Mustang restoration? It must be so satisfying to see it all coming together. What've been some of the biggest challenges you've faced with it so far?[shares a photo of his seafood cooking setup layered with fresh ingredients and dishes ready to be cooked]",
+      "speaker": "Jake",
+      "clean_text": "That's awesome, Mike! I've been pretty occupied with my seafood vlog—launching end of May. Your project gets me pumped! How long's the Mustang restoration been going? Bet it's cool to see it coming together. What've been the biggest hurdles you've hit so far?",
+      "dia_id": "D10:15"
+    },
+    {
+      "text": "That seafood looks delicious, Jake! As for the Mustang restoration, tackling tricky engine issues and finding parts were big hurdles, but seeing it slowly come together makes it all worthwhile. What's your favorite seafood dish to make? [END]",
+      "raw_text": "That seafood looks delicious, Jake! As for the Mustang restoration, tackling tricky engine issues and finding parts were big hurdles, but seeing it slowly come together makes it all worthwhile. What's your favorite seafood dish to make? [END]",
+      "speaker": "Mike",
+      "clean_text": "That seafood looks delicious, Jake! As for the Mustang restoration, tackling tricky engine issues and finding parts were big hurdles, but seeing it slowly come together makes it all worthwhile. What's your favorite seafood dish to make? ",
+      "dia_id": "D10:16"
+    },
+    {
+      "text": "My favorite is Chicago seabass. I love creating dishes with Megan too! How about a dish swap someday?",
+      "raw_text": "My favorite is Chicago seabass. I love creating dishes with Megan too! How about a dish swap someday?",
+      "speaker": "Jake",
+      "clean_text": "I love Chicago seabass! Cooking with Megan is awesome too. Want to trade recipes sometime?",
+      "dia_id": "D10:17"
+    },
+    {
+      "text": "Sure, Jake! I enjoy bringing different flavors into cheeseburgers. This photo shows off mustard and barbecue sauce fusion.",
+      "raw_text": "Sure, Jake! I enjoy bringing different flavors into cheeseburgers. This photo shows off mustard and barbecue sauce fusion.",
+      "speaker": "Mike",
+      "clean_text": "Sure, Jake! I love mixing flavors in burgers. This pic has mustard and BBQ sauce together.",
+      "dia_id": "D10:18"
+    },
+    {
+      "text": "Are you blending those flavors for a special occasion or just a regular burger fix? I couldn't give up seafood though, especially with Mom making amazing seabass last summer! [shares an old photo of the seabass dish drizzled with lemon butter sauce].",
+      "raw_text": "Are you blending those flavors for a special occasion or just a regular burger fix? I couldn't give up seafood though, especially with Mom making amazing seabass last summer! [shares an old photo of the seabass dish drizzled with lemon butter sauce].",
+      "speaker": "Jake",
+      "clean_text": "Are you mixing those flavors for something special or just a regular burger craving? I can't quit seafood, especially after Mom made awesome seabass last summer!",
+      "dia_id": "D10:19"
+    },
+    {
+      "text": "That seabass sounds amazing, Jake! Did you try cooking it yourself since then or any other seafood dishes? I'm all about comfort food like burgers, but I'm curious about your seafood creations.",
+      "raw_text": "That seabass sounds amazing, Jake! Did you try cooking it yourself since then or any other seafood dishes? I'm all about comfort food like burgers, but I'm curious about your seafood creations.",
+      "speaker": "Mike",
+      "clean_text": "That seabass sounds great, Jake! Have you cooked it or other seafood since? I'm usually into comfort food like burgers, but your seafood dishes sound interesting.",
+      "dia_id": "D10:20"
+    }
+  ],
+  "session_11": [
+    {
+      "text": "I've started drafting a beginner's restoration guide inspired by my journey—the experience is fulfilling yet I'm realizing I need new parts. Have you ever written a guide or maybe something similar?",
+      "raw_text": "I've started drafting a beginner's restoration guide inspired by my journey—the experience is fulfilling yet I'm realizing I need new parts. Have you ever written a guide or maybe something similar?",
+      "speaker": "Mike",
+      "clean_text": "I'm working on a beginner's restoration guide based on my experience, but I need some new parts. Have you ever written anything like a guide?",
+      "dia_id": "D11:1"
+    },
+    {
+      "text": "I haven't written a guide before, but pitching my article about our championship win needed clarity, like crafting a guide. What inspired the beginner's angle, Mike?",
+      "raw_text": "I haven't written a guide before, but pitching my article about our championship win needed clarity, like crafting a guide. What inspired the beginner's angle, Mike?",
+      "speaker": "Jake",
+      "clean_text": "I’ve never written a guide before, but explaining our win felt like it. What got you thinking about the beginner’s angle, Mike?",
+      "dia_id": "D11:2"
+    },
+    {
+      "text": "Reflecting on my own journey, I remembered how lost I felt at first. Helping others start their restoration path seems rewarding.",
+      "raw_text": "Reflecting on my own journey, I remembered how lost I felt at first. Helping others start their restoration path seems rewarding.",
+      "speaker": "Mike",
+      "clean_text": "Thinking about my journey, I remember feeling so lost at the start. It feels good to help others get going on their own path.",
+      "dia_id": "D11:3"
+    },
+    {
+      "text": "It's amazing how our journeys lead us to guide others. I just started mentoring in football, and seeing students grow feels rewarding.",
+      "raw_text": "It's amazing how our journeys lead us to guide others. I just started mentoring in football, and seeing students grow feels rewarding.",
+      "speaker": "Jake",
+      "clean_text": "It's great how our paths let us help others. I just started coaching football, and watching the kids improve is awesome.",
+      "dia_id": "D11:4"
+    },
+    {
+      "text": "Coaching sounds fulfilling! I found solace in the mechanic community when learning. ",
+      "raw_text": "Coaching sounds fulfilling! I found solace in the mechanic community when learning. ",
+      "speaker": "Mike",
+      "clean_text": "Coaching seems really rewarding! Finding some peace in the mechanic community totally helped me learn.",
+      "dia_id": "D11:5"
+    },
+    {
+      "text": "I recently got a commendation for expanding my football mentoring program. It's really fulfilling to make a difference. Have you experienced significant moments helping others too?",
+      "raw_text": "I recently got a commendation for expanding my football mentoring program. It's really fulfilling to make a difference. Have you experienced significant moments helping others too?",
+      "speaker": "Jake",
+      "clean_text": "I just got a shout-out for growing my football coaching program. It feels awesome to make a difference. Have you had any cool moments helping others too?",
+      "dia_id": "D11:6"
+    },
+    {
+      "text": "Helping online through my restoration blog has been incredible. There's a real joy in sharing knowledge and meeting supportive folks. 🌟",
+      "raw_text": "Helping online through my restoration blog has been incredible. There's a real joy in sharing knowledge and meeting supportive folks. 🌟",
+      "speaker": "Mike",
+      "clean_text": "Helping people out with my blog is awesome. I love sharing tips and connecting with cool people. 🌟",
+      "dia_id": "D11:7"
+    },
+    {
+      "text": "Attending a panel on journalism recently uplifted my confidence. Have any of your connections reached out for car advice lately?",
+      "raw_text": "Attending a panel on journalism recently uplifted my confidence. Have any of your connections reached out for car advice lately?",
+      "speaker": "Jake",
+      "clean_text": "Going to a journalism panel recently boosted my confidence. Have any of your friends asked for car advice lately?",
+      "dia_id": "D11:8"
+    },
+    {
+      "text": "A few colleagues recently asked for engine tips, which was fantastic. By the way, here's my small garage setup at home. [shares a photo of a small apartment garage with car tools, parts, and a '65 Mustang decked partially restored]",
+      "raw_text": "A few colleagues recently asked for engine tips, which was fantastic. By the way, here's my small garage setup at home. [shares a photo of a small apartment garage with car tools, parts, and a '65 Mustang decked partially restored]",
+      "speaker": "Mike",
+      "clean_text": "Recently, some coworkers wanted engine tips, which was awesome. Oh, and here's my little garage setup at home.",
+      "dia_id": "D11:9"
+    },
+    {
+      "text": "Hey Mike, that sounds great! I'd love to hear more about your garage setup—what kind of projects are you working on right now?",
+      "raw_text": "Hey Mike, that sounds great! I'd love to hear more about your garage setup—what kind of projects are you working on right now?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, that's awesome! Tell me more about your garage setup—what projects are you into these days?",
+      "dia_id": "D11:10"
+    },
+    {
+      "text": "Lately, besides writing my guide, I'm eyeing parts for the vintage car restoration. Documenting it online has been amazing. What are you up to?",
+      "raw_text": "Lately, besides writing my guide, I'm eyeing parts for the vintage car restoration. Documenting it online has been amazing. What are you up to?",
+      "speaker": "Mike",
+      "clean_text": "Lately, I've been working on my guide and checking out parts for restoring my vintage car. Sharing it online has been a blast. What are you up to?",
+      "dia_id": "D11:11"
+    },
+    {
+      "text": "Coaching had its moments, but my invite to a journalism panel really opened doors! Here’s me post-panel, looking excited. [shares a photo of Jake in a formal setting with college emblem in the background]",
+      "raw_text": "Coaching had its moments, but my invite to a journalism panel really opened doors! Here’s me post-panel, looking excited. [shares a photo of Jake in a formal setting with college emblem in the background]",
+      "speaker": "Jake",
+      "clean_text": "Coaching was fun, but getting asked to join a journalism panel was a game-changer! Here's a pic of me after the panel, super pumped!",
+      "dia_id": "D11:12"
+    },
+    {
+      "text": "That's awesome, Jake! Thoughts on the takeaways from that panel experience? [Shares a photo of Mike's 65 Mustang engine before restoration: worn with rust patches] Here's my starting point.",
+      "raw_text": "That's awesome, Jake! Thoughts on the takeaways from that panel experience? [Shares a photo of Mike's 65 Mustang engine before restoration: worn with rust patches] Here's my starting point.",
+      "speaker": "Mike",
+      "clean_text": "That's cool, Jake! What did you get from the panel? Here's what I'm thinking.",
+      "dia_id": "D11:13"
+    },
+    {
+      "text": "Attending the panel brought fresh insights on journalism, sparking new excitement for my seafood vlog launch with Megan. How about you? Interested in car restoration articles?",
+      "raw_text": "Attending the panel brought fresh insights on journalism, sparking new excitement for my seafood vlog launch with Megan. How about you? Interested in car restoration articles?",
+      "speaker": "Jake",
+      "clean_text": "Going to the panel gave me cool ideas for my seafood vlog with Megan. Are you into car restoration articles?",
+      "dia_id": "D11:14"
+    },
+    {
+      "text": "Sure thing. I'm actually drafting my first restoration article now. Any topics you're adding to your seafood vlog?",
+      "raw_text": "Sure thing. I'm actually drafting my first restoration article now. Any topics you're adding to your seafood vlog?",
+      "speaker": "Mike",
+      "clean_text": "Sounds good! I'm just starting my first article on restoration. Got any new seafood topics for your vlog?",
+      "dia_id": "D11:15"
+    },
+    {
+      "text": "I'm planning to explore 'seafood-on-campus' traditions next. Stoked to blend cultures into it. Any student stories you're sharing, Mike?",
+      "raw_text": "I'm planning to explore 'seafood-on-campus' traditions next. Stoked to blend cultures into it. Any student stories you're sharing, Mike?",
+      "speaker": "Jake",
+      "clean_text": "I'm thinking about checking out the 'seafood-on-campus' traditions next. Excited to mix in some cultural vibes. Got any student stories to share, Mike?",
+      "dia_id": "D11:16"
+    },
+    {
+      "text": "When I attended the local community college, some food traditions included homemade seafood boils during spring breaks. I miss those days. Any particular seafood dish catching your interest, Jake?",
+      "raw_text": "When I attended the local community college, some food traditions included homemade seafood boils during spring breaks. I miss those days. Any particular seafood dish catching your interest, Jake?",
+      "speaker": "Mike",
+      "clean_text": "Back at community college, we always had seafood boils over spring break. Good times! Got any seafood favorites, Jake?",
+      "dia_id": "D11:17"
+    },
+    {
+      "text": "Love those spring break vibes, Mike! I'm a sucker for grilled salmon. Megan makes a killer marinade and it's nostalgic. How's your '65 Mustang handling the upgrades?",
+      "raw_text": "Love those spring break vibes, Mike! I'm a sucker for grilled salmon. Megan makes a killer marinade and it's nostalgic. How's your '65 Mustang handling the upgrades?",
+      "speaker": "Jake",
+      "clean_text": "Spring break is awesome, Mike! I can't resist grilled salmon. Megan's marinade is amazing and brings back memories. How's your '65 Mustang doing with the upgrades?",
+      "dia_id": "D11:18"
+    },
+    {
+      "text": "It's coming along nicely, but I need new parts for the interior. Sharing progress keeps me motivated. What spices does Megan use for her salmon marinade?",
+      "raw_text": "It's coming along nicely, but I need new parts for the interior. Sharing progress keeps me motivated. What spices does Megan use for her salmon marinade?",
+      "speaker": "Mike",
+      "clean_text": "Things are going well, but I need some new interior parts. Sharing my progress keeps me motivated. What spices does Megan use for her salmon marinade?",
+      "dia_id": "D11:19"
+    },
+    {
+      "text": "She mixes paprika, garlic powder, lemon juice, and olive oil. It’s mouthwatering! Megan's genius! Got any recent Mustang photos?",
+      "raw_text": "She mixes paprika, garlic powder, lemon juice, and olive oil. It’s mouthwatering! Megan's genius! Got any recent Mustang photos?",
+      "speaker": "Jake",
+      "clean_text": "Megan's a genius with her paprika, garlic powder, lemon juice, and olive oil mix. It's so good! Seen any new Mustang pics lately?",
+      "dia_id": "D11:20"
+    }
+  ],
+  "session_12": [
+    {
+      "text": "Wow, Mike, the barbecue we had earlier today was a blast! It was amazing to celebrate with my team. [shares a photo of Jake, his teammates, and the championship trophy during the barbecue]\"",
+      "raw_text": "Wow, Mike, the barbecue we had earlier today was a blast! It was amazing to celebrate with my team. [shares a photo of Jake, his teammates, and the championship trophy during the barbecue]\"",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, that barbecue today was awesome! Loved hanging out with the team.",
+      "dia_id": "D12:1"
+    },
+    {
+      "text": "That trophy looks impressive, Jake! Celebrating progress really uplifts our spirits, doesn't it? Here’s my vintage engine. [[shares a photo of a carefully restored vintage car engine gleaming under yellow lighting]]",
+      "raw_text": "That trophy looks impressive, Jake! Celebrating progress really uplifts our spirits, doesn't it? Here’s my vintage engine. [[shares a photo of a carefully restored vintage car engine gleaming under yellow lighting]]",
+      "speaker": "Mike",
+      "clean_text": "Wow, nice trophy, Jake! Celebrating feels good, right? Check out my old engine.",
+      "dia_id": "D12:2"
+    },
+    {
+      "text": "Hey, Mike! Thanks, winning that game felt awesome! Your classic car looks intriguing—what model is it? The shiny yellow light's details caught my eye. During the barbecue, we reminisced about our role models in sports journalism, drawing inspiration as you do from car legends. How's your restoration progressing?",
+      "raw_text": "Hey, Mike! Thanks, winning that game felt awesome! Your classic car looks intriguing—what model is it? The shiny yellow light's details caught my eye. During the barbecue, we reminisced about our role models in sports journalism, drawing inspiration as you do from car legends. How's your restoration progressing?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike! Thanks, winning that game was awesome! Your classic car looks cool—what model is it? The shiny yellow caught my eye. At the barbecue, we chatted about sports journalism heroes, like how you get inspired by car legends. How's the restoration going?",
+      "dia_id": "D12:3"
+    },
+    {
+      "text": "The vintage car is a '65 Mustang. Installed new parts last Friday and threw a mini celebration. Feels surreal! Thoughts on being productive?",
+      "raw_text": "The vintage car is a '65 Mustang. Installed new parts last Friday and threw a mini celebration. Feels surreal! Thoughts on being productive?",
+      "speaker": "Mike",
+      "clean_text": "My '65 Mustang got new parts last Friday, had a little celebration. Feels unreal! How about being productive?",
+      "dia_id": "D12:4"
+    },
+    {
+      "text": "I wrote an article on our championship win last week. The journalism panel insights helped a ton—feeling more refined!",
+      "raw_text": "I wrote an article on our championship win last week. The journalism panel insights helped a ton—feeling more refined!",
+      "speaker": "Jake",
+      "clean_text": "I wrote an article about our win last week. The journalism panel's tips really helped—feeling more polished!",
+      "dia_id": "D12:5"
+    },
+    {
+      "text": "Sounds like progress, Jake—I love hearing about your journey! I finished restoring my Mustang's engine last Sunday; felt incredible.[shares a photo of a vintage Mustang engine inside a garage with fresh new parts visible]",
+      "raw_text": "Sounds like progress, Jake—I love hearing about your journey! I finished restoring my Mustang's engine last Sunday; felt incredible.[shares a photo of a vintage Mustang engine inside a garage with fresh new parts visible]",
+      "speaker": "Mike",
+      "clean_text": "Nice going, Jake—I dig hearing about your journey! I wrapped up the engine fix on my Mustang last Sunday; it felt awesome.",
+      "dia_id": "D12:6"
+    },
+    {
+      "text": "Thanks, Mike! That sounds like a satisfying project. How long did the work on your Mustang take, and have you gotten a chance to take it out for a spin yet? On my end, hosting that barbecue reminded me of family gatherings—cherishing moments strengthens bonds with friends and family, just like restoring classic cars.",
+      "raw_text": "Thanks, Mike! That sounds like a satisfying project. How long did the work on your Mustang take, and have you gotten a chance to take it out for a spin yet? On my end, hosting that barbecue reminded me of family gatherings—cherishing moments strengthens bonds with friends and family, just like restoring classic cars.",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! That project sounds cool. How long did it take to work on your Mustang, and have you taken it for a drive yet? Hosting that barbecue made me think of family get-togethers—it’s great for bonding with friends and family, just like fixing up classic cars.",
+      "dia_id": "D12:7"
+    },
+    {
+      "text": "After installing new parts today, the next step is is its first test drive. It's exciting! Nostalgic family bbqs, right?",
+      "raw_text": "After installing new parts today, the next step is is its first test drive. It's exciting! Nostalgic family bbqs, right?",
+      "speaker": "Mike",
+      "clean_text": "New parts are in, so next up is the first test drive. Can't wait! Remember those family BBQs?",
+      "dia_id": "D12:8"
+    },
+    {
+      "text": "Your restoration is like rebuilding cherished memories. Long nights, countless tune-ups teach patience. Got any tips before your big drive?",
+      "raw_text": "Your restoration is like rebuilding cherished memories. Long nights, countless tune-ups teach patience. Got any tips before your big drive?",
+      "speaker": "Jake",
+      "clean_text": "Restoring it feels like reliving old memories. Late nights and tweaks teach patience. Any advice for your big drive?",
+      "dia_id": "D12:9"
+    },
+    {
+      "text": "I'll take it slow and savor that first drive. Nervous also. I've embedded memories in the process. Do you recall any family car journeys that left a mark? 🚗",
+      "raw_text": "I'll take it slow and savor that first drive. Nervous also. I've embedded memories in the process. Do you recall any family car journeys that left a mark? 🚗",
+      "speaker": "Mike",
+      "clean_text": "I'll go slow and enjoy that first drive. Feeling nervous too. I've got memories tied to it. Remember any family road trips that made an impact? 🚗",
+      "dia_id": "D12:10"
+    },
+    {
+      "text": "Last Friday, I remembered our beach trips with everyone, Megan loved starfish. Memories felt like a cozy blanket.",
+      "raw_text": "Last Friday, I remembered our beach trips with everyone, Megan loved starfish. Memories felt like a cozy blanket.",
+      "speaker": "Jake",
+      "clean_text": "Last Friday, I thought about our beach trips with everyone - Megan was really into starfish. Those memories felt comfy, like a warm blanket.",
+      "dia_id": "D12:11"
+    },
+    {
+      "text": "You know, hearing about beach trips linked to youth feels good. Post-drive feeling may feel like linking memories from past rides with pals.",
+      "raw_text": "You know, hearing about beach trips linked to youth feels good. Post-drive feeling may feel like linking memories from past rides with pals.",
+      "speaker": "Mike",
+      "clean_text": "Beach trips remind me of being young and happy. That post-drive feeling brings back fun memories with friends.",
+      "dia_id": "D12:12"
+    },
+    {
+      "text": "Last Friday's reflection fuels nostalgia. Friends define great moments, right? Megan inspired flavor twists in my seafood blog recipes—her salmon's famous![shares a photo of the salmon dish Megan made at the bbq]",
+      "raw_text": "Last Friday's reflection fuels nostalgia. Friends define great moments, right? Megan inspired flavor twists in my seafood blog recipes—her salmon's famous![shares a photo of the salmon dish Megan made at the bbq]",
+      "speaker": "Jake",
+      "clean_text": "Last Friday's memories make me nostalgic. Friends make the best times, don't they? Megan added cool flavors to my seafood blog—her salmon's a hit!",
+      "dia_id": "D12:13"
+    },
+    {
+      "text": "Sounds delicious, Jake! What's Megan's secret to making her salmon so tasty? I'd love to try it sometime. 😊",
+      "raw_text": "Sounds delicious, Jake! What's Megan's secret to making her salmon so tasty? I'd love to try it sometime. 😊",
+      "speaker": "Mike",
+      "clean_text": "Looks yummy, Jake! How does Megan make her salmon so good? I wanna try it sometime. 😊",
+      "dia_id": "D12:14"
+    },
+    {
+      "text": "Megan blends herbs, garlic, and a touch of lemon juice for her marinade—simple, yet full of flavor. 💚 When she experimented, I realized how balance brightens even ordinary dishes. Got any unique grilling tips to share?",
+      "raw_text": "Megan blends herbs, garlic, and a touch of lemon juice for her marinade—simple, yet full of flavor. 💚 When she experimented, I realized how balance brightens even ordinary dishes. Got any unique grilling tips to share?",
+      "speaker": "Jake",
+      "clean_text": "Megan mixes herbs, garlic, and a bit of lemon juice for her marinade—easy but tasty. 💚 Seeing her try new things showed me how the right mix can boost any dish. Got any cool grilling tips?",
+      "dia_id": "D12:15"
+    },
+    {
+      "text": "I've got a tip: try a smoked paprika rub on some grilled shrimp. Adds a bit of smoky depth. Intrigued yet?",
+      "raw_text": "I've got a tip: try a smoked paprika rub on some grilled shrimp. Adds a bit of smoky depth. Intrigued yet?",
+      "speaker": "Mike",
+      "clean_text": "Here's a tip: throw some smoked paprika on grilled shrimp for a smoky kick. Tempted yet?",
+      "dia_id": "D12:16"
+    },
+    {
+      "text": "Simply mouth-watering, Mike! Last Friday, Megan and I created a few smokey paprikas based dishes for the blog while mingling with Emily's designs. Paprika magic: spiced up boring meals. What kicked off your journey with seasonings? Give me the backstory!",
+      "raw_text": "Simply mouth-watering, Mike! Last Friday, Megan and I created a few smokey paprikas based dishes for the blog while mingling with Emily's designs. Paprika magic: spiced up boring meals. What kicked off your journey with seasonings? Give me the backstory!",
+      "speaker": "Jake",
+      "clean_text": "Wow, Mike, the dishes turned out amazing! Last Friday, Megan and I whipped up some paprika recipes for the blog while checking out Emily's designs. Paprika really jazzes up plain food. How did you get started with seasonings? What's your story?",
+      "dia_id": "D12:17"
+    },
+    {
+      "text": "Last Friday's fishing reminded me of mom's cooking—basil, cayenne, she had magic blends! [shares a photo of fishing gear by a tranquil lake]",
+      "raw_text": "Last Friday's fishing reminded me of mom's cooking—basil, cayenne, she had magic blends! [shares a photo of fishing gear by a tranquil lake]",
+      "speaker": "Mike",
+      "clean_text": "Fishing on Friday made me think of mom's awesome cooking—her spices were pure magic!",
+      "dia_id": "D12:18"
+    },
+    {
+      "text": "That's a heartfelt memory, Mike. Fishing vibes spark nostalgia on holidays like when we explored seafood at Dad-approved BBQs.[END]",
+      "raw_text": "That's a heartfelt memory, Mike. Fishing vibes spark nostalgia on holidays like when we explored seafood at Dad-approved BBQs.[END]",
+      "speaker": "Jake",
+      "clean_text": "That's a heartfelt memory, Mike. Fishing vibes spark nostalgia on holidays like when we explored seafood at Dad-approved BBQs.",
+      "dia_id": "D12:19"
+    },
+    {
+      "text": "I miss family-filled seafood BBQs—pure magic with dad's unforgettable dried spices! Planning a similar recipe in combo soon? 🍴",
+      "raw_text": "I miss family-filled seafood BBQs—pure magic with dad's unforgettable dried spices! Planning a similar recipe in combo soon? 🍴",
+      "speaker": "Mike",
+      "clean_text": "I miss those family seafood BBQs with dad's amazing spices! Should we plan a similar recipe soon? 🍴",
+      "dia_id": "D12:20"
+    }
+  ],
+  "session_13": [
+    {
+      "text": "Hey Mike! Exciting times here. I got an internship at a local sports radio station, thrilled for the experience. How's the Mustang?",
+      "raw_text": "Hey Mike! Exciting times here. I got an internship at a local sports radio station, thrilled for the experience. How's the Mustang?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike! Super pumped—I scored an internship at a sports radio station. How's the Mustang?",
+      "dia_id": "D13:1"
+    },
+    {
+      "text": "Congratulations, Jake! The Mustang's restoration is going strong. Your sports venture sounds exciting, how's your preparation going?",
+      "raw_text": "Congratulations, Jake! The Mustang's restoration is going strong. Your sports venture sounds exciting, how's your preparation going?",
+      "speaker": "Mike",
+      "clean_text": "Congrats, Jake! The Mustang's coming along great. Excited about your sports venture—how's prep going?",
+      "dia_id": "D13:2"
+    },
+    {
+      "text": "Thanks, Mike! Preparation's intense. Just spoke on a student-run podcast about our championship journey. Do you think the Mustang will be road-ready soon?",
+      "raw_text": "Thanks, Mike! Preparation's intense. Just spoke on a student-run podcast about our championship journey. Do you think the Mustang will be road-ready soon?",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! Been crazy getting ready. Just chatted on a student podcast about our win. Do you know when the Mustang'll be good to go?",
+      "dia_id": "D13:3"
+    },
+    {
+      "text": "Actually, I just got some useful feedback on the restoration, so I'm hopeful the Mustang might be ready soon! Recently shared progress with my online community, and they offered valuable insights. [shares a photo of the Mustang engine restoration, captioned: 'The Mustang slowly taking shape, can't wait for its first real spin!'] Do you think you'll feature sports cars for your radio show chats?",
+      "raw_text": "Actually, I just got some useful feedback on the restoration, so I'm hopeful the Mustang might be ready soon! Recently shared progress with my online community, and they offered valuable insights. [shares a photo of the Mustang engine restoration, captioned: 'The Mustang slowly taking shape, can't wait for its first real spin!'] Do you think you'll feature sports cars for your radio show chats?",
+      "speaker": "Mike",
+      "clean_text": "I got some good feedback on the Mustang restoration, so I'm hopeful it'll be ready soon! I shared an update online and got some great tips. Are you going to talk about sports cars on your radio show?",
+      "dia_id": "D13:4"
+    },
+    {
+      "text": "Wow, the Mustang restoration sounds exciting! It's awesome that you're getting helpful feedback online. I bet the car is going to look amazing once it's all finished. I actually have a segment planned for next week on classic sports cars, so your project would definitely be an interesting addition. How is the restoration process going for you?",
+      "raw_text": "Wow, the Mustang restoration sounds exciting! It's awesome that you're getting helpful feedback online. I bet the car is going to look amazing once it's all finished. I actually have a segment planned for next week on classic sports cars, so your project would definitely be an interesting addition. How is the restoration process going for you?",
+      "speaker": "Jake",
+      "clean_text": "Wow, restoring the Mustang sounds awesome! Cool that you're getting tips online. I bet the car will look great when you're done. I'm actually doing a bit on classic sports cars next week, so your project sounds perfect for it. How's it going with the restoration?",
+      "dia_id": "D13:5"
+    },
+    {
+      "text": "Restoration's reached an exciting stage! Thrilled about your focus on classic sports cars on the show. Check out my recent progress!",
+      "raw_text": "Restoration's reached an exciting stage! Thrilled about your focus on classic sports cars on the show. Check out my recent progress!",
+      "speaker": "Mike",
+      "clean_text": "Restoration's going great! I'm pumped you've got classic sports cars on the show. Take a look at my latest progress!",
+      "dia_id": "D13:6"
+    },
+    {
+      "text": "It's exciting to see your hard work paying off. If you need an extra pair of hands when it fires up, let me know! Any specific steps you're working on now?",
+      "raw_text": "It's exciting to see your hard work paying off. If you need an extra pair of hands when it fires up, let me know! Any specific steps you're working on now?",
+      "speaker": "Jake",
+      "clean_text": "It's awesome that your work is kicking off. Need help when things get busy? What part are you focused on right now?",
+      "dia_id": "D13:7"
+    },
+    {
+      "text": "I'm refining the interiors now, keeping things retro. Appreciate any tips you've got from your show! [shares another photo showing the steering wheel and dashboard nearly installed, with some scattered tools on a bench nearby]",
+      "raw_text": "I'm refining the interiors now, keeping things retro. Appreciate any tips you've got from your show! [shares another photo showing the steering wheel and dashboard nearly installed, with some scattered tools on a bench nearby]",
+      "speaker": "Mike",
+      "clean_text": "I'm sprucing up the inside with a retro vibe. Got any tips from your show?",
+      "dia_id": "D13:8"
+    },
+    {
+      "text": "Hey Mike, that sounds like an awesome project! The retro vibe is really cool. Have you considered incorporating some classic wood paneling or vintage-style knobs to enhance the look? Also, what sparked your interest in going retro with your truck? The tips I have are more human interest stories rather than technical ones!",
+      "raw_text": "Hey Mike, that sounds like an awesome project! The retro vibe is really cool. Have you considered incorporating some classic wood paneling or vintage-style knobs to enhance the look? Also, what sparked your interest in going retro with your truck? The tips I have are more human interest stories rather than technical ones!",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, that project sounds cool! Love the retro vibe. Have you thought about adding wood paneling or old-style knobs? What got you into the retro truck style? My tips are more about stories than technical stuff!",
+      "dia_id": "D13:9"
+    },
+    {
+      "text": "I love vintage trucks from old family road trips—they're my inspiration. Wood paneling could bring that cozy feel. Got a favorite trip memory?",
+      "raw_text": "I love vintage trucks from old family road trips—they're my inspiration. Wood paneling could bring that cozy feel. Got a favorite trip memory?",
+      "speaker": "Mike",
+      "clean_text": "I love old trucks from family trips—they remind me of good times. Wood paneling can make things feel cozy. Got a favorite trip memory?",
+      "dia_id": "D13:10"
+    },
+    {
+      "text": "When I was ten, we took a beach trip in Dad's old truck. That feeling of freedom stuck with me. Got any truck paint color ideas?",
+      "raw_text": "When I was ten, we took a beach trip in Dad's old truck. That feeling of freedom stuck with me. Got any truck paint color ideas?",
+      "speaker": "Jake",
+      "clean_text": "When I was ten, we went to the beach in Dad's old truck. The feeling of freedom stayed with me. Any ideas for truck paint colors?",
+      "dia_id": "D13:11"
+    },
+    {
+      "text": "I think a deep marine blue could evoke serenity and classic charm. Got any fantastic beach places in mind near you?",
+      "raw_text": "I think a deep marine blue could evoke serenity and classic charm. Got any fantastic beach places in mind near you?",
+      "speaker": "Mike",
+      "clean_text": "A deep marine blue might bring calm and a timeless vibe. Know any great beaches nearby?",
+      "dia_id": "D13:12"
+    },
+    {
+      "text": "I love the idea of marine blue! For beaches, Sandy Shore Point used to be our family favorite. I'll message you directions! What spots have always relaxed you?",
+      "raw_text": "I love the idea of marine blue! For beaches, Sandy Shore Point used to be our family favorite. I'll message you directions! What spots have always relaxed you?",
+      "speaker": "Jake",
+      "clean_text": "I'm really into marine blue! Sandy Shore Point was our go-to beach spot. I'll send you the directions! What places chill you out?",
+      "dia_id": "D13:13"
+    },
+    {
+      "text": "Fishing at Lake Birch every Sunday keeps me relaxed and recharged. Ever chilled there yourself? Do you have photos from the beach?",
+      "raw_text": "Fishing at Lake Birch every Sunday keeps me relaxed and recharged. Ever chilled there yourself? Do you have photos from the beach?",
+      "speaker": "Mike",
+      "clean_text": "Fishing at Lake Birch every Sunday helps me unwind. Have you ever hung out there? Got any beach pics?",
+      "dia_id": "D13:14"
+    },
+    {
+      "text": "Sadly, I've never been to Lake Birch. We visited Sunset Lake and loved the sunsets. Here’s a beach pic from Sandy Shore Point.",
+      "raw_text": "Sadly, I've never been to Lake Birch. We visited Sunset Lake and loved the sunsets. Here’s a beach pic from Sandy Shore Point.",
+      "speaker": "Jake",
+      "clean_text": "I've never made it to Lake Birch, but we went to Sunset Lake and the sunsets were awesome. Check out this beach pic from Sandy Shore Point.",
+      "dia_id": "D13:15"
+    },
+    {
+      "text": "Wow, Sunset Lake looks serene! I'll explore Sandy Shore soon. You ever indulge in lakeside picnics? ",
+      "raw_text": "Wow, Sunset Lake looks serene! I'll explore Sandy Shore soon. You ever indulge in lakeside picnics? ",
+      "speaker": "Mike",
+      "clean_text": "Sunset Lake looks nice! I'll check out Sandy Shore next. Do you ever have picnics by the lake?",
+      "dia_id": "D13:16"
+    },
+    {
+      "text": "Fishing picnics at Sunset Lake are memorable; we enjoy quiet afternoons and homemade fish salads. When's our next beach adventure?",
+      "raw_text": "Fishing picnics at Sunset Lake are memorable; we enjoy quiet afternoons and homemade fish salads. When's our next beach adventure?",
+      "speaker": "Jake",
+      "clean_text": "Fishing picnics at Sunset Lake are fun; we chill out and have homemade fish salads. When's our next beach day?",
+      "dia_id": "D13:17"
+    },
+    {
+      "text": "I enjoy the idea of a fishing picnic. Next month sounds perfect for a beach day with deliciously seasoned seafood! [END]",
+      "raw_text": "I enjoy the idea of a fishing picnic. Next month sounds perfect for a beach day with deliciously seasoned seafood! [END]",
+      "speaker": "Mike",
+      "clean_text": "I enjoy the idea of a fishing picnic. Next month sounds perfect for a beach day with deliciously seasoned seafood! ",
+      "dia_id": "D13:18"
+    },
+    {
+      "text": "Have we tried Chicago seabass on the next seafood potluck event? The mixture of flavors contributes beautifully when blended with fresh herbs! Have you thought about including your Mustang restoration stories alongside picnic plans? It brings excitement and nostalgia in a show idea, don't you think?",
+      "raw_text": "Have we tried Chicago seabass on the next seafood potluck event? The mixture of flavors contributes beautifully when blended with fresh herbs! Have you thought about including your Mustang restoration stories alongside picnic plans? It brings excitement and nostalgia in a show idea, don't you think?",
+      "speaker": "Jake",
+      "clean_text": "How about trying Chicago seabass at our next seafood potluck? It tastes great with some fresh herbs! Also, why not share your Mustang restoration stories while we plan the picnic? That could be fun and bring back some good memories, right?",
+      "dia_id": "D13:19"
+    },
+    {
+      "text": "Sure, I'll bring the Mustang story to the picnic! Excited to try Chicago seabass—I’ll share salad recipes inspired by mom's magic mixed herbs. [shares a photo from a fishing trip lake]",
+      "raw_text": "Sure, I'll bring the Mustang story to the picnic! Excited to try Chicago seabass—I’ll share salad recipes inspired by mom's magic mixed herbs. [shares a photo from a fishing trip lake]",
+      "speaker": "Mike",
+      "clean_text": "I'll bring the Mustang story to the picnic, can't wait to try Chicago seabass! I'll also share some salad recipes with mom's special herbs.",
+      "dia_id": "D13:20"
+    }
+  ],
+  "session_14": [
+    {
+      "text": "Hey Jake, I joined a vintage car club after sharing my blog! Their feedback inspired me to add new features to my '65 Mustang. What's new in your life?",
+      "raw_text": "Hey Jake, I joined a vintage car club after sharing my blog! Their feedback inspired me to add new features to my '65 Mustang. What's new in your life?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, I joined a vintage car club and got some cool ideas for my '65 Mustang from them. What’s up with you?",
+      "dia_id": "D14:1"
+    },
+    {
+      "text": "That's awesome, Mike! I recently organized a surprise dinner for my teammates after our podcast feature, celebrating friendship and success. 🍲🥳 What ideas did you get for your Mustang?",
+      "raw_text": "That's awesome, Mike! I recently organized a surprise dinner for my teammates after our podcast feature, celebrating friendship and success. 🍲🥳 What ideas did you get for your Mustang?",
+      "speaker": "Jake",
+      "clean_text": "That's awesome, Mike! I just threw a surprise dinner for my team after our podcast feature. 🥳 What plans do you have for your Mustang?",
+      "dia_id": "D14:2"
+    },
+    {
+      "text": "I'm contemplating organizing a vintage car show now. Adding features to the Mustang enriched my restoration journey. [shares a photo of the '65 Mustang with revamped interiors]",
+      "raw_text": "I'm contemplating organizing a vintage car show now. Adding features to the Mustang enriched my restoration journey. [shares a photo of the '65 Mustang with revamped interiors]",
+      "speaker": "Mike",
+      "clean_text": "I'm thinking of setting up a vintage car show now. Adding features to the Mustang made fixing it up even more fun.",
+      "dia_id": "D14:3"
+    },
+    {
+      "text": "\"That sounds exciting, Mike! What features did you add to the Mustang, and do you have any advice for someone interested in getting into restoring vintage cars? On my end, I've boosted my vlog channel after podcast feedback. Here it is since childhood, Megan's and my seafood passion truly grows over the years. [shares a photo of Jake and Megan sharing various seafood dishes at their family's favorite coastal seafood restaurant when they were children]. Have you thought of taking your family for a ride when your car show launches?\"",
+      "raw_text": "\"That sounds exciting, Mike! What features did you add to the Mustang, and do you have any advice for someone interested in getting into restoring vintage cars? On my end, I've boosted my vlog channel after podcast feedback. Here it is since childhood, Megan's and my seafood passion truly grows over the years. [shares a photo of Jake and Megan sharing various seafood dishes at their family's favorite coastal seafood restaurant when they were children]. Have you thought of taking your family for a ride when your car show launches?\"",
+      "speaker": "Jake",
+      "clean_text": "\"That's awesome, Mike! What did you add to the Mustang, and got any tips for someone wanting to restore vintage cars? I pumped up my vlog after some podcast feedback. Megan and I have always loved seafood since we were kids. Thinking of taking your family for a spin when your car show kicks off?\"",
+      "dia_id": "D14:4"
+    },
+    {
+      "text": "Hey Jake, thanks! I added a new exhaust system to the Mustang for better performance and sound. Your seafood dish looks delicious, what recipe did you use? I've been meaning to try new seafood dishes myself. And sure, I'd love to take you and your family for a spin once the car show's ready![shares a photo of the Mustang with a shiny new exhaust system].",
+      "raw_text": "Hey Jake, thanks! I added a new exhaust system to the Mustang for better performance and sound. Your seafood dish looks delicious, what recipe did you use? I've been meaning to try new seafood dishes myself. And sure, I'd love to take you and your family for a spin once the car show's ready![shares a photo of the Mustang with a shiny new exhaust system].",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, thanks! I put a new exhaust on the Mustang for better performance and sound. Your seafood looks tasty, what recipe is that? I've been wanting to try new seafood dishes too. And yeah, I'd love to take you and your family for a ride once the car's ready!",
+      "dia_id": "D14:5"
+    },
+    {
+      "text": "That's awesome, Mike! I've heard changing the exhaust can really amp up a car's performance and sound. As for the seafood, I tried a lemon garlic butter baked fish recipe this time. It turned out really flavorful! I'd be happy to share the recipe with you if you're interested. Can't wait to check out the Mustang once it's ready—it sounds like a blast!",
+      "raw_text": "That's awesome, Mike! I've heard changing the exhaust can really amp up a car's performance and sound. As for the seafood, I tried a lemon garlic butter baked fish recipe this time. It turned out really flavorful! I'd be happy to share the recipe with you if you're interested. Can't wait to check out the Mustang once it's ready—it sounds like a blast!",
+      "speaker": "Jake",
+      "clean_text": "That's cool, Mike! Swapping the exhaust can totally boost the car's power and sound. I went with lemon garlic butter baked fish this time—tasted amazing! Let me know if you want the recipe. Super excited to see the Mustang when it's done—sounds like fun!",
+      "dia_id": "D14:6"
+    },
+    {
+      "text": "In the meantime, I perfected a gourmet cheeseburger recipe. Inviting mechanics over revealed its success, piquing my interest like your seafood skills. Care for swap recipes? [shares a photo of a mouthwatering cheeseburger with melted cheese dripping down]",
+      "raw_text": "In the meantime, I perfected a gourmet cheeseburger recipe. Inviting mechanics over revealed its success, piquing my interest like your seafood skills. Care for swap recipes? [shares a photo of a mouthwatering cheeseburger with melted cheese dripping down]",
+      "speaker": "Mike",
+      "clean_text": "I nailed a great cheeseburger recipe and had some mechanics over to taste-test it. Want to swap recipes?",
+      "dia_id": "D14:7"
+    },
+    {
+      "text": "That sounds awesome, Mike! I'm always up for a good burger recipe swap. Do you ever incorporate fish into your burgers? I've been experimenting with fish patties lately. I wonder how some lemon zest could amp up the taste.",
+      "raw_text": "That sounds awesome, Mike! I'm always up for a good burger recipe swap. Do you ever incorporate fish into your burgers? I've been experimenting with fish patties lately. I wonder how some lemon zest could amp up the taste.",
+      "speaker": "Jake",
+      "clean_text": "Sounds awesome, Mike! I'm always down for a burger recipe swap. Do you ever use fish in your burgers? I've been trying out fish patties lately. Bet some lemon zest would make them taste even better.",
+      "dia_id": "D14:8"
+    },
+    {
+      "text": "I haven't tried using fish in burgers, but it sounds interesting. My mechanics loved it with mustard BBQ sauce. Also, thank you for the awesome idea! How are your fish patties turning out? Have there been family or food moments that inspire your cooking or flavors?[shares a photo of the mustard and BBQ sauce mix]",
+      "raw_text": "I haven't tried using fish in burgers, but it sounds interesting. My mechanics loved it with mustard BBQ sauce. Also, thank you for the awesome idea! How are your fish patties turning out? Have there been family or food moments that inspire your cooking or flavors?[shares a photo of the mustard and BBQ sauce mix]",
+      "speaker": "Mike",
+      "clean_text": "I haven't tried fish burgers yet, but it sounds cool! My mechanics loved them with mustard BBQ sauce. Thanks for the great idea! How are your fish patties coming along? Any family or food moments that inspire your cooking?",
+      "dia_id": "D14:9"
+    },
+    {
+      "text": "Hey Mike, that actually sounds like an awesome twist—fish burgers with mustard BBQ sauce! I might just try that next time. My mom always says that a good fish dish can elevate any meal, and she loves experimenting with sauces too. What's your go-to comfort meal when you're not fishing?",
+      "raw_text": "Hey Mike, that actually sounds like an awesome twist—fish burgers with mustard BBQ sauce! I might just try that next time. My mom always says that a good fish dish can elevate any meal, and she loves experimenting with sauces too. What's your go-to comfort meal when you're not fishing?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, fish burgers with mustard BBQ sauce sound really cool! I might give it a shot. My mom's all about mixing up sauces with fish. What's your favorite comfort food when you're not out fishing?",
+      "dia_id": "D14:10"
+    },
+    {
+      "text": "On weekends, I relish homemade pasta dishes inspired by grandma's recipes—nothing beats that heartwarming vibe after a serene fishing day. What comfort food holds a special place for you and brings back cherished family memories?",
+      "raw_text": "On weekends, I relish homemade pasta dishes inspired by grandma's recipes—nothing beats that heartwarming vibe after a serene fishing day. What comfort food holds a special place for you and brings back cherished family memories?",
+      "speaker": "Mike",
+      "clean_text": "On weekends, I love cooking grandma's pasta after a chill day of fishing. What comfort food reminds you of family?",
+      "dia_id": "D14:11"
+    },
+    {
+      "text": "My mom's pineapple seafood stew brings back sweet memories. Made it with Megan last Friday, and it tasted just like my childhood. What's your grandma's one pasta recipe you've mastered? 🍝",
+      "raw_text": "My mom's pineapple seafood stew brings back sweet memories. Made it with Megan last Friday, and it tasted just like my childhood. What's your grandma's one pasta recipe you've mastered? 🍝",
+      "speaker": "Jake",
+      "clean_text": "My mom's pineapple seafood stew gives me good vibes. Cooked it with Megan last Friday, felt like a trip down memory lane. Got a pasta dish from grandma you’ve nailed? 🍝",
+      "dia_id": "D14:12"
+    },
+    {
+      "text": "Actually, my grandma's lasagna brings back hugs via taste. Memories wrap its layers warmly like family chats. Does your mom's stew bring you similar joy?",
+      "raw_text": "Actually, my grandma's lasagna brings back hugs via taste. Memories wrap its layers warmly like family chats. Does your mom's stew bring you similar joy?",
+      "speaker": "Mike",
+      "clean_text": "My grandma's lasagna tastes like hugs and feels like family chats. Does your mom's stew do the same for you?",
+      "dia_id": "D14:13"
+    },
+    {
+      "text": "Absolutely, Mike! Every time Megan and I make the stew, it feels like she's with us at the table. 😊 How do you add your own flair when replicating your grandma’s lasagna recipe?",
+      "raw_text": "Absolutely, Mike! Every time Megan and I make the stew, it feels like she's with us at the table. 😊 How do you add your own flair when replicating your grandma’s lasagna recipe?",
+      "speaker": "Jake",
+      "clean_text": "For sure, Mike! Every time Megan and I cook the stew, it's like she's right there with us. 😊 How do you put your own spin on your grandma’s lasagna recipe?",
+      "dia_id": "D14:14"
+    },
+    {
+      "text": "I've infused mine with extra basil and garlic, giving it a heartwarming kick. Ever combined new traditions into old recipes? 🍃",
+      "raw_text": "I've infused mine with extra basil and garlic, giving it a heartwarming kick. Ever combined new traditions into old recipes? 🍃",
+      "speaker": "Mike",
+      "clean_text": "I added extra basil and garlic for a nice zing. Have you mixed new stuff into old recipes? 🍃",
+      "dia_id": "D14:15"
+    },
+    {
+      "text": "That's a great twist, Mike! I introduced green chilies in my mom's stew, giving it a fresh kick. What's your basil source?",
+      "raw_text": "That's a great twist, Mike! I introduced green chilies in my mom's stew, giving it a fresh kick. What's your basil source?",
+      "speaker": "Jake",
+      "clean_text": "Nice twist, Mike! I added green chilies to my mom's stew for a fresh kick. Where do you get your basil?",
+      "dia_id": "D14:16"
+    },
+    {
+      "text": "I've got a small home garden for herbs, but Grandma's spirit seems to guide my seasoning choices! Any family planting traditions? 🌿",
+      "raw_text": "I've got a small home garden for herbs, but Grandma's spirit seems to guide my seasoning choices! Any family planting traditions? 🌿",
+      "speaker": "Mike",
+      "clean_text": "I have a tiny herb garden, and Grandma seems to help me pick the right spices! Any family planting traditions? 🌿",
+      "dia_id": "D14:17"
+    },
+    {
+      "text": "I planted basil with Grandma when I was ten. Her garden wisdom peppers my dishes today. Got herb gardening tips? 🌿",
+      "raw_text": "I planted basil with Grandma when I was ten. Her garden wisdom peppers my dishes today. Got herb gardening tips? 🌿",
+      "speaker": "Jake",
+      "clean_text": "I planted basil with Grandma when I was ten. Her tips still spice up my cooking. Got any herb gardening advice? 🌿",
+      "dia_id": "D14:18"
+    },
+    {
+      "text": "Growing herbs has shown me patience, much like restoring vintage cars. Is there something special from Grandma you'd love to revive? 🌱",
+      "raw_text": "Growing herbs has shown me patience, much like restoring vintage cars. Is there something special from Grandma you'd love to revive? 🌱",
+      "speaker": "Mike",
+      "clean_text": "Growing herbs taught me patience, like fixing old cars. Want to bring back something from Grandma? 🌱",
+      "dia_id": "D14:19"
+    },
+    {
+      "text": "I hope to grow garlic like Grandma; its aroma floods memories. Any gardening hacks, post-car restoration? 🌱 [END]",
+      "raw_text": "I hope to grow garlic like Grandma; its aroma floods memories. Any gardening hacks, post-car restoration? 🌱 [END]",
+      "speaker": "Jake",
+      "clean_text": "I hope to grow garlic like Grandma; its aroma floods memories. Any gardening hacks, post-car restoration? 🌱 ",
+      "dia_id": "D14:20"
+    }
+  ],
+  "session_15": [
+    {
+      "text": "Jake, last weekend's solo fishing retreat brought clarity to my restoration journey. Here's a snapshot of my perspective. [Shares photo: A tranquil fishing spot at Lake Birch with the fishing rod ready for action. The car restoration journal lies open beside it.] I'm dedicated to finishing the videos for my blog. Connecting with my fellow enthusiasts certainly fueled my energy! How are things going with Megan in the seafood vlog world?",
+      "raw_text": "Jake, last weekend's solo fishing retreat brought clarity to my restoration journey. Here's a snapshot of my perspective. [Shares photo: A tranquil fishing spot at Lake Birch with the fishing rod ready for action. The car restoration journal lies open beside it.] I'm dedicated to finishing the videos for my blog. Connecting with my fellow enthusiasts certainly fueled my energy! How are things going with Megan in the seafood vlog world?",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, last weekend's solo fishing trip really helped clear my head. I'm working hard on those videos for my blog. Connecting with other fish nerds really got me pumped! How's it going with Megan and the seafood vlog?",
+      "dia_id": "D15:1"
+    },
+    {
+      "text": "Congrats on reeling it in, Mike! Megan and I just filmed a grilled mackerel recipe; cooking keeps us close.",
+      "raw_text": "Congrats on reeling it in, Mike! Megan and I just filmed a grilled mackerel recipe; cooking keeps us close.",
+      "speaker": "Jake",
+      "clean_text": "Congrats, Mike! Megan and I just made a grilled mackerel recipe video; cooking keeps us close.",
+      "dia_id": "D15:2"
+    },
+    {
+      "text": "I'm glad to hear that about you and Megan! Been planning a car show inspired by our fishing trips. [shares a photo of my Mustang restoration progress near Lake Birch, discussing with fellow car enthusiasts] Would love any video tips!",
+      "raw_text": "I'm glad to hear that about you and Megan! Been planning a car show inspired by our fishing trips. [shares a photo of my Mustang restoration progress near Lake Birch, discussing with fellow car enthusiasts] Would love any video tips!",
+      "speaker": "Mike",
+      "clean_text": "So happy for you and Megan! Planning a car show inspired by fishing trips. Any video tips?",
+      "dia_id": "D15:3"
+    },
+    {
+      "text": "Congrats on the car show, Mike! That sounds exciting. [shares a photo of a football] Inspired by mentoring, I'm organizing a friendly match for younger players. It's helping me stay grounded amidst the new job offers. For the seafood vlog, our creativity keeps flowing. Have you thought of which vintage cars you'll feature in the show?",
+      "raw_text": "Congrats on the car show, Mike! That sounds exciting. [shares a photo of a football] Inspired by mentoring, I'm organizing a friendly match for younger players. It's helping me stay grounded amidst the new job offers. For the seafood vlog, our creativity keeps flowing. Have you thought of which vintage cars you'll feature in the show?",
+      "speaker": "Jake",
+      "clean_text": "Congrats on the car show, Mike! That's awesome. I'm planning a chill game for young players thanks to some mentoring inspiration—keeps me balanced with all the job stuff. Our seafood vlog ideas are rolling. Picked out any classic cars for the show yet?",
+      "dia_id": "D15:4"
+    },
+    {
+      "text": "Thanks, Jake! The car show was a blast. Planning to feature my '65 Mustang restoration next. Your mentoring sounds impactful; hope their dreams soar! Cooking and fishing together—genius combo for your vlog. Well, here's a glimpse earlier of my fishing trip.",
+      "raw_text": "Thanks, Jake! The car show was a blast. Planning to feature my '65 Mustang restoration next. Your mentoring sounds impactful; hope their dreams soar! Cooking and fishing together—genius combo for your vlog. Well, here's a glimpse earlier of my fishing trip.",
+      "speaker": "Mike",
+      "clean_text": "Thanks, Jake! Had a great time at the car show. Planning to show off my '65 Mustang next. Your mentoring sounds awesome; hope they reach their dreams! Cooking and fishing for your vlog—great idea. Here's a sneak peek of my fishing trip before.",
+      "dia_id": "D15:5"
+    },
+    {
+      "text": "Hey Mike, sounds wonderful! I got an offer to write sports articles, which is super exciting! Any new video ideas for your blog?",
+      "raw_text": "Hey Mike, sounds wonderful! I got an offer to write sports articles, which is super exciting! Any new video ideas for your blog?",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, that's awesome! I got a gig writing sports articles—so cool! Got any new video ideas for your blog?",
+      "dia_id": "D15:6"
+    },
+    {
+      "text": "Loving your news, Jake! Your journey's inspiring. After my fishing retreat, I'm adding restoration time-lapse guides to my blog.",
+      "raw_text": "Loving your news, Jake! Your journey's inspiring. After my fishing retreat, I'm adding restoration time-lapse guides to my blog.",
+      "speaker": "Mike",
+      "clean_text": "Great news, Jake! Your adventure is awesome. After my fishing trip, I'm adding time-lapse guides to my blog.",
+      "dia_id": "D15:7"
+    },
+    {
+      "text": "That's a great idea, Mike! Time-lapse videos can be so engaging. I got an offer writing sports for an online platform. Here's an article draft I'm working on, inspired by my college team's championship journey. [shares a photo of Jake's detailed notes for the article on his coffee-stained notebook] How does it feel to join the vintage car club, by the way?",
+      "raw_text": "That's a great idea, Mike! Time-lapse videos can be so engaging. I got an offer writing sports for an online platform. Here's an article draft I'm working on, inspired by my college team's championship journey. [shares a photo of Jake's detailed notes for the article on his coffee-stained notebook] How does it feel to join the vintage car club, by the way?",
+      "speaker": "Jake",
+      "clean_text": "Great idea, Mike! Time-lapse videos are super cool. I got a gig writing about sports online. Here's a draft about my college team's big win. How's the vintage car club going for you?",
+      "dia_id": "D15:8"
+    },
+    {
+      "text": "That sounds awesome, Jake! Congrats on getting the writing gig. Can't wait to read about your team's victory. The vintage car club is going well—I'm hoping to start a restoration project soon. How do you balance your journalism work with football and exploring seafood recipes?",
+      "raw_text": "That sounds awesome, Jake! Congrats on getting the writing gig. Can't wait to read about your team's victory. The vintage car club is going well—I'm hoping to start a restoration project soon. How do you balance your journalism work with football and exploring seafood recipes?",
+      "speaker": "Mike",
+      "clean_text": "That's awesome, Jake! Congrats on the writing job. Can't wait to hear about your team's win. The vintage car club's going great—hoping to start a restoration project soon. How do you juggle journalism, football, and trying out seafood recipes?",
+      "dia_id": "D15:9"
+    },
+    {
+      "text": "Thanks, Mike! Balance comes naturally with doing what I love. Did a friendly football match, and loving new energy it brings. Got an incredible offer from a sports magazine recently too! Ever felt overjoyed by an unexpected opportunity while revamping your Mustang?",
+      "raw_text": "Thanks, Mike! Balance comes naturally with doing what I love. Did a friendly football match, and loving new energy it brings. Got an incredible offer from a sports magazine recently too! Ever felt overjoyed by an unexpected opportunity while revamping your Mustang?",
+      "speaker": "Jake",
+      "clean_text": "Thanks, Mike! It's easy to feel balanced when you're doing what you love. Played a fun football match, and I'm super psyched about the new vibe. Just got a killer offer from a sports magazine too! Ever felt totally stoked by a surprise chance while fixing up your Mustang?",
+      "dia_id": "D15:10"
+    },
+    {
+      "text": "Funny you ask, Jake! I got an unexpected invitation to showcase my restored Mustang at a local event. Grateful for my online community's support and guidance on this restoration journey. Got any advice for dealing with writer's block?[shares a photo of the restored front of the Mustang]",
+      "raw_text": "Funny you ask, Jake! I got an unexpected invitation to showcase my restored Mustang at a local event. Grateful for my online community's support and guidance on this restoration journey. Got any advice for dealing with writer's block?[shares a photo of the restored front of the Mustang]",
+      "speaker": "Mike",
+      "clean_text": "Funny you ask, Jake! I got invited to show off my restored Mustang at a local event. Big thanks to my online friends for all their help. Any tips on beating writer's block?",
+      "dia_id": "D15:11"
+    },
+    {
+      "text": "That's awesome, Mike! Your Mustang looks incredible—congrats on the restoration and the event invite! As for writer's block, I find stepping away for a bit and doing something active, like playing football or cooking a new recipe, helps clear my mind. What inspired you to restore a Mustang?",
+      "raw_text": "That's awesome, Mike! Your Mustang looks incredible—congrats on the restoration and the event invite! As for writer's block, I find stepping away for a bit and doing something active, like playing football or cooking a new recipe, helps clear my mind. What inspired you to restore a Mustang?",
+      "speaker": "Jake",
+      "clean_text": "That's cool, Mike! Your Mustang looks amazing—nice job on fixing it up and getting invited to the event! When I'm stuck writing, taking a break and doing something active, like playing football or trying out a new recipe, usually helps. What made you decide to restore a Mustang?",
+      "dia_id": "D15:12"
+    },
+    {
+      "text": "Restoring a Mustang was a childhood dream, Jake. Hopes of transforming neglect into beauty always captivated me. How about sharing your magazine offer details?",
+      "raw_text": "Restoring a Mustang was a childhood dream, Jake. Hopes of transforming neglect into beauty always captivated me. How about sharing your magazine offer details?",
+      "speaker": "Mike",
+      "clean_text": "Fixing up a Mustang was my dream as a kid, Jake. I always loved the idea of turning something rundown into something amazing. Could you share the details about your magazine offer?",
+      "dia_id": "D15:13"
+    },
+    {
+      "text": "Just got this exciting magazine offer after my latest sports article—big sports events, traveling, and seafood tasting await! Got any childhood memories that sparked your passions?",
+      "raw_text": "Just got this exciting magazine offer after my latest sports article—big sports events, traveling, and seafood tasting await! Got any childhood memories that sparked your passions?",
+      "speaker": "Jake",
+      "clean_text": "I just got a cool gig with a sports magazine—big games, trips, and seafood ahead! Got any childhood memories that got you excited about your passions?",
+      "dia_id": "D15:14"
+    },
+    {
+      "text": "Deciding to work on cars started with my granddad teaching me about engines. That inspiration drives every restoration today.",
+      "raw_text": "Deciding to work on cars started with my granddad teaching me about engines. That inspiration drives every restoration today.",
+      "speaker": "Mike",
+      "clean_text": "I got into fixing cars because my granddad taught me about engines, and that keeps me going with every repair.",
+      "dia_id": "D15:15"
+    },
+    {
+      "text": "That's wonderful, Mike. Your granddad’s influence is special. Recently, I started planning to cover international sports events. Ever been abroad for anything car-related?",
+      "raw_text": "That's wonderful, Mike. Your granddad’s influence is special. Recently, I started planning to cover international sports events. Ever been abroad for anything car-related?",
+      "speaker": "Jake",
+      "clean_text": "That's great, Mike. Your granddad's really special. I've started planning to cover international sports events. Have you ever traveled abroad for anything car-related?",
+      "dia_id": "D15:16"
+    },
+    {
+      "text": "Not yet, International travel would be fun someday! Your plans sound thrilling, Jake. Here's the '65 Mustang's finish line moment![shares a photo of the car's fully restored engine]",
+      "raw_text": "Not yet, International travel would be fun someday! Your plans sound thrilling, Jake. Here's the '65 Mustang's finish line moment![shares a photo of the car's fully restored engine]",
+      "speaker": "Mike",
+      "clean_text": "Not yet, but traveling abroad sounds fun! Your plans sound exciting, Jake. Here's the ‘65 Mustang's big moment!",
+      "dia_id": "D15:17"
+    },
+    {
+      "text": "That's awesome, Mike! The engine looks impressive—how long have you been working on it? I'd love to hear more about the restoration process. I've recently decided to cover international sports events; mixing travel and sports make the perfect combo for me. [Shares an old travel photo of an airport and suitcase] This was my first airport experience on a family trip; the anticipation was thrilling! Ever got the same electric feeling preparing for an event?",
+      "raw_text": "That's awesome, Mike! The engine looks impressive—how long have you been working on it? I'd love to hear more about the restoration process. I've recently decided to cover international sports events; mixing travel and sports make the perfect combo for me. [Shares an old travel photo of an airport and suitcase] This was my first airport experience on a family trip; the anticipation was thrilling! Ever got the same electric feeling preparing for an event?",
+      "speaker": "Jake",
+      "clean_text": "Wow, Mike, that engine looks super cool! How long have you been working on it? I’d love to hear how the restoration's going. I just started covering sports events overseas—travel and sports together are my thing! My first airport trip with the family was such a rush! Ever get that buzz when gearing up for something big?",
+      "dia_id": "D15:18"
+    },
+    {
+      "text": "Funny you mention that, Jake! Restoring the engine felt amazing. Gear transitions kept me up last Friday. Ever tried local street food during your travels? [shares a photo of an assembled '65 Mustang engine inside my garage]",
+      "raw_text": "Funny you mention that, Jake! Restoring the engine felt amazing. Gear transitions kept me up last Friday. Ever tried local street food during your travels? [shares a photo of an assembled '65 Mustang engine inside my garage]",
+      "speaker": "Mike",
+      "clean_text": "Hey Jake, fixing the engine was awesome! I was up late last Friday dealing with gear shifts. Have you ever tried street food while traveling?",
+      "dia_id": "D15:19"
+    },
+    {
+      "text": "Hey Mike, that sounds like a really cool project with the engine! It's always fascinating to see how everything comes together. As for street food, I've definitely tried it a few times while traveling—it’s a great way to experience local culture and flavors. Have you ever tried street seafood when you're out fishing or traveled to a place known for it? By the way, the chrome engine looks impressive!",
+      "raw_text": "Hey Mike, that sounds like a really cool project with the engine! It's always fascinating to see how everything comes together. As for street food, I've definitely tried it a few times while traveling—it’s a great way to experience local culture and flavors. Have you ever tried street seafood when you're out fishing or traveled to a place known for it? By the way, the chrome engine looks impressive!",
+      "speaker": "Jake",
+      "clean_text": "Hey Mike, your engine project sounds awesome! Love how everything fits together. I've had street food while traveling—it's a fun way to taste local stuff. Ever had street seafood while fishing or visiting seafood spots? Also, the chrome engine looks cool!",
+      "dia_id": "D15:20"
+    }
+  ]
+}

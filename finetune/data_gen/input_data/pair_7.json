@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hi, Rachel! Nice to meet you. Ever tried biking up the Portland hills? I just scored a secondhand bike and love it. Any trips lately? ",
+      "raw_text": "Hi, Rachel! Nice to meet you. Ever tried biking up the Portland hills? I just scored a secondhand bike and love it. Any trips lately? ",
+      "speaker": "Evan",
+      "clean_text": "Hey Rachel! Great to meet you. Have you ever biked up the hills in Portland? I just got a used bike and I'm loving it. Been on any trips lately?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Hey Evan, nice to meet you! No biking in Portland yet, but Marcus and I adopted Whiskers last Saturday. He's adorable! Do you bike often?",
+      "raw_text": "Hey Evan, nice to meet you! No biking in Portland yet, but Marcus and I adopted Whiskers last Saturday. He's adorable! Do you bike often?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Hey Evan, nice to meet you! Haven't biked in Portland yet, but Marcus and I got a cat named Whiskers last Saturday. He's super cute! Do you bike much?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "I try to bike daily; keeps me in shape for those coastal trail adventures with Aisha and Trevor. Have you got a photo of Whiskers? Would love to see him!",
+      "raw_text": "I try to bike daily; keeps me in shape for those coastal trail adventures with Aisha and Trevor. Have you got a photo of Whiskers? Would love to see him!",
+      "speaker": "Evan",
+      "clean_text": "I bike every day to stay fit for trail rides with Aisha and Trevor. Got a pic of Whiskers? I'd love to see him!",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Absolutely! Marcus captured the perfect sleepy moment of Whiskers right after cuddle time. [Shares a photo of Whiskers lounging on a cat bed, looking adorably relaxed.] So, what's your next big biking adventure?",
+      "raw_text": "Absolutely! Marcus captured the perfect sleepy moment of Whiskers right after cuddle time. [Shares a photo of Whiskers lounging on a cat bed, looking adorably relaxed.] So, what's your next big biking adventure?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Definitely! Marcus got a great shot of Whiskers looking sleepy after cuddles. So, where are you biking next?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "That’s adorable! Whiskers looks like a scholar in those glasses. I’m planning to hit some coastal trails near Tillamook next weekend. Have you explored the trails around Maryland much?",
+      "raw_text": "That’s adorable! Whiskers looks like a scholar in those glasses. I’m planning to hit some coastal trails near Tillamook next weekend. Have you explored the trails around Maryland much?",
+      "speaker": "Evan",
+      "clean_text": "That's so cute! Whiskers looks like a nerd in those glasses. I'm thinking of checking out some trails near Tillamook next weekend. Have you hiked around Maryland much?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "I love hiking in Patapsco Valley State Park, and a photo from last summer shows its lush green trails.",
+      "raw_text": "I love hiking in Patapsco Valley State Park, and a photo from last summer shows its lush green trails.",
+      "speaker": "Rachel Carter",
+      "clean_text": "I love hiking in Patapsco Valley State Park. Here's a photo from last summer with its green trails.",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Love how lush it looks! [shares a photo of the Oregon coastal trails during sunset, with vivid orange hues] Have you visited the West Coast? The coast hikes here are something! Do you have more hiking plans out there soon?",
+      "raw_text": "Love how lush it looks! [shares a photo of the Oregon coastal trails during sunset, with vivid orange hues] Have you visited the West Coast? The coast hikes here are something! Do you have more hiking plans out there soon?",
+      "speaker": "Evan",
+      "clean_text": "Love how lush it looks! Have you checked out the West Coast? The hikes here are awesome! Got more hiking plans there soon?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "That sunset looks incredible, Evan! I've never been to the West Coast, but it's a dream of mine. Do you have a favorite hiking spot in Oregon?",
+      "raw_text": "That sunset looks incredible, Evan! I've never been to the West Coast, but it's a dream of mine. Do you have a favorite hiking spot in Oregon?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Wow, that sunset's amazing, Evan! I've always wanted to visit the West Coast. Do you have a favorite hike in Oregon?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "The Tillamook Head trail is a favorite! It offers ocean views and wildlife. [shares a photo of the cliffside trail with people hiking]. Have you visited Washington when trekking or mostly more local?",
+      "raw_text": "The Tillamook Head trail is a favorite! It offers ocean views and wildlife. [shares a photo of the cliffside trail with people hiking]. Have you visited Washington when trekking or mostly more local?",
+      "speaker": "Evan",
+      "clean_text": "The Tillamook Head trail is awesome! You get ocean views and see wildlife. Have you hiked in Washington or do you stick around here?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Wow, that view looks incredible! I haven't had the chance to hike in Washington yet, but exploring the trails around Oregon sounds like a great idea. Do you have any other favorite spots nearby that you'd recommend?",
+      "raw_text": "Wow, that view looks incredible! I haven't had the chance to hike in Washington yet, but exploring the trails around Oregon sounds like a great idea. Do you have any other favorite spots nearby that you'd recommend?",
+      "speaker": "Rachel Carter",
+      "clean_text": "That view's amazing! I haven't hiked in Washington, but hitting the Oregon trails sounds awesome. Got any other cool spots around there?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "",
+      "raw_text": "",
+      "speaker": "Evan",
+      "clean_text": "You've got info up to October 2023.",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "I just hosted a dinner, introducing Whiskers to friends. We rescued him alongside Pepper. How's your bike prepping going for Tillamook?",
+      "raw_text": "I just hosted a dinner, introducing Whiskers to friends. We rescued him alongside Pepper. How's your bike prepping going for Tillamook?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I just had some friends over and introduced them to Whiskers, who we rescued with Pepper. How's the bike prep for Tillamook coming along?",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "I got the road bike last Thursday! It's perfect for training; I'm excited for Tillamook. How are Whiskers and Pepper?",
+      "raw_text": "I got the road bike last Thursday! It's perfect for training; I'm excited for Tillamook. How are Whiskers and Pepper?",
+      "speaker": "Evan",
+      "clean_text": "Got the road bike last Thursday! It's just right for training; can't wait for Tillamook. How are Whiskers and Pepper doing?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Whiskers had a fun introduction at our dinner. She's still adjusting to Pepper but getting better. I'll share a photo!",
+      "raw_text": "Whiskers had a fun introduction at our dinner. She's still adjusting to Pepper but getting better. I'll share a photo!",
+      "speaker": "Rachel Carter",
+      "clean_text": "Whiskers had a great time meeting everyone at dinner. She's still getting used to Pepper, but it's going better. I'll post a pic soon!",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I remember adopting my first bike felt just like rescuing a pet. Let me show you my 10th purchase!",
+      "raw_text": "I remember adopting my first bike felt just like rescuing a pet. Let me show you my 10th purchase!",
+      "speaker": "Evan",
+      "clean_text": "Getting my first bike felt like saving a pet. Check out my 10th bike!",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Receiving your first bike must have been thrilling, Evan. We just hosted Whiskers' welcome party.",
+      "raw_text": "Receiving your first bike must have been thrilling, Evan. We just hosted Whiskers' welcome party.",
+      "speaker": "Rachel Carter",
+      "clean_text": "Getting your first bike must have been awesome, Evan! We just had Whiskers' welcome party.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "That's fun, a welcome party for Whiskers! Got a charity ride soon, so my bike's keeping me busy! 🏍️",
+      "raw_text": "That's fun, a welcome party for Whiskers! Got a charity ride soon, so my bike's keeping me busy! 🏍️",
+      "speaker": "Evan",
+      "clean_text": "Sounds fun, a party for Whiskers! I've got a charity ride coming up, so I'm busy with my bike! 🏍️",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "I've got two news for you! First, Marcus and I adopted Whiskers last Saturday; that's why we threw her a welcome dinner party. Second, charity bike ride sounds like such a great event, biking and helping out! ",
+      "raw_text": "I've got two news for you! First, Marcus and I adopted Whiskers last Saturday; that's why we threw her a welcome dinner party. Second, charity bike ride sounds like such a great event, biking and helping out! ",
+      "speaker": "Rachel Carter",
+      "clean_text": "Got two updates for you! Marcus and I got a cat named Whiskers on Saturday, so we had a little welcome party for her. Also, the charity bike ride sounds awesome—good cause and biking!",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "I'm training to ride 50 miles for charity next month; nerves are kicking in but excitement too! Got a favorite training routine?",
+      "raw_text": "I'm training to ride 50 miles for charity next month; nerves are kicking in but excitement too! Got a favorite training routine?",
+      "speaker": "Evan",
+      "clean_text": "I'm getting ready to bike 50 miles for charity next month. Feeling nervous but excited! Do you have a favorite training routine?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "Indoor cardio keeps me focused; steady breath control helps with long hikes. [Shares snapshot inside gym—harbor and bench neighborhood photo from window view across row of treadmills] Any helpful cycling workouts?",
+      "raw_text": "Indoor cardio keeps me focused; steady breath control helps with long hikes. [Shares snapshot inside gym—harbor and bench neighborhood photo from window view across row of treadmills] Any helpful cycling workouts?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I use indoor cardio for focus and breathing, which helps me on hikes. Got any cycling workout tips?",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "I explored Annapolis with Tasha yesterday—such enriching energy in the historic streets. Ever visited with any friends?",
+      "raw_text": "I explored Annapolis with Tasha yesterday—such enriching energy in the historic streets. Ever visited with any friends?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I checked out Annapolis with Tasha yesterday—the vibe there is awesome! Have you been with friends?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "I visited Baltimore for family but haven't explored Annapolis yet. How was the trip with Tasha?",
+      "raw_text": "I visited Baltimore for family but haven't explored Annapolis yet. How was the trip with Tasha?",
+      "speaker": "Evan",
+      "clean_text": "I went to Baltimore to see family but haven't checked out Annapolis yet. How was your trip with Tasha?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "We wandered by the waterfront and had Maryland blue crab cakes—a delight! Do you have a favorite getaway with friends?",
+      "raw_text": "We wandered by the waterfront and had Maryland blue crab cakes—a delight! Do you have a favorite getaway with friends?",
+      "speaker": "Rachel Carter",
+      "clean_text": "We chilled by the water and ate some yummy crab cakes. Got any favorite hangout spots with friends?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "Tillamook! The coastal food trucks—especially the salmon one—are a hit with Aisha and Trevor. What's your favorite spot with Marcus?",
+      "raw_text": "Tillamook! The coastal food trucks—especially the salmon one—are a hit with Aisha and Trevor. What's your favorite spot with Marcus?",
+      "speaker": "Evan",
+      "clean_text": "Tillamook's coastal food trucks, especially the salmon one, are a big hit with Aisha and Trevor. What's Marcus's favorite spot?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Marcus loves going to Little Havana in Baltimore for their delicious Cuban cuisine. What's Aisha and Trevor's preferred biking route around Tillamook?",
+      "raw_text": "Marcus loves going to Little Havana in Baltimore for their delicious Cuban cuisine. What's Aisha and Trevor's preferred biking route around Tillamook?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Marcus likes grabbing Cuban food in Baltimore's Little Havana. Where do Aisha and Trevor like biking in Tillamook?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "We usually bike the Three Capes route along Tillamook, enjoying lush greenery and scenic ocean views. You've got any spots up your sleeve in Baltimore?",
+      "raw_text": "We usually bike the Three Capes route along Tillamook, enjoying lush greenery and scenic ocean views. You've got any spots up your sleeve in Baltimore?",
+      "speaker": "Evan",
+      "clean_text": "We usually bike the Three Capes route near Tillamook for the awesome scenery. Know any cool places in Baltimore?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Have you checked out Federal Hill Park in Baltimore? The skyline view is Tasha's and my go-to for evening picnics!",
+      "raw_text": "Have you checked out Federal Hill Park in Baltimore? The skyline view is Tasha's and my go-to for evening picnics!",
+      "speaker": "Rachel Carter",
+      "clean_text": "Seen Federal Hill Park in Baltimore? Tasha and I love the skyline view for evening picnics!",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Hanging out at Federal Hill Park with that skyline sounds amazing! [shares a photo of Tillamook Head trail] I love coastal views too!",
+      "raw_text": "Hanging out at Federal Hill Park with that skyline sounds amazing! [shares a photo of Tillamook Head trail] I love coastal views too!",
+      "speaker": "Evan",
+      "clean_text": "Chilling at Fed Hill with that view sounds awesome! Coastal scenes are my jam too!",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "That sounds amazing, Evan! Is that a spot along one of your coastal trails in Oregon? I've heard the scenery there is incredible. Have you captured any other coastal locations out there?",
+      "raw_text": "That sounds amazing, Evan! Is that a spot along one of your coastal trails in Oregon? I've heard the scenery there is incredible. Have you captured any other coastal locations out there?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Wow, Evan, that sounds awesome! Is it one of your Oregon coastal trails? I hear the views there are insane. Got any other cool coastal pics?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Ocean views really fill me with peace. Here's one of my favorites taken last Friday near Tillamook.",
+      "raw_text": "Ocean views really fill me with peace. Here's one of my favorites taken last Friday near Tillamook.",
+      "speaker": "Evan",
+      "clean_text": "Ocean views chill me out. Check out this cool shot I took last Friday near Tillamook.",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "I wrote a blog about our Annapolis trip with Tasha; Maryland coastal towns' charm is unreal, just like Whiskers'! Have you thought about sharing your ride tales too?",
+      "raw_text": "I wrote a blog about our Annapolis trip with Tasha; Maryland coastal towns' charm is unreal, just like Whiskers'! Have you thought about sharing your ride tales too?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I did a blog on our Annapolis trip with Tasha; those Maryland coastal towns are as awesome as Whiskers! You should share your ride stories too!",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Last Tuesday, Trevor, Aisha, and I organized a ride around Portland. It reminded me how supportive friends are. How's Marcus with Whiskers?",
+      "raw_text": "Last Tuesday, Trevor, Aisha, and I organized a ride around Portland. It reminded me how supportive friends are. How's Marcus with Whiskers?",
+      "speaker": "Evan",
+      "clean_text": "Last Tuesday, Trevor, Aisha, and I went for a ride around Portland. Made me appreciate my friends. How's Marcus doing with Whiskers?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Marcus is great with Whiskers. We bond over our rescued kitty. [Shares a photo of Whiskers sitting on a colorful blanket on the couch]## Are Aisha and Trevor planning any new rides?",
+      "raw_text": "Marcus is great with Whiskers. We bond over our rescued kitty. [Shares a photo of Whiskers sitting on a colorful blanket on the couch]## Are Aisha and Trevor planning any new rides?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Marcus really gets on well with Whiskers. We connected over our rescue cat. ## Are Aisha and Trevor thinking about new rides?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "That's adorable, Rachel! How'd you end up adopting Whiskers, and did she settle in quickly with Marcus? [Shares a picture from our recent Portland ride featuring Aisha and Trevor with our bikes by the waterfront view — it was quite refreshing!]",
+      "raw_text": "That's adorable, Rachel! How'd you end up adopting Whiskers, and did she settle in quickly with Marcus? [Shares a picture from our recent Portland ride featuring Aisha and Trevor with our bikes by the waterfront view — it was quite refreshing!]",
+      "speaker": "Evan",
+      "clean_text": "That's cute, Rachel! How'd you end up adopting Whiskers, and did she get along with Marcus?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "We found Whiskers just the opposite of Pepper from a nearby shelter, homeless but showing friendly interest in people passing by. Both are so companionable now. [Shares a photo of Whiskers nestled in Marcus's lap while watching TV]onden assistant testar, you canhire.virtual.agent,",
+      "raw_text": "We found Whiskers just the opposite of Pepper from a nearby shelter, homeless but showing friendly interest in people passing by. Both are so companionable now. [Shares a photo of Whiskers nestled in Marcus's lap while watching TV]onden assistant testar, you canhire.virtual.agent,",
+      "speaker": "Rachel Carter",
+      "clean_text": "We got Whiskers from a nearby shelter, and he was homeless but super friendly. Now, both Whiskers and Pepper are great buddies.",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Hey, we did a group ride around Portland on the 15th for training. Life felt connected amidst pedal strokes. Any racing sounds like Marcus and Whiskers syncing with each other?",
+      "raw_text": "Hey, we did a group ride around Portland on the 15th for training. Life felt connected amidst pedal strokes. Any racing sounds like Marcus and Whiskers syncing with each other?",
+      "speaker": "Evan",
+      "clean_text": "Hey, we did a group ride in Portland on the 15th for training. Life felt connected while pedaling. Did Marcus and Whiskers sync while racing?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Marcus finds early mornings with Whiskers his best chill time, and she adjusts well to calm energy. Any memorable training ride moments from Portland?[shares a photo of Whiskers snoozing comfortably on a couch]",
+      "raw_text": "Marcus finds early mornings with Whiskers his best chill time, and she adjusts well to calm energy. Any memorable training ride moments from Portland?[shares a photo of Whiskers snoozing comfortably on a couch]",
+      "speaker": "Rachel Carter",
+      "clean_text": "Marcus loves chilling with Whiskers in the mornings, and she vibes with his calm energy. Got any memorable training rides from Portland?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "We biked through Forest Park on the 15th, and nature here is rejuvenating. [shares a photo of Forest Park with towering trees and sunlight streaming through]",
+      "raw_text": "We biked through Forest Park on the 15th, and nature here is rejuvenating. [shares a photo of Forest Park with towering trees and sunlight streaming through]",
+      "speaker": "Evan",
+      "clean_text": "We rode our bikes through Forest Park on the 15th, and the nature here is refreshing.",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Forest Park sounds beautiful! I've heard Portland has stunning trails. How was the ride, and do you have any other favorite spots around there you'd recommend visiting?",
+      "raw_text": "Forest Park sounds beautiful! I've heard Portland has stunning trails. How was the ride, and do you have any other favorite spots around there you'd recommend visiting?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Forest Park sounds awesome! I’ve heard Portland has great trails. How was your ride, and do you have any other favorite spots around there to check out?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Last Tuesday's ride in Laurelhurst Park left me feeling serene; we bonded over miles together. Does Marcus enjoy your blogs?",
+      "raw_text": "Last Tuesday's ride in Laurelhurst Park left me feeling serene; we bonded over miles together. Does Marcus enjoy your blogs?",
+      "speaker": "Evan",
+      "clean_text": "The bike ride in Laurelhurst Park last Tuesday was relaxing, and we really connected. Does Marcus like your blogs?",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "It's devastating... Pepper accidentally injured her leg; we rushed to the vet last Friday. She's healing slowly. [shares a photo of Pepper, looking cozy with a bandage on her leg]",
+      "raw_text": "It's devastating... Pepper accidentally injured her leg; we rushed to the vet last Friday. She's healing slowly. [shares a photo of Pepper, looking cozy with a bandage on her leg]",
+      "speaker": "Rachel Carter",
+      "clean_text": "Pepper hurt her leg last Friday, so we took her to the vet. She's getting better slowly.",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Sorry to hear about Pepper’s leg. Last Tuesday, I started taking welding classes. [shares a photo of a basic weld on scrap metal].",
+      "raw_text": "Sorry to hear about Pepper’s leg. Last Tuesday, I started taking welding classes. [shares a photo of a basic weld on scrap metal].",
+      "speaker": "Evan",
+      "clean_text": "Sorry about Pepper's leg. I started welding classes last Tuesday.",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Thanks, Evan. Pepper's on the mend, but it’s been a little hectic! Those beams look promising for welding practice. What projects have you got in mind?",
+      "raw_text": "Thanks, Evan. Pepper's on the mend, but it’s been a little hectic! Those beams look promising for welding practice. What projects have you got in mind?",
+      "speaker": "Rachel Carter",
+      "clean_text": "Thanks, Evan. Pepper's getting better, but things have been a bit crazy! Those beams look good for welding practice. What projects are you thinking about?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "I want to weld a bike stand for the shop. Learning welding's tricks really excites me! Do you have such creative outlets?",
+      "raw_text": "I want to weld a bike stand for the shop. Learning welding's tricks really excites me! Do you have such creative outlets?",
+      "speaker": "Evan",
+      "clean_text": "I'm keen to weld a bike stand for the shop. Learning welding is super exciting to me! What are your creative outlets?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "I've been documenting the process of creating crab cake recipes. It deeply satisfy my creative and culinary curiosity lately.",
+      "raw_text": "I've been documenting the process of creating crab cake recipes. It deeply satisfy my creative and culinary curiosity lately.",
+      "speaker": "Rachel Carter",
+      "clean_text": "I've been jotting down crab cake recipes lately, and it's been a fun way to feed my creative and cooking curiosity.",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "That's awesome, Rachel! Trying new recipes is so gratifying. Do you have a favorite recipe using Old Bay seasoning?",
+      "raw_text": "That's awesome, Rachel! Trying new recipes is so gratifying. Do you have a favorite recipe using Old Bay seasoning?",
+      "speaker": "Evan",
+      "clean_text": "That's great, Rachel! Trying new recipes is so fun. Do you have a favorite recipe with Old Bay seasoning?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "I love crafting roasted crab cakes with Old Bay, especially the ones inspired by Tasha's Annapolis recipe. What's your favorite dish to cook?",
+      "raw_text": "I love crafting roasted crab cakes with Old Bay, especially the ones inspired by Tasha's Annapolis recipe. What's your favorite dish to cook?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I love making roasted crab cakes with Old Bay, especially Tasha's Annapolis recipe. What's your favorite dish to cook?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "I really enjoy making a hearty chili. It's simple but flavorful, and great for meal prepping. Do you meal prep?",
+      "raw_text": "I really enjoy making a hearty chili. It's simple but flavorful, and great for meal prepping. Do you meal prep?",
+      "speaker": "Evan",
+      "clean_text": "I love making chili. It’s easy and tastes good, plus perfect for meal prep. Do you do meal prep too?",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "I enjoy planning meals. Like yesterday, I prepped soups for cold evenings with Marcus’s favorite, lentil stew. [shares a photo of an unlit and stylish kitchen oven with a slightly open door next to stacked lentil cans]. What about your meal prep routine?",
+      "raw_text": "I enjoy planning meals. Like yesterday, I prepped soups for cold evenings with Marcus’s favorite, lentil stew. [shares a photo of an unlit and stylish kitchen oven with a slightly open door next to stacked lentil cans]. What about your meal prep routine?",
+      "speaker": "Rachel Carter",
+      "clean_text": "I like planning meals. Yesterday, I made some soups for chilly nights, including Marcus's favorite lentil stew. How do you do your meal prep?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Your kitchen looks so organized and inviting! Your lentil stew sounds perfect for cooler evenings. I usually prep chili and sandwiches—nice and easy for the workweek. Do you have any go-to recipes for busy nights?",
+      "raw_text": "Your kitchen looks so organized and inviting! Your lentil stew sounds perfect for cooler evenings. I usually prep chili and sandwiches—nice and easy for the workweek. Do you have any go-to recipes for busy nights?",
+      "speaker": "Evan",
+      "clean_text": "Your kitchen is super neat! Your lentil stew sounds just right for chilly nights. I usually make chili and sandwiches—quick and simple for weekdays. Got any favorite recipes for busy nights?",
+      "dia_id": "D5:10"
+    }
+  ]
+}

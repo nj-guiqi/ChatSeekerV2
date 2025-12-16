@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 日志文件
+*.log
+
+# 模型文件（通常很大）
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# 数据文件
+*.tar
+*.tar.gz
+*.zip
+
+# 结果目录
+result_*/
+transformed_results_*/
+
+# 临时文件
+temp/
+kernel_meta/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db

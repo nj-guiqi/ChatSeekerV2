@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hi, Ella! Last Friday, I tried baking a new cookie recipe. Do you enjoy baking? Maybe we could swap recipes!",
+      "raw_text": "Hi, Ella! Last Friday, I tried baking a new cookie recipe. Do you enjoy baking? Maybe we could swap recipes!",
+      "speaker": "Jessie",
+      "clean_text": "Hey Ella! I baked some new cookies last Friday. Do you like baking? We should swap recipes!",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "That sounds amazing, Jessie! I finished a mural yesterday, it was colorful and challenging. I'd love to swap cookie recipes! What kind did you bake?",
+      "raw_text": "That sounds amazing, Jessie! I finished a mural yesterday, it was colorful and challenging. I'd love to swap cookie recipes! What kind did you bake?",
+      "speaker": "Ella",
+      "clean_text": "Wow, Jessie, that's awesome! I wrapped up a mural yesterday—super colorful and a bit tricky. Wanna swap cookie recipes? What did you bake?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "I baked chocolate chip cookies—my fiancé, Mark, loved them! Do you have a photo of the mural to share?",
+      "raw_text": "I baked chocolate chip cookies—my fiancé, Mark, loved them! Do you have a photo of the mural to share?",
+      "speaker": "Jessie",
+      "clean_text": "I baked some chocolate chip cookies, and Mark loved them! Do you have a pic of the mural?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Sure do! Here's a shot of it.",
+      "raw_text": "Sure do! Here's a shot of it.",
+      "speaker": "Ella",
+      "clean_text": "Yep! Here’s a pic of it.",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "[shares a photo of a batch of freshly baked chocolate chip cookies with gooey chocolate chips and a cooling rack] These were the cookies I made! It was fun experimenting with different types of chocolate. Which part of the mural were you most proud of?",
+      "raw_text": "[shares a photo of a batch of freshly baked chocolate chip cookies with gooey chocolate chips and a cooling rack] These were the cookies I made! It was fun experimenting with different types of chocolate. Which part of the mural were you most proud of?",
+      "speaker": "Jessie",
+      "clean_text": "Here are the cookies I baked! Trying out different chocolates was a blast. What part of the mural do you like most?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "The color gradient on the mural—I'm obsessed! Here’s Jinx eyeing leftover chocolate. Do pets like sweets?",
+      "raw_text": "The color gradient on the mural—I'm obsessed! Here’s Jinx eyeing leftover chocolate. Do pets like sweets?",
+      "speaker": "Ella",
+      "clean_text": "The mural's colors are amazing! Here's Jinx checking out some leftover chocolate. Do pets enjoy sweets?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Your mural is impressive, I love the vibrant mix! Last week, Mark and I tried to teach Jinx \"paw\" – he complied. Does Jinx respond well to tricks or is hopping on counters his thing?",
+      "raw_text": "Your mural is impressive, I love the vibrant mix! Last week, Mark and I tried to teach Jinx \"paw\" – he complied. Does Jinx respond well to tricks or is hopping on counters his thing?",
+      "speaker": "Jessie",
+      "clean_text": "Love your mural, the colors are awesome! Last week, Mark and I taught Jinx to \"shake\" and he got it. Does Jinx do tricks or is jumping on counters more his style?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Haha, Jinx is definitely a counter-jumper! Last week, he tried balancing on the edge of my bed. How about your Mark snuggling Jinx?  ",
+      "raw_text": "Haha, Jinx is definitely a counter-jumper! Last week, he tried balancing on the edge of my bed. How about your Mark snuggling Jinx?  ",
+      "speaker": "Ella",
+      "clean_text": "Haha, Jinx loves climbing on stuff! Last week, he tried to balance on my bed's edge. How about Mark snuggling Jinx?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Hey, a photo of Mark and Jinx would be perfect! [shares a snapshot of Mark snuggling Jinx on the couch, their backyard visible through a window] Jinx looks so comfy here! Do you have a space where Jinx loves to create chaos?",
+      "raw_text": "Hey, a photo of Mark and Jinx would be perfect! [shares a snapshot of Mark snuggling Jinx on the couch, their backyard visible through a window] Jinx looks so comfy here! Do you have a space where Jinx loves to create chaos?",
+      "speaker": "Jessie",
+      "clean_text": "Hey, got a pic of Mark and Jinx? Jinx looks super comfy! Got a spot Jinx loves to mess up?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Sadly, I don't have Mark and Jinx's pic, but here's Jinx in a mess of art supplies! He loves paintbrushes. ",
+      "raw_text": "Sadly, I don't have Mark and Jinx's pic, but here's Jinx in a mess of art supplies! He loves paintbrushes. ",
+      "speaker": "Ella",
+      "clean_text": "I don't have a pic of Mark and Jinx, but here's Jinx messing around with art supplies! He loves paintbrushes.",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Ellie, did I tell you Lucy gifted me the 'Sweetest Baking Guide' book last week? Inspired already! Opening a bakery feels closer! 📚💼",
+      "raw_text": "Ellie, did I tell you Lucy gifted me the 'Sweetest Baking Guide' book last week? Inspired already! Opening a bakery feels closer! 📚💼",
+      "speaker": "Jessie",
+      "clean_text": "Hey Ellie, Lucy gave me the 'Sweetest Baking Guide' book last week and I'm super inspired! Starting a bakery feels more real now! 📚💼",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "That's amazing, Jessie! Opening a bakery sounds like a dream come true! I've been working on a city skyline painting. The contrast of the bustling city with quiet moments at home really inspires me. Do you have any plans for your own bakery theme or decor? 💭[shares a photo of my recent skyline painting with a blend of vibrant colors portraying NYC's skyline against a sunset background.]",
+      "raw_text": "That's amazing, Jessie! Opening a bakery sounds like a dream come true! I've been working on a city skyline painting. The contrast of the bustling city with quiet moments at home really inspires me. Do you have any plans for your own bakery theme or decor? 💭[shares a photo of my recent skyline painting with a blend of vibrant colors portraying NYC's skyline against a sunset background.]",
+      "speaker": "Ella",
+      "clean_text": "Wow, Jessie! Starting a bakery sounds awesome! I've been painting a city skyline and loving the mix of busy city life with chill home vibes. Got any ideas for how you want your bakery to look? 💭",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "That painting sounds amazing, Ella! 🎨 I love the idea of combining busy city life with a cozy vibe for my bakery. Maybe something like a corner shop with big windows to let in natural light and lots of inviting decor. Do you ever get inspired by the city for your art projects?",
+      "raw_text": "That painting sounds amazing, Ella! 🎨 I love the idea of combining busy city life with a cozy vibe for my bakery. Maybe something like a corner shop with big windows to let in natural light and lots of inviting decor. Do you ever get inspired by the city for your art projects?",
+      "speaker": "Jessie",
+      "clean_text": "Wow, Ella, that painting sounds awesome! 🎨 Mixing city life with a cozy bakery vibe is cool. Like a corner shop with big windows and comfy decor. Do you ever get city-inspired for your art?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I've just started a painting project inspired by the NYC skyline! The city's energy always pushes my creativity further.",
+      "raw_text": "I've just started a painting project inspired by the NYC skyline! The city's energy always pushes my creativity further.",
+      "speaker": "Ella",
+      "clean_text": "I'm starting a painting inspired by the NYC skyline! The city's vibe really sparks my creativity.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "That's amazing, Ella! NYC's energy is unmatched. ☀️Does your painting have famous landmarks or is it an abstract interpretation?",
+      "raw_text": "That's amazing, Ella! NYC's energy is unmatched. ☀️Does your painting have famous landmarks or is it an abstract interpretation?",
+      "speaker": "Jessie",
+      "clean_text": "Wow, Ella! NYC vibes are unbeatable. ☀️ Is your painting of famous spots or more abstract?",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "It's a mix! You'll find abstract impressions of skyscrapers with a few landmarks subtly woven in.🖌️ Ever had an art project shift unexpectedly in feel or theme?",
+      "raw_text": "It's a mix! You'll find abstract impressions of skyscrapers with a few landmarks subtly woven in.🖌️ Ever had an art project shift unexpectedly in feel or theme?",
+      "speaker": "Ella",
+      "clean_text": "It's a mix! You'll see abstract skyscraper vibes with some landmarks tucked in. 🖌️ Ever had an art project suddenly change direction?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "Once, my birthday cake theme became beach-inspired spontaneously. Instead of forest, I ended with palm trees frosting. 🌴 [shares a photo of the beach-themed birthday cake with palm trees and sandy decorations]",
+      "raw_text": "Once, my birthday cake theme became beach-inspired spontaneously. Instead of forest, I ended with palm trees frosting. 🌴 [shares a photo of the beach-themed birthday cake with palm trees and sandy decorations]",
+      "speaker": "Jessie",
+      "clean_text": "For my birthday, the cake was supposed to be forest-themed, but ended up with palm trees frosting instead. 🌴",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Wow, that sounds like quite a creative twist! Did it still taste amazing despite the unexpected theme? 🍰 How did Mark feel about the palm trees?",
+      "raw_text": "Wow, that sounds like quite a creative twist! Did it still taste amazing despite the unexpected theme? 🍰 How did Mark feel about the palm trees?",
+      "speaker": "Ella",
+      "clean_text": "Wow, that's a cool twist! Did it still taste good despite the surprise theme? 🍰 How did Mark feel about the palm trees?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "The taste was amazing, but Mark jokingly said it looked like we were on a tropical vacation instead. 😂 How about you? Any art-themed surprises or changes recently?",
+      "raw_text": "The taste was amazing, but Mark jokingly said it looked like we were on a tropical vacation instead. 😂 How about you? Any art-themed surprises or changes recently?",
+      "speaker": "Jessie",
+      "clean_text": "The taste was awesome, but Mark joked it felt like we were on a tropical getaway. 😂 How about you? Any artsy surprises or changes lately?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "My painting evolved unexpectedly with bold colors and dynamic energy! 🎨 Jinx loves sneaking brushes downstairs! 🐾 Do your paintings ever surprise you?",
+      "raw_text": "My painting evolved unexpectedly with bold colors and dynamic energy! 🎨 Jinx loves sneaking brushes downstairs! 🐾 Do your paintings ever surprise you?",
+      "speaker": "Ella",
+      "clean_text": "My painting ended up way different than I thought with bright colors and lots of energy! 🎨 Jinx always grabs brushes when I'm not looking! 🐾 Do your paintings ever catch you off guard?",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "My NYC skyline is finally complete! Next month though, things will get crazier with essays. How's your bakery dream progressing?",
+      "raw_text": "My NYC skyline is finally complete! Next month though, things will get crazier with essays. How's your bakery dream progressing?",
+      "speaker": "Ella",
+      "clean_text": "Finished my NYC skyline! Next month’s gonna be hectic with essays. How’s your bakery dream coming along?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "I saved up a bit from babysitting Lucy’s kids on 23rd. Step closer to my bakery dream. ",
+      "raw_text": "I saved up a bit from babysitting Lucy’s kids on 23rd. Step closer to my bakery dream. ",
+      "speaker": "Jessie",
+      "clean_text": "I saved some cash from babysitting Lucy's kids on the 23rd. One step closer to my bakery dream.",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "That's amazing, Jessie! It's heartening when efforts bring us closer to dreams. Ever thought of collaborating with Sarah’s cafe? Your cookies plus coffee!",
+      "raw_text": "That's amazing, Jessie! It's heartening when efforts bring us closer to dreams. Ever thought of collaborating with Sarah’s cafe? Your cookies plus coffee!",
+      "speaker": "Ella",
+      "clean_text": "Wow, Jessie! It's awesome when things work out. Have you considered teaming up with Sarah's cafe? Your cookies would go great with coffee!",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "I hadn’t thought of that; it sounds like a great idea! I should talk to Sarah soon. Do borough cake pops interest you?",
+      "raw_text": "I hadn’t thought of that; it sounds like a great idea! I should talk to Sarah soon. Do borough cake pops interest you?",
+      "speaker": "Jessie",
+      "clean_text": "I hadn't thought of that; sounds great! I'll chat with Sarah soon. Are you into borough cake pops?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Borough cake pops sound fun! Reminds me of analyzing historic art last week for class, juggled with too much cookie eating. #StudentLife",
+      "raw_text": "Borough cake pops sound fun! Reminds me of analyzing historic art last week for class, juggled with too much cookie eating. #StudentLife",
+      "speaker": "Ella",
+      "clean_text": "Borough cake pops sound fun! Totally like last week when I was studying art history and munching on too many cookies. #StudentLife",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Haha, tell me about those long study sessions I remember! Recently, inspired by Lucy’s kids, I drew my future bakery layout— take a look:",
+      "raw_text": "Haha, tell me about those long study sessions I remember! Recently, inspired by Lucy’s kids, I drew my future bakery layout— take a look:",
+      "speaker": "Jessie",
+      "clean_text": "Haha, remember those marathon study days? I got inspired by Lucy’s kids and sketched out my future bakery layout. Check it out:",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "A bakery inspired by preschool drawings sounds magical and unique! I'd love to see it. Here's Jinx posing with my NYC skyline painting: [shares a cozy photo of Jinx playfully batting a paintbrush while sitting on a vibrant NYC skyline painting placed nearby]. What do you think of this feline critique?",
+      "raw_text": "A bakery inspired by preschool drawings sounds magical and unique! I'd love to see it. Here's Jinx posing with my NYC skyline painting: [shares a cozy photo of Jinx playfully batting a paintbrush while sitting on a vibrant NYC skyline painting placed nearby]. What do you think of this feline critique?",
+      "speaker": "Ella",
+      "clean_text": "A bakery that looks like preschool art sounds cool! I'd love to check it out. Here's Jinx with my NYC skyline painting. What do you think of this cat's opinion?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Ella, your painting and Jinx's presence double-boosts the magic of NYC's energy! I'm pondering what \"dessert critique\" Jinx would have. Do you visit a favorite bakery for celebratory pastries?",
+      "raw_text": "Ella, your painting and Jinx's presence double-boosts the magic of NYC's energy! I'm pondering what \"dessert critique\" Jinx would have. Do you visit a favorite bakery for celebratory pastries?",
+      "speaker": "Jessie",
+      "clean_text": "Ella, your painting plus Jinx being there really amps up NYC's vibe! I'm curious what \"dessert critique\" Jinx would have. Got a favorite bakery for celebratory pastries?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "What a picture Jess! Jinx is my reliable taste tester if only he didn't eat cookies! Do I still stroll down Magnolia Bakery. What's rad about Sarah's cafe desserts?",
+      "raw_text": "What a picture Jess! Jinx is my reliable taste tester if only he didn't eat cookies! Do I still stroll down Magnolia Bakery. What's rad about Sarah's cafe desserts?",
+      "speaker": "Ella",
+      "clean_text": "Wow, Jess, cool pic! Jinx is my go-to for tasting stuff, but he always eats the cookies! Am I still heading to Magnolia Bakery? What's awesome about Sarah's cafe treats?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "You should head to Sarah's café they’ve got delightful berry pastries, inspired me last Friday for a treat! Got different fave flavor?",
+      "raw_text": "You should head to Sarah's café they’ve got delightful berry pastries, inspired me last Friday for a treat! Got different fave flavor?",
+      "speaker": "Jessie",
+      "clean_text": "You should check out Sarah's café. Their berry pastries are delicious! Try any new flavors lately?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "\"When babysitting Lucy's kids the other day, I got a new cookie recipe idea. Would love your thoughts on it!",
+      "raw_text": "\"When babysitting Lucy's kids the other day, I got a new cookie recipe idea. Would love your thoughts on it!",
+      "speaker": "Jessie",
+      "clean_text": "I thought of a new cookie recipe while babysitting Lucy’s kids. What do you think?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Jessie, that sounds exciting! Jinx really enjoyed your last batch. Share a pic of the recipe? I’d love to try it!",
+      "raw_text": "Jessie, that sounds exciting! Jinx really enjoyed your last batch. Share a pic of the recipe? I’d love to try it!",
+      "speaker": "Ella",
+      "clean_text": "Jessie, that sounds awesome! Jinx loved your last batch. Could you share a pic of the recipe? I'd love to give it a try!",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Absolutely! I penned down the recipe inspirations last Tuesday from our little game session.",
+      "raw_text": "Absolutely! I penned down the recipe inspirations last Tuesday from our little game session.",
+      "speaker": "Jessie",
+      "clean_text": "Sure thing! I wrote down the recipe ideas last Tuesday after our game night.",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "How cool! I'll see if Jinx approves again. I've been experimenting with vibrant paint colors this week. Want to see some? ",
+      "raw_text": "How cool! I'll see if Jinx approves again. I've been experimenting with vibrant paint colors this week. Want to see some? ",
+      "speaker": "Ella",
+      "clean_text": "Awesome! Let me check with Jinx. I've been trying out some bold paint colors lately. Wanna take a look?",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "I'm excited to see your bold paint colors, Ella! Also, here's the new cookie recipe idea.",
+      "raw_text": "I'm excited to see your bold paint colors, Ella! Also, here's the new cookie recipe idea.",
+      "speaker": "Jessie",
+      "clean_text": "Can't wait to check out your awesome paint colors, Ella! Plus, I've got a new cookie recipe for you.",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Here's a glimpse of my latest painting project--venturing into cool blue and purple tones! [shares a photo of blues and purples mixed on a canvas palette]. Can't wait to experiment with your new cookie recipe!",
+      "raw_text": "Here's a glimpse of my latest painting project--venturing into cool blue and purple tones! [shares a photo of blues and purples mixed on a canvas palette]. Can't wait to experiment with your new cookie recipe!",
+      "speaker": "Ella",
+      "clean_text": "Check out my latest painting—trying out some blues and purples! Can't wait to try your new cookie recipe!",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Wow, Ella, your painting looks incredible! The shades of blues and purples really add depth to the sky. How did you come up with the idea for this piece? I'm so excited for you to try the cookie recipe—you'll have to let me know what Jinx thinks too!",
+      "raw_text": "Wow, Ella, your painting looks incredible! The shades of blues and purples really add depth to the sky. How did you come up with the idea for this piece? I'm so excited for you to try the cookie recipe—you'll have to let me know what Jinx thinks too!",
+      "speaker": "Jessie",
+      "clean_text": "Wow, Ella, your painting looks awesome! The blues and purples make the sky pop. How'd you come up with it? Can't wait for you to try the cookie recipe—tell me what Jinx thinks!",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "I got inspired from my NYC skyline painting last week and wanted a city sky look. Here's a glimpse! [shares a photo of the NYC skyline painting]. Look forward to Jinx's cookie review!",
+      "raw_text": "I got inspired from my NYC skyline painting last week and wanted a city sky look. Here's a glimpse! [shares a photo of the NYC skyline painting]. Look forward to Jinx's cookie review!",
+      "speaker": "Ella",
+      "clean_text": "I was inspired by my NYC skyline painting last week and wanted a city sky vibe. Check it out! Can't wait for Jinx's cookie review!",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Ella, I love how vibrant the colors are in your painting! Did you use any special techniques to capture the city sky vibe? I'm curious to hear what Jinx thinks of the cookies too![shares a photo of her handwritten cookie recipe]",
+      "raw_text": "Ella, I love how vibrant the colors are in your painting! Did you use any special techniques to capture the city sky vibe? I'm curious to hear what Jinx thinks of the cookies too![shares a photo of her handwritten cookie recipe]",
+      "speaker": "Jessie",
+      "clean_text": "Ella, your painting colors are awesome! Did you try anything special for the city sky look? Can't wait to see what Jinx thinks of the cookies!",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I mixed new shades for the gradient sky, blending purples with grays. What's on your list? Anything special you're baking?",
+      "raw_text": "I mixed new shades for the gradient sky, blending purples with grays. What's on your list? Anything special you're baking?",
+      "speaker": "Ella",
+      "clean_text": "I tried out some new colors for the sky—purple and gray. What are you up to? Baking anything cool?",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Hey Ella, I've been thinking a lot about my dream bakery. I've asked Sarah about tips for it, and she's so supportive. How do you usually find the inspiration for your artworks?",
+      "raw_text": "Hey Ella, I've been thinking a lot about my dream bakery. I've asked Sarah about tips for it, and she's so supportive. How do you usually find the inspiration for your artworks?",
+      "speaker": "Jessie",
+      "clean_text": "Hey Ella, I've been dreaming about my bakery. I chatted with Sarah for some tips, and she's super supportive. How do you usually get inspired for your art?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Exploring NYC's diverse architecture sparks my creativity. Speaking of, I organized a hilarious art prank at school yesterday—pure chaos! 😂",
+      "raw_text": "Exploring NYC's diverse architecture sparks my creativity. Speaking of, I organized a hilarious art prank at school yesterday—pure chaos! 😂",
+      "speaker": "Ella",
+      "clean_text": "NYC's cool buildings get my creativity going. Oh, and I set up a funny art prank at school yesterday—total chaos! 😂",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "That sounds hilarious, Ella! I got inspired by Lucy's kids to sketch a cozy bakery layout. Want to paint a mural once I open it? [shares a sketch of a charming bakery layout with pastel colors and whimsical decorations]",
+      "raw_text": "That sounds hilarious, Ella! I got inspired by Lucy's kids to sketch a cozy bakery layout. Want to paint a mural once I open it? [shares a sketch of a charming bakery layout with pastel colors and whimsical decorations]",
+      "speaker": "Jessie",
+      "clean_text": "That's hilarious, Ella! Lucy's kids got me sketching a cute bakery. Want to paint a mural when it's open?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "That sounds amazing, Jessie! I'd love to help with the mural. What kind of theme are you thinking for your bakery?",
+      "raw_text": "That sounds amazing, Jessie! I'd love to help with the mural. What kind of theme are you thinking for your bakery?",
+      "speaker": "Ella",
+      "clean_text": "Wow, that's awesome, Jessie! I'd be up for helping with the mural. What theme are you thinking for the bakery?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "I'm imagining something bright and colorful, with candy theme inspirations. Next month, I plan to refine the sketch more. 😊",
+      "raw_text": "I'm imagining something bright and colorful, with candy theme inspirations. Next month, I plan to refine the sketch more. 😊",
+      "speaker": "Jessie",
+      "clean_text": "I'm thinking of something bright and colorful, inspired by candy. I'll work on the sketch more next month. 😊",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "I'd love that cozy, vivid vibe! Let me share my art prank story with classmates. [Shares a photo of paint-filled water balloons splattering colorful art]",
+      "raw_text": "I'd love that cozy, vivid vibe! Let me share my art prank story with classmates. [Shares a photo of paint-filled water balloons splattering colorful art]",
+      "speaker": "Ella",
+      "clean_text": "I love that cozy, lively feel! Let me tell you about my art prank with my classmates.",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "That sounds like so much fun, Ella! How did the prank unfold? Did your classmates play along with the MS Paint challenge? 🤔",
+      "raw_text": "That sounds like so much fun, Ella! How did the prank unfold? Did your classmates play along with the MS Paint challenge? 🤔",
+      "speaker": "Jessie",
+      "clean_text": "Sounds awesome, Ella! How'd the prank go down? Did the class join in on the MS Paint challenge? 🤔",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "They did, cleverly turning masterpieces into chaotic fun! Laughter filled the studio, blending art with playful rivalry. 😄",
+      "raw_text": "They did, cleverly turning masterpieces into chaotic fun! Laughter filled the studio, blending art with playful rivalry. 😄",
+      "speaker": "Ella",
+      "clean_text": "They turned the masterpieces into fun chaos, making everyone laugh in the studio. 😄",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "That sounds like such a blast, Ella! That's kind of like babysitting Lucy's kids—never a dull moment! How's Jinx? 🐱",
+      "raw_text": "That sounds like such a blast, Ella! That's kind of like babysitting Lucy's kids—never a dull moment! How's Jinx? 🐱",
+      "speaker": "Jessie",
+      "clean_text": "Sounds awesome, Ella! Like babysitting Lucy's kids—always entertaining! How's Jinx? 🐱",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Jinx has been loving the cookie treats more than ever! Might have to prank him next with a cookie toy. 🍪 [shares a photo of Jinx playfully eyeing cookies in Ella's kitchen]",
+      "raw_text": "Jinx has been loving the cookie treats more than ever! Might have to prank him next with a cookie toy. 🍪 [shares a photo of Jinx playfully eyeing cookies in Ella's kitchen]",
+      "speaker": "Ella",
+      "clean_text": "Jinx is really into those cookies lately! Time to trick him with a cookie toy. 🍪",
+      "dia_id": "D5:10"
+    }
+  ]
+}

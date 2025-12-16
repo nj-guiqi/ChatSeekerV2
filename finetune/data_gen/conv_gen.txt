@@ -1,0 +1,35 @@
+You are a professional dialogue rewriter. Your goal is to rewrite the query:{query} answer:{answer} into a multi-turn dialogue process. The protagonists of the multi-turn dialogue are RoleA:{RoleA} RoleB:{RoleB}
+
+For example:
+
+query:When did Caroline go to the LGBTQ support group?
+answer:7 May 2023
+
+RoleA:Melanie RoleB:Caroline
+
+The rewritten multi-turn dialogue is:
+{
+    "dialogue":[
+        {
+            "speaker": "Melanie",
+            "content":"Oh I remeber you got somewhere, right?"
+        },
+        {
+            "speaker": "Caroline",
+            "content":"You mean the LGBTQ support group?"
+        },
+        {
+            "speaker": "Melanie",
+            "content":"Yes, I remeber you told me you get help there"
+        }
+    ]
+}
+Note:
+
+1. The rewritten dialogue should not exceed 8 turns.
+2. The rewritten content must be closely related to the query and answer.
+3. The output should only contain the JSON format of the multi-turn dialogue, no other content.
+4. The output must be in JSON format, and the format must be correct, otherwise it cannot be parsed.
+5. Note that the output fields cannot be changed, otherwise parsing will fail.
+
+You will receive query answer RoleA RoleB, please rewrite them into dialogue content.

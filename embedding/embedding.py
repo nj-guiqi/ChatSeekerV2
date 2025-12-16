@@ -3,13 +3,14 @@ import torch.nn as nn
 import torch.nn.functional as F
 import json
 from pymilvus import MilvusClient, Collection, CollectionSchema, FieldSchema, DataType, Function, FunctionType
-from pymilvus import model, RRFRanker, AnnSearchRequest
+# from pymilvus import model, RRFRanker, AnnSearchRequest
 from tqdm import tqdm
 from transformers import AutoTokenizer, AutoModel
 import numpy as np
 import os
 
 from .logger import db_logger
+# from logger import db_logger
 
 class MilvusClientWrapper:
     def __init__(self, config):
@@ -172,3 +173,16 @@ class MilvusClientWrapper:
             return results[0]
         except Exception as e:
             print(f"搜索失败: {e}")
+
+    def delete_collection(self, collection_name: str):
+        self.client.drop_collection(collection_name=collection_name)
+        db_logger.info(f"collection: {collection_name} deleted")
+
+if __name__ == "__main__":
+    config = {
+        "milvus_host": "localhost",
+        "milvus_port": "19530"
+    }
+    client = MilvusClientWrapper(config)
+    for i in range(10):
+        client.delete_collection(f"gritlm_win_dynamic_conv_data_{i}")

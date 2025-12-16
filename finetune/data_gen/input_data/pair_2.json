@@ -1,0 +1,218 @@
+{
+  "session_1": [
+    {
+      "text": "Hi Jake! My family and I went to Cape Cod National Seashore last Thursday, and it was beautiful. Do you enjoy visiting the beach?",
+      "raw_text": "Hi Jake! My family and I went to Cape Cod National Seashore last Thursday, and it was beautiful. Do you enjoy visiting the beach?",
+      "speaker": "Laura",
+      "clean_text": "Hey Jake! My family and I hit up Cape Cod last Thursday. It was gorgeous. Do you like the beach?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Me too, Laura! Beaches are my lifeline. Have you ever tried surfing?",
+      "raw_text": "Me too, Laura! Beaches are my lifeline. Have you ever tried surfing?",
+      "speaker": "Jake",
+      "clean_text": "Same here, Laura! Beaches are my thing. Have you ever surfed?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "My husband, David, and I tried surfing last year. It was fun, but harder than it looks! Have you?",
+      "raw_text": "My husband, David, and I tried surfing last year. It was fun, but harder than it looks! Have you?",
+      "speaker": "Laura",
+      "clean_text": "My husband David and I went surfing last year. It was fun but tougher than it looks! Have you tried it?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Absolutely, I've been surfing since I was ten. Did you visit any cool surf spots last year?",
+      "raw_text": "Absolutely, I've been surfing since I was ten. Did you visit any cool surf spots last year?",
+      "speaker": "Jake",
+      "clean_text": "Yeah, I’ve been surfing since I was ten. Check out any cool surf spots last year?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "We loved riding the waves at Olympic National Park. Have a photo from that visit!",
+      "raw_text": "We loved riding the waves at Olympic National Park. Have a photo from that visit!",
+      "speaker": "Laura",
+      "clean_text": "We had a blast surfing at Olympic National Park. Check out this pic!",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "Awesome spot! Last Friday, I was at my local beach; the waves were perfect! [Shares a photo of Jake surfing a wave with the sunset in the background]. Emily’s kids loved it too. Do you have any recommended beaches for next summer?",
+      "raw_text": "Awesome spot! Last Friday, I was at my local beach; the waves were perfect! [Shares a photo of Jake surfing a wave with the sunset in the background]. Emily’s kids loved it too. Do you have any recommended beaches for next summer?",
+      "speaker": "Jake",
+      "clean_text": "Awesome spot! I was at the beach last Friday, and the waves were perfect. Emily's kids had a blast too. Any beach suggestions for next summer?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Consider Outer Banks in North Carolina. My kids and I loved it back in 2019! How’d Emily’s kids enjoy the waves?",
+      "raw_text": "Consider Outer Banks in North Carolina. My kids and I loved it back in 2019! How’d Emily’s kids enjoy the waves?",
+      "speaker": "Laura",
+      "clean_text": "Check out Outer Banks in North Carolina. My kids and I had a blast there in 2019! How did Emily's kids like the waves?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "They loved it! [shares a photo of them playing] Here's a cute shot. How's vacationing with your family?",
+      "raw_text": "They loved it! [shares a photo of them playing] Here's a cute shot. How's vacationing with your family?",
+      "speaker": "Jake",
+      "clean_text": "They loved it! Here's a cute pic. How's the family vacay going?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "They adored it! Our last trip left us sun-kissed and beaming. What's next in your beach adventures?",
+      "raw_text": "They adored it! Our last trip left us sun-kissed and beaming. What's next in your beach adventures?",
+      "speaker": "Laura",
+      "clean_text": "Loved it! Our last trip was so fun; we left with tans and big smiles. What's your next beach plan?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Next, I'm heading to Australia to visit some incredible beaches in January! How about any future trips for you and the family?",
+      "raw_text": "Next, I'm heading to Australia to visit some incredible beaches in January! How about any future trips for you and the family?",
+      "speaker": "Jake",
+      "clean_text": "I'm off to Australia to check out some awesome beaches in January! Got any travel plans for you and the fam?",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Hey Jake! Yesterday, we started planning our next family trip to Olympic National Park. I'm thrilled! Do you have any must-visit beach recommendations for while we're there?",
+      "raw_text": "Hey Jake! Yesterday, we started planning our next family trip to Olympic National Park. I'm thrilled! Do you have any must-visit beach recommendations for while we're there?",
+      "speaker": "Laura",
+      "clean_text": "Hi Jake! We’re planning a trip to Olympic National Park. Got any beach tips for us?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "Hey Laura! I babysat Emily's kids last weekend. It was hectic but fun! Any reco’s for kid-friendly activities at beaches?",
+      "raw_text": "Hey Laura! I babysat Emily's kids last weekend. It was hectic but fun! Any reco’s for kid-friendly activities at beaches?",
+      "speaker": "Jake",
+      "clean_text": "Hey Laura! I watched Emily's kids last weekend. It was crazy but fun! Got any kid-friendly beach activity ideas?",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "Try bringing some mason jars for DIY seashell lanterns. A huge hit when my kids did this last summer!",
+      "raw_text": "Try bringing some mason jars for DIY seashell lanterns. A huge hit when my kids did this last summer!",
+      "speaker": "Laura",
+      "clean_text": "Bring mason jars for seashell lanterns. My kids loved it last summer!",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "I'll definitely try seashell lanterns next time! Last weekend with Emily's kids reminded me it's challenging keeping them entertained. How was Olympic National Park for family trips?",
+      "raw_text": "I'll definitely try seashell lanterns next time! Last weekend with Emily's kids reminded me it's challenging keeping them entertained. How was Olympic National Park for family trips?",
+      "speaker": "Jake",
+      "clean_text": "I'll try seashell lanterns next time! Last weekend with Emily's kids reminded me how hard it is to keep them entertained. How was Olympic National Park for family trips?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "Olympic National Park offers serene views and engaging beach spots. Kids loved exploring tide pools [shares a photo of tide pools with inquisitive children splashing around].",
+      "raw_text": "Olympic National Park offers serene views and engaging beach spots. Kids loved exploring tide pools [shares a photo of tide pools with inquisitive children splashing around].",
+      "speaker": "Laura",
+      "clean_text": "Olympic National Park has awesome views and cool beaches. The kids had a blast checking out the tide pools.",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "That's awesome, Laura! Tide pools sound fun for kids! When I babysat, young Ellie loved playing make-believe. Do your kids enjoy pretend play?",
+      "raw_text": "That's awesome, Laura! Tide pools sound fun for kids! When I babysat, young Ellie loved playing make-believe. Do your kids enjoy pretend play?",
+      "speaker": "Jake",
+      "clean_text": "That's awesome, Laura! Tide pools sound fun for kids! When I used to babysit, little Ellie always loved make-believe. Do your kids like pretend play?",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "When Madeline was eight, she created pretend beach camps. Now, David helps organize her actual outdoor project next month. [Shares family photo at Olympic National Park, capturing a candid laugh during their beach camp set-up.]",
+      "raw_text": "When Madeline was eight, she created pretend beach camps. Now, David helps organize her actual outdoor project next month. [Shares family photo at Olympic National Park, capturing a candid laugh during their beach camp set-up.]",
+      "speaker": "Laura",
+      "clean_text": "Madeline used to make pretend beach camps at eight. Now, David's helping with her real outdoor project next month.",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "That sounds amazing for Madeline, Laura! Maybe she'll become an outdoor enthusiast like David. Emily's kids could learn from her creativity! [Shares a photo of me with Emily's kids while playing board games indoors last Saturday].",
+      "raw_text": "That sounds amazing for Madeline, Laura! Maybe she'll become an outdoor enthusiast like David. Emily's kids could learn from her creativity! [Shares a photo of me with Emily's kids while playing board games indoors last Saturday].",
+      "speaker": "Jake",
+      "clean_text": "That's awesome for Madeline, Laura! Maybe she'll get into the outdoors like David. Emily's kids could totally learn from her creativity!",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Absolutely! Madeline's very excited about her project. David and I are brainstorming ideas to incorporate hiking trails to start. Have your kids ever attempted similar creative projects?",
+      "raw_text": "Absolutely! Madeline's very excited about her project. David and I are brainstorming ideas to incorporate hiking trails to start. Have your kids ever attempted similar creative projects?",
+      "speaker": "Laura",
+      "clean_text": "Sure thing! Madeline's really pumped about her project. David and I are tossing around ideas to add hiking trails first. Have your kids ever tried doing something like this?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "They're still quite young, but I showed them outdoor art activities while babysitting. They loved painting with seashells!",
+      "raw_text": "They're still quite young, but I showed them outdoor art activities while babysitting. They loved painting with seashells!",
+      "speaker": "Jake",
+      "clean_text": "The kids are pretty young, but I introduced them to some outdoor art fun while babysitting. They totally loved using seashells to paint!",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Last week, I performed with the local orchestra. It was exhilarating. Do you enjoy live music performances? [shares a photo of the orchestra stage with violin in foreground]",
+      "raw_text": "Last week, I performed with the local orchestra. It was exhilarating. Do you enjoy live music performances? [shares a photo of the orchestra stage with violin in foreground]",
+      "speaker": "Laura",
+      "clean_text": "Last week, I played with the local orchestra. It was so fun! Do you like live music?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "Live music is the best! I remember inviting Emily and the kids to a beach concert last year—see, [shares a lively beach concert photo]. How did your orchestra gig go?",
+      "raw_text": "Live music is the best! I remember inviting Emily and the kids to a beach concert last year—see, [shares a lively beach concert photo]. How did your orchestra gig go?",
+      "speaker": "Jake",
+      "clean_text": "Live music is awesome! I took Emily and the kids to a beach concert last year. How'd your orchestra thing go?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "The orchestra night was magical. My eldest daughter was there and wants to perform with me someday.",
+      "raw_text": "The orchestra night was magical. My eldest daughter was there and wants to perform with me someday.",
+      "speaker": "Laura",
+      "clean_text": "The orchestra night was awesome. My oldest daughter was there and wants to play with me someday.",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "That's wonderful, Laura! Way to go on inspiring your daughter. Emily's kids love music too. Any advice for beginners?",
+      "raw_text": "That's wonderful, Laura! Way to go on inspiring your daughter. Emily's kids love music too. Any advice for beginners?",
+      "speaker": "Jake",
+      "clean_text": "Wow, Laura, that's awesome! You did a great job inspiring your daughter. Emily's kids are into music too. Got any tips for newbies?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "Last Friday, our advice to beginners was simple—enjoy each note and keep practicing with consistent routines. Have Emily's kids performed live yet?",
+      "raw_text": "Last Friday, our advice to beginners was simple—enjoy each note and keep practicing with consistent routines. Have Emily's kids performed live yet?",
+      "speaker": "Laura",
+      "clean_text": "Last Friday, we just told beginners: have fun with every note and keep practicing regularly. Have Emily's kids played live yet?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "Not yet! They've played at family gatherings. Music practice keeps them happy and learning. How 'bout your daughter?",
+      "raw_text": "Not yet! They've played at family gatherings. Music practice keeps them happy and learning. How 'bout your daughter?",
+      "speaker": "Jake",
+      "clean_text": "Not yet! They've jammed at family hangouts. Music keeps them upbeat and learning. How's your daughter doing?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "My daughter's eager! She's mastering the basics and might perform next month. Any favorite instrument or musician you adore?",
+      "raw_text": "My daughter's eager! She's mastering the basics and might perform next month. Any favorite instrument or musician you adore?",
+      "speaker": "Laura",
+      "clean_text": "My daughter's excited! She's learning the basics and might play next month. Do you have a favorite instrument or musician?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "I love guitars! My college buddy taught me last month, and I've been playing the intro to a Bob Dylan song. How about you? ",
+      "raw_text": "I love guitars! My college buddy taught me last month, and I've been playing the intro to a Bob Dylan song. How about you? ",
+      "speaker": "Jake",
+      "clean_text": "I love guitars! My friend taught me last month, and now I'm playing a Bob Dylan intro. What about you?",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "I have a soft spot for the violin. Vyvyan Lunn is truly inspiring. Excited for my daughter's progress! Do you have a guitar photo?",
+      "raw_text": "I have a soft spot for the violin. Vyvyan Lunn is truly inspiring. Excited for my daughter's progress! Do you have a guitar photo?",
+      "speaker": "Laura",
+      "clean_text": "I really love the violin, and Vyvyan Lunn is super inspiring. Can't wait to see my daughter's progress! Got any guitar pics?",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Absolutely, here's a snapshot of what my learning process has been so far. Been practicing hard!  ",
+      "raw_text": "Absolutely, here's a snapshot of what my learning process has been so far. Been practicing hard!  ",
+      "speaker": "Jake",
+      "clean_text": "Sure thing! Here's a quick peek at what I've been learning. I've been working really hard at it!",
+      "dia_id": "D3:10"
+    }
+  ]
+}

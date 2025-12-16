@@ -1,0 +1,362 @@
+{
+  "session_1": [
+    {
+      "text": "Hi Maya! I'm really excited to share something new. Just last Saturday, I planned a community pollinator patch! How's your week going so far?",
+      "raw_text": "Hi Maya! I'm really excited to share something new. Just last Saturday, I planned a community pollinator patch! How's your week going so far?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Hey Maya! Guess what? I started a pollinator garden last Saturday! How's your week been?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Congratulations on starting a pollinator garden, Ruby! That's amazing. My week's been pretty great! I recorded the first song for my EP this past weekend.",
+      "raw_text": "Congratulations on starting a pollinator garden, Ruby! That's amazing. My week's been pretty great! I recorded the first song for my EP this past weekend.",
+      "speaker": "Maya Bennett",
+      "clean_text": "Congrats on your pollinator garden, Ruby! That's awesome. I've had a good week too—I recorded my first song for my EP last weekend.",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "Wow, recording your first song is such a big milestone! Can't wait to hear it. Want any plant inspiration for the album art? [shares photo of a freshly planted pollinator patch in a sunny urban garden setting]",
+      "raw_text": "Wow, recording your first song is such a big milestone! Can't wait to hear it. Want any plant inspiration for the album art? [shares photo of a freshly planted pollinator patch in a sunny urban garden setting]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Hey, recording your first song is so cool! Excited to check it out. Need some plant ideas for the album cover?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "Ruby, thanks so much for the support—I’d love some plant ideas for the album cover. Maybe something that pairs well with daisies or has a soulful vibe? By the way, that garden looks amazing; I can totally see why you love spending time there!",
+      "raw_text": "Ruby, thanks so much for the support—I’d love some plant ideas for the album cover. Maybe something that pairs well with daisies or has a soulful vibe? By the way, that garden looks amazing; I can totally see why you love spending time there!",
+      "speaker": "Maya Bennett",
+      "clean_text": "Hey Ruby, thanks a ton for the help! Got any plant ideas for the album cover? Something that goes with daisies or has a chill vibe? Your garden looks awesome, no wonder you love hanging out there!",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "Maybe try coupling daisies with lavender for that serene vibe, and Conflower for a dash of boldness. Do you like it?",
+      "raw_text": "Maybe try coupling daisies with lavender for that serene vibe, and Conflower for a dash of boldness. Do you like it?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "How about mixing daisies with lavender for a chill feel and tossing in some coneflower for a pop? Sound good?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "Love the lavender idea, Ruby! Lavenders and daisies might give that relaxed vibe I'm aiming for. Any thoughts on color shades?",
+      "raw_text": "Love the lavender idea, Ruby! Lavenders and daisies might give that relaxed vibe I'm aiming for. Any thoughts on color shades?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Love the lavender idea, Ruby! Lavender and daisies could give that chill vibe I'm going for. What do you think about colors?",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "Lavender with soft pinks and purples can reflect peaceful vibes. Maybe add some lime green around! How about it?",
+      "raw_text": "Lavender with soft pinks and purples can reflect peaceful vibes. Maybe add some lime green around! How about it?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Lavender and soft pinks and purples give off chill vibes. Throw in some lime green too! Sound good?",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "Perfect color palette, Ruby! A mellow backdrop like that would showcase my indie folk soul perfectly. Do blossoms attract loads of bees there?",
+      "raw_text": "Perfect color palette, Ruby! A mellow backdrop like that would showcase my indie folk soul perfectly. Do blossoms attract loads of bees there?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Nice color choice, Ruby! That chill vibe would totally match my indie folk style. Do blossoms bring in a lot of bees there?",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "Absolutely! The lavender and coneflower are perfect for pollinators. Bees seem to adore them. How about your EP release date?",
+      "raw_text": "Absolutely! The lavender and coneflower are perfect for pollinators. Bees seem to adore them. How about your EP release date?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Sure thing! Bees love lavender and coneflowers. When's your EP coming out?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "I'm aiming for a fall release, but time flies! Hopefully we'll be bee-lining it for September. Does your garden get a lot of visitors? 🌸🐝",
+      "raw_text": "I'm aiming for a fall release, but time flies! Hopefully we'll be bee-lining it for September. Does your garden get a lot of visitors? 🌸🐝",
+      "speaker": "Maya Bennett",
+      "clean_text": "I'm hoping to drop it in the fall, but time's flying! Fingers crossed for September. Does your garden get a lot of visits? 🌸🐝",
+      "dia_id": "D1:10"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "I can't believe how time flies, Maya! Just realized I need to prioritize expanding the pollinator patch and get my act together to enroll in that scooter safety course. Nothing beats combining two loves—safety on the road, and plants for our pollinators. Hope your EP preps are going smoothly. What does September hold for your recording sessions?",
+      "raw_text": "I can't believe how time flies, Maya! Just realized I need to prioritize expanding the pollinator patch and get my act together to enroll in that scooter safety course. Nothing beats combining two loves—safety on the road, and plants for our pollinators. Hope your EP preps are going smoothly. What does September hold for your recording sessions?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Wow, time's flying, Maya! I need to focus on growing my pollinator garden and sign up for that scooter safety course. Gotta mix road safety with helping our pollinators. Hope your EP's coming along well. What's September bringing for your studio time?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "I had a team meeting today for the charity music night. I'm thrilled and slightly anxious about organizing it all! [shares a photo of her notebook showing music night plans and doodled daisies]",
+      "raw_text": "I had a team meeting today for the charity music night. I'm thrilled and slightly anxious about organizing it all! [shares a photo of her notebook showing music night plans and doodled daisies]",
+      "speaker": "Maya Bennett",
+      "clean_text": "Had a meeting today for the charity music night. I'm excited but a bit nervous about setting it all up!",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "That sounds amazing, Maya! If you need any help with decorations or setting up the space, let me know. I'm sure it'll be a huge success! Just let me know how I can assist with plants or anything else—by creating calming aromas perhaps? What plants do you like that you can consider this time?[shares a picture of her kitchen table with assorted fragrance plants like blossoming lavender pots and skies of rosemary alternatives]",
+      "raw_text": "That sounds amazing, Maya! If you need any help with decorations or setting up the space, let me know. I'm sure it'll be a huge success! Just let me know how I can assist with plants or anything else—by creating calming aromas perhaps? What plants do you like that you can consider this time?[shares a picture of her kitchen table with assorted fragrance plants like blossoming lavender pots and skies of rosemary alternatives]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Hey Maya, that sounds awesome! If you need any help with decorations or setting up, just say the word. It'll be great! Let me know if you need any help with plants or anything—maybe some nice-smelling ones? What plants are you thinking about using?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Hey Ruby! Your idea for incorporating lavender and rosemary scents at the event is brilliant. They'd create a soothing, welcome vibe![goes back to reviewing the studied material about lavender and rosemary] Time's flying for sure! How's progress on the garden and scooter course?",
+      "raw_text": "Hey Ruby! Your idea for incorporating lavender and rosemary scents at the event is brilliant. They'd create a soothing, welcome vibe![goes back to reviewing the studied material about lavender and rosemary] Time's flying for sure! How's progress on the garden and scooter course?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Hey Ruby! Love the idea of using lavender and rosemary scents – super chill vibes! Time’s flying! How’s the garden and scooter course coming along?",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I've enrolled in the scooter course starting next week's Friday! My pollinator patch is buzzing with new visitors. Hope the event planning's upbeat!",
+      "raw_text": "I've enrolled in the scooter course starting next week's Friday! My pollinator patch is buzzing with new visitors. Hope the event planning's upbeat!",
+      "speaker": "Ruby Lawson",
+      "clean_text": "I signed up for the scooter class next Friday! My garden's got tons of new bees. Fingers crossed the event planning's fun!",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "I’m thrilled the bees are thriving! And practicing the new song last Thursday was so rewarding hearing great feedback, which boosts my confidence for our charity music night. 🐝 [shares a photo of daisies being arranged in a vase with Mason jar]",
+      "raw_text": "I’m thrilled the bees are thriving! And practicing the new song last Thursday was so rewarding hearing great feedback, which boosts my confidence for our charity music night. 🐝 [shares a photo of daisies being arranged in a vase with Mason jar]",
+      "speaker": "Maya Bennett",
+      "clean_text": "It's awesome the bees are doing great! Plus, practicing the new song last Thursday and getting positive feedback was a real confidence boost for our charity music night. 🐝",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "That's amazing, Maya! What song did you practice for the charity night? Also, those daisies look stunning—did you pick them during one of your meadow walks?",
+      "raw_text": "That's amazing, Maya! What song did you practice for the charity night? Also, those daisies look stunning—did you pick them during one of your meadow walks?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Wow, Maya! Which song did you practice for charity night? And those daisies are awesome—did you grab them on one of your meadow walks?",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "Yes, these daisies are the pick of my last meadow stroll! I played \"Whispering Dreams,\" which suits the event vibe. These explorations often inspire such tunes.[shares a close-up of an old music notebook with handwritten lyrics]",
+      "raw_text": "Yes, these daisies are the pick of my last meadow stroll! I played \"Whispering Dreams,\" which suits the event vibe. These explorations often inspire such tunes.[shares a close-up of an old music notebook with handwritten lyrics]",
+      "speaker": "Maya Bennett",
+      "clean_text": "Yep, I grabbed these daisies during my last walk. Played \"Whispering Dreams,\" it fits the mood. These walks often spark new tunes.",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Let's exchange more memories of our walks—I see Evan with me always! Tell me, what inspired 'Whispering Dreams'? It's captivating.",
+      "raw_text": "Let's exchange more memories of our walks—I see Evan with me always! Tell me, what inspired 'Whispering Dreams'? It's captivating.",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Let's swap more walking stories—I always picture Evan there! What gave you the idea for 'Whispering Dreams'? It's awesome.",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "\"Whispering Dreams\" started as I sat watching sunrise. Captured the peace and energy of dawning possibilities. Inspired by quiet consistency in Evan’s support, like morning light embracing the day.",
+      "raw_text": "\"Whispering Dreams\" started as I sat watching sunrise. Captured the peace and energy of dawning possibilities. Inspired by quiet consistency in Evan’s support, like morning light embracing the day.",
+      "speaker": "Maya Bennett",
+      "clean_text": "I watched the sunrise and \"Whispering Dreams\" began. It felt peaceful and full of new chances. Evan's steady support was like the morning light starting the day.",
+      "dia_id": "D2:10"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "Hey Ruby, just posted the setlist for my charity music night. It made me super excited and a bit nervous. Phew! What's new with your garden?",
+      "raw_text": "Hey Ruby, just posted the setlist for my charity music night. It made me super excited and a bit nervous. Phew! What's new with your garden?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Hey Ruby, just shared the setlist for my charity gig. I'm excited and a little nervous. How's your garden?",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "I've been busy in the garden—it's alive with bees! Started my scooter safety course yesterday, needed extra practice wheels. It's been such a transition. [shares a photo of Ruby on her scooter, a marigold poster perched on her back, with pots of lavender, smiling bravely under her big red helmet]",
+      "raw_text": "I've been busy in the garden—it's alive with bees! Started my scooter safety course yesterday, needed extra practice wheels. It's been such a transition. [shares a photo of Ruby on her scooter, a marigold poster perched on her back, with pots of lavender, smiling bravely under her big red helmet]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "I've been gardening a lot—bees are everywhere! Started a scooter safety class yesterday and needed training wheels. It's been quite a change.",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Sounds like you're making great progress, Ruby! How's the scooter safety class going with the new setup? And tell me more about this pollinator patch you've been working on—I'd love to hear about your plans!",
+      "raw_text": "Sounds like you're making great progress, Ruby! How's the scooter safety class going with the new setup? And tell me more about this pollinator patch you've been working on—I'd love to hear about your plans!",
+      "speaker": "Maya Bennett",
+      "clean_text": "Wow, Ruby, you're doing awesome! How's the scooter class going with the new setup? And what's up with the pollinator patch? Can't wait to hear what you're planning!",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "It's invigorating, Maya! The training is cool and builds confidence. As for the patch, looking to add colorful dahlia plots.",
+      "raw_text": "It's invigorating, Maya! The training is cool and builds confidence. As for the patch, looking to add colorful dahlia plots.",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Maya, it's awesome! The training is fun and you feel more confident. I'm thinking about adding bright dahlia patches.",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "How amazing, Ruby! Your garden must be quite a lively place now. Do you have plans for the dahlias in stunning colors?",
+      "raw_text": "How amazing, Ruby! Your garden must be quite a lively place now. Do you have plans for the dahlias in stunning colors?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Wow, Ruby! Your garden must be buzzing right now. Got any plans for those colorful dahlias?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "I'm planning bright rows of dahlias for the pollinator patch, but also growing them at home to improve propagation skills.",
+      "raw_text": "I'm planning bright rows of dahlias for the pollinator patch, but also growing them at home to improve propagation skills.",
+      "speaker": "Ruby Lawson",
+      "clean_text": "I'm planting dahlias for the pollinators and also growing some at home to get better at propagating them.",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "Dahlias are vibrant! They'd be perfect for display at the charity gig. Maybe we can incorporate garden vibes into the decor with Ethan's help.",
+      "raw_text": "Dahlias are vibrant! They'd be perfect for display at the charity gig. Maybe we can incorporate garden vibes into the decor with Ethan's help.",
+      "speaker": "Maya Bennett",
+      "clean_text": "Dahlias are bright and awesome! Perfect for the charity event. Let's ask Ethan to bring some garden vibes to the decor.",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "That sounds brilliant, Maya! Ethan can style the setup with colors that echo sunrise; really chase his vibes while making it bloom.",
+      "raw_text": "That sounds brilliant, Maya! Ethan can style the setup with colors that echo sunrise; really chase his vibes while making it bloom.",
+      "speaker": "Ruby Lawson",
+      "clean_text": "That's awesome, Maya! Ethan can set it up with sunrise colors and really capture his vibe.",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "Ethan always brings a special touch! By the way, last week we stumbled upon a vintage record shop. Amazing treasure trove!",
+      "raw_text": "Ethan always brings a special touch! By the way, last week we stumbled upon a vintage record shop. Amazing treasure trove!",
+      "speaker": "Maya Bennett",
+      "clean_text": "Ethan's got a knack for cool stuff! Oh, and last week we found this awesome vintage record shop with loads of hidden gems!",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "Record shops are fascinating! They remind me of the history and craftsmanship in gardening. Which record did you find memorable there?",
+      "raw_text": "Record shops are fascinating! They remind me of the history and craftsmanship in gardening. Which record did you find memorable there?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Record shops are awesome! They make me think of the hard work and stories in gardening. Which record stood out to you?",
+      "dia_id": "D3:10"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "I just started looking for a craftsman fixer-upper. Planning the renovations already feels akin to gardening—creating beauty from groundwork. How's your garden progressing amidst unsafe scooter play?",
+      "raw_text": "I just started looking for a craftsman fixer-upper. Planning the renovations already feels akin to gardening—creating beauty from groundwork. How's your garden progressing amidst unsafe scooter play?",
+      "speaker": "Maya Bennett",
+      "clean_text": "I'm just starting to look for a fixer-upper. Planning the renovations is like gardening—creating something nice from scratch. How's your garden doing with all the scooter riding around?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "My garden thrives, and the community pollinator patch plan I shared with everyone is unfolding beautifully! What's your renovation vision like?",
+      "raw_text": "My garden thrives, and the community pollinator patch plan I shared with everyone is unfolding beautifully! What's your renovation vision like?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "My garden's doing great, and the community pollinator patch idea I shared is going really well! What are your renovation plans like?",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "I've got a vision for an open oasis—a bit like a garden indoors with plenty of light! Have you tried growing any indoor plants with your gardening skills? Looking for more cozy renovation ideas!",
+      "raw_text": "I've got a vision for an open oasis—a bit like a garden indoors with plenty of light! Have you tried growing any indoor plants with your gardening skills? Looking for more cozy renovation ideas!",
+      "speaker": "Maya Bennett",
+      "clean_text": "I want to make a bright, indoor garden vibe. Have you ever grown indoor plants? I could use some cozy makeover tips!",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Indoor gardens can be bright and fulfilling! Consider low-light favorites like snake plants. Here's my cozy living room corner. ",
+      "raw_text": "Indoor gardens can be bright and fulfilling! Consider low-light favorites like snake plants. Here's my cozy living room corner. ",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Indoor gardens are awesome! Try snake plants for low-light spots. Check out my comfy living room corner.",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Does your cozy corner include dahlias yet? Thinking to add soothing softness in living space. ",
+      "raw_text": "Does your cozy corner include dahlias yet? Thinking to add soothing softness in living space. ",
+      "speaker": "Maya Bennett",
+      "clean_text": "Got dahlias in your cozy spot yet? They're great for adding a chill vibe to your space.",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Yes, I've got dahlias and they brighten up corners beautifully! Here's a glimpse of my setup last Friday at sunset. [shares photo of a cozy living room corner featuring potted dahlias]",
+      "raw_text": "Yes, I've got dahlias and they brighten up corners beautifully! Here's a glimpse of my setup last Friday at sunset. [shares photo of a cozy living room corner featuring potted dahlias]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Sure, I've got dahlias, and they brighten up spots nicely! Check out my setup from last Friday at sunset.",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "Your dahlias are gorgeous, Ruby! I can practically feel the cozy sunset vibe. Speaking of spots that need brightening, do you think adding some marigolds would be a good complement for a sunny windowsill? I'm excited to add some bright blooms indoors during renovations!",
+      "raw_text": "Your dahlias are gorgeous, Ruby! I can practically feel the cozy sunset vibe. Speaking of spots that need brightening, do you think adding some marigolds would be a good complement for a sunny windowsill? I'm excited to add some bright blooms indoors during renovations!",
+      "speaker": "Maya Bennett",
+      "clean_text": "Wow, your dahlias are stunning, Ruby! They totally give off that warm sunset vibe. Do you think marigolds would look good on a sunny windowsill? I can't wait to brighten up the indoors while we're renovating!",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Absolutely, marigolds would thrive on a sunny windowsill! Their vibrant colors would make your indoor garden pop. Have you thought of including some lavender too? It adds a soothing fragrance to your home that complements dahlias beautifully.🍃",
+      "raw_text": "Absolutely, marigolds would thrive on a sunny windowsill! Their vibrant colors would make your indoor garden pop. Have you thought of including some lavender too? It adds a soothing fragrance to your home that complements dahlias beautifully.🍃",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Sure, marigolds would do great on a sunny windowsill! Their bright colors really add to your indoor garden. Maybe throw in some lavender for a nice smell that goes well with dahlias. 🌿",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "I love the sound of lavender with marigolds, especially on a quiet morning light. Let me show you my inspiration! 🌼",
+      "raw_text": "I love the sound of lavender with marigolds, especially on a quiet morning light. Let me show you my inspiration! 🌼",
+      "speaker": "Maya Bennett",
+      "clean_text": "I dig how lavender and marigolds sound together, especially on a chill morning. Check out my inspo! 🌼",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "Lavender and marigolds create the perfect morning serenity! I'm thinking of similar vibes for my pollinator patch plan with the gang.🌸 [shares photo of an illustrated pollinator patch layout featuring lavender, marigolds, and dahlias]",
+      "raw_text": "Lavender and marigolds create the perfect morning serenity! I'm thinking of similar vibes for my pollinator patch plan with the gang.🌸 [shares photo of an illustrated pollinator patch layout featuring lavender, marigolds, and dahlias]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Lavender and marigolds totally chill out mornings! Might add them to the pollinator patch with the crew. 🌸",
+      "dia_id": "D4:10"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Hey Ruby, I managed to secure some gorgeous raw oak beams for my renovation project! How's your pollinator patch thriving?",
+      "raw_text": "Hey Ruby, I managed to secure some gorgeous raw oak beams for my renovation project! How's your pollinator patch thriving?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Hey Ruby, I got some cool oak beams for my reno! How's your pollinator patch doing?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "In the garden, the pollinator patch is starting to thrive with added marigolds and lavender. Excitingly, during a group ride with Evan and our friends yesterday, I got to hone my scooter skills, which has always been a fun escape for me. I'm eager to see how everything turns out once it's all blooming. [Sharing a photo I snapped during my latest scooter ride. You can see the green patch on the helmet in the sunny street.]",
+      "raw_text": "In the garden, the pollinator patch is starting to thrive with added marigolds and lavender. Excitingly, during a group ride with Evan and our friends yesterday, I got to hone my scooter skills, which has always been a fun escape for me. I'm eager to see how everything turns out once it's all blooming. [Sharing a photo I snapped during my latest scooter ride. You can see the green patch on the helmet in the sunny street.]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "The garden's pollinator patch is doing great with the new marigolds and lavender. Had a blast on a group ride with Evan and friends, practicing my scooter skills. Can't wait to see how it all looks in full bloom!",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "To celebrate the milestone, I've oddly enough dubbed my best buddy guitar Ethanossi. [shares a photo with a closeup of her guitar on her couch, beams and renovation plans in celebration with her chat with Ruby] Music's on while we adopt change and work layers.",
+      "raw_text": "To celebrate the milestone, I've oddly enough dubbed my best buddy guitar Ethanossi. [shares a photo with a closeup of her guitar on her couch, beams and renovation plans in celebration with her chat with Ruby] Music's on while we adopt change and work layers.",
+      "speaker": "Maya Bennett",
+      "clean_text": "I named my guitar Ethanossi to mark the occasion. Chill music's playing as we mix things up.",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "Ethanossi is such a cool name for your guitar! What song are you planning to play first on it? 🎸 As for my scooter ride, any tips on mixing music with nature sounds?",
+      "raw_text": "Ethanossi is such a cool name for your guitar! What song are you planning to play first on it? 🎸 As for my scooter ride, any tips on mixing music with nature sounds?",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Ethanossi is an awesome name for your guitar! What song will you play first on it? 🎸 Got any tips for mixing tunes with nature sounds on my scooter ride?",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "My first song will be \"Ain't No Mountain High Enough!\" I'd mix some soul tracks with light bird sounds for a serene ride. Next time you're nearby, let's have a jam session on Ethanossi![shares a photo of her walking in meiadow full of wildflowers]",
+      "raw_text": "My first song will be \"Ain't No Mountain High Enough!\" I'd mix some soul tracks with light bird sounds for a serene ride. Next time you're nearby, let's have a jam session on Ethanossi![shares a photo of her walking in meiadow full of wildflowers]",
+      "speaker": "Maya Bennett",
+      "clean_text": "My first song's \"Ain't No Mountain High Enough!\" I'll add some soul and bird sounds for a chill vibe. If you're around, let's jam on Ethanossi!",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "Sounds like a beautiful mix, Maya! Let's hope those bird sounds don’t compete with the scooter buzz when I swing by. Are those daisies I spy in your photo? 🌼 Looking forward to hearing you play!",
+      "raw_text": "Sounds like a beautiful mix, Maya! Let's hope those bird sounds don’t compete with the scooter buzz when I swing by. Are those daisies I spy in your photo? 🌼 Looking forward to hearing you play!",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Great combo, Maya! Hope the birds aren't too loud when I come by with my scooter. Are those daisies in your pic? 🌼 Can't wait to hear you play!",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Absolutely! Can't wait to swing some soul with body positivity and crisp daisies by my windowsill. How's your scooter rides feeling lately?",
+      "raw_text": "Absolutely! Can't wait to swing some soul with body positivity and crisp daisies by my windowsill. How's your scooter rides feeling lately?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Sure! Can't wait to vibe with some good tunes and fresh flowers by my window. How's your scooter rides been?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Scooter rides have been exciting lately! Demonstrating skills felt amazing during the ride with Evan and friends. 🌸 An advanced class boosted my confidence!",
+      "raw_text": "Scooter rides have been exciting lately! Demonstrating skills felt amazing during the ride with Evan and friends. 🌸 An advanced class boosted my confidence!",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Scooter rides have been fun lately! Showing off moves with Evan and the gang was awesome. 🌸 That advanced class really gave me a confidence boost!",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "Scooter skills are exciting! 🌟 Your confidence inspires me to take on new songs. Any song requests you'd like for our next jam?",
+      "raw_text": "Scooter skills are exciting! 🌟 Your confidence inspires me to take on new songs. Any song requests you'd like for our next jam?",
+      "speaker": "Maya Bennett",
+      "clean_text": "Your scooter skills rock! 🚀 Seeing you jam has me pumped to try new tunes. Got any song requests for our next session?",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "Hey Maya, how about a cover of \"Imagine\" by John Lennon? 🎶 It's soothing, just like the garden vibes now with dahlia blooms. [shares a photo of blooming dahlias surround by green foliage]",
+      "raw_text": "Hey Maya, how about a cover of \"Imagine\" by John Lennon? 🎶 It's soothing, just like the garden vibes now with dahlia blooms. [shares a photo of blooming dahlias surround by green foliage]",
+      "speaker": "Ruby Lawson",
+      "clean_text": "Hey Maya, wanna do a cover of \"Imagine\" by John Lennon? 🎶 It's chill, kinda like the garden with the dahlias.",
+      "dia_id": "D5:10"
+    }
+  ]
+}

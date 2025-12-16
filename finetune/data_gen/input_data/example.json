@@ -1,0 +1,19 @@
+{
+    "session_1": [
+    {
+      "text": "Hey Alisa! Just wrapped my first painting workshop\u2014twelve strangers painted snow-laden pines together tonight. Ever tried oils?",
+      "raw_text": "Hey Alisa! Just wrapped my first painting workshop\u2014twelve strangers painted snow-laden pines together tonight. Ever tried oils?",
+      "speaker": "Angela",
+      "clean_text": "Hey Alisa! Just ran my first paint night\u201412 randos painted snowy pines. Ever mess with oils?",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Still digital-only\u2014just posted this iPad piece last night, got 400 likes!  ",
+      "raw_text": "Still digital-only\u2014just posted this iPad piece last night, got 400 likes!  ",
+      "speaker": "Alisa",
+      "clean_text": "Still online-only\u2014dropped my iPad doodle last night and hit 400 likes.",
+      "dia_id": "D1:2"
+    }
+  ],
+  "session_2":[]
+}

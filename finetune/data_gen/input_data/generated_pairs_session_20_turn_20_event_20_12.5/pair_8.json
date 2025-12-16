@@ -1,0 +1,2274 @@
+{
+  "session_1": [
+    {
+      "text": "Hi Jamie! ",
+      "raw_text": "Hi Jamie! ",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie!",
+      "dia_id": "D1:1"
+    },
+    {
+      "text": "Hey Sarah! Just started an online marketing course last Wednesday. Do you enjoy any online study or courses?",
+      "raw_text": "Hey Sarah! Just started an online marketing course last Wednesday. Do you enjoy any online study or courses?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! I just began an online marketing course last Wednesday. Do you like taking any online courses?",
+      "dia_id": "D1:2"
+    },
+    {
+      "text": "That's awesome, Jamie! I took an online yoga class last September. Loved it! What's your course about?",
+      "raw_text": "That's awesome, Jamie! I took an online yoga class last September. Loved it! What's your course about?",
+      "speaker": "Sarah",
+      "clean_text": "That's cool, Jamie! I did an online yoga class last September. It was great! What's your course like?",
+      "dia_id": "D1:3"
+    },
+    {
+      "text": "The course is pretty advanced, focusing on the latest online marketing strategies. [shares a screenshot of the course modules] How did your yoga class help you in your routine?",
+      "raw_text": "The course is pretty advanced, focusing on the latest online marketing strategies. [shares a screenshot of the course modules] How did your yoga class help you in your routine?",
+      "speaker": "Jamie",
+      "clean_text": "The course gets into the newest online marketing tricks. How'd your yoga class fit into your daily routine?",
+      "dia_id": "D1:4"
+    },
+    {
+      "text": "It sounds like an exciting course, Jamie! My yoga class fits right into my schedule between work commitments and ensures I have that time for myself. How are Willow and Jasper doing?",
+      "raw_text": "It sounds like an exciting course, Jamie! My yoga class fits right into my schedule between work commitments and ensures I have that time for myself. How are Willow and Jasper doing?",
+      "speaker": "Sarah",
+      "clean_text": "The course sounds cool, Jamie! My yoga class slides nicely into my work schedule, giving me some \"me\" time. How are Willow and Jasper?",
+      "dia_id": "D1:5"
+    },
+    {
+      "text": "They're great! Attached is Jasper caught watching his favorite bird documentary.",
+      "raw_text": "They're great! Attached is Jasper caught watching his favorite bird documentary.",
+      "speaker": "Jamie",
+      "clean_text": "They're awesome! Here's a pic of Jasper watching his favorite bird show.",
+      "dia_id": "D1:6"
+    },
+    {
+      "text": "[shares a photo of a smiling girl in a yoga pose at home with plants in the background]",
+      "raw_text": "[shares a photo of a smiling girl in a yoga pose at home with plants in the background]",
+      "speaker": "Sarah",
+      "clean_text": "Yoga and my plants at home help me chill out and feel close to nature. 🧘‍♀️🌿",
+      "dia_id": "D1:7"
+    },
+    {
+      "text": "That's wonderful, Sarah! How long have you been practicing yoga, and do you have a favorite type or pose that you enjoy the most? I recently joined a forum on sustainable living. It's great to share with like-minded folks.",
+      "raw_text": "That's wonderful, Sarah! How long have you been practicing yoga, and do you have a favorite type or pose that you enjoy the most? I recently joined a forum on sustainable living. It's great to share with like-minded folks.",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! How long have you been doing yoga, and do you have a fave type or pose? I just joined a sustainable living forum. It's cool connecting with folks who think the same way.",
+      "dia_id": "D1:8"
+    },
+    {
+      "text": "I've practiced yoga for three years. Tree Pose makes me feel so grounded! 🍃 What's your favorite sustainable living tip?[shares a photo of herself in Tree Pose]",
+      "raw_text": "I've practiced yoga for three years. Tree Pose makes me feel so grounded! 🍃 What's your favorite sustainable living tip?[shares a photo of herself in Tree Pose]",
+      "speaker": "Sarah",
+      "clean_text": "I've been doing yoga for three years. I love how Tree Pose makes me feel grounded! 🍃 What's your favorite eco-friendly tip?",
+      "dia_id": "D1:9"
+    },
+    {
+      "text": "Hi Sarah! That sounds amazing, and it's great you've been doing yoga for so long. As for my eco-friendly tip, I love using reusable shopping bags! 🌍 Have you tried any new yoga poses lately?",
+      "raw_text": "Hi Sarah! That sounds amazing, and it's great you've been doing yoga for so long. As for my eco-friendly tip, I love using reusable shopping bags! 🌍 Have you tried any new yoga poses lately?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! That's awesome you've been into yoga for ages. My green tip: reusable shopping bags are my fave. 🌍 Tried any new yoga moves lately?",
+      "dia_id": "D1:10"
+    },
+    {
+      "text": "Since last month, I've been trying the Headstand pose. It's challenging but so rewarding! Have you tried yoga? 🧘‍♀️[shares a photo of a woman in a headstand pose on a yoga mat]",
+      "raw_text": "Since last month, I've been trying the Headstand pose. It's challenging but so rewarding! Have you tried yoga? 🧘‍♀️[shares a photo of a woman in a headstand pose on a yoga mat]",
+      "speaker": "Sarah",
+      "clean_text": "Been working on the Headstand since last month. It's tough but totally worth it! Do you do yoga? 🧘‍♀️",
+      "dia_id": "D1:11"
+    },
+    {
+      "text": "Wow, the Headstand sounds challenging! I don't do yoga, but I admire your dedication to it. How do you find balancing yoga with your work schedule? My cats keep my workspace lively; speaking of which, any new additions to your plant family?",
+      "raw_text": "Wow, the Headstand sounds challenging! I don't do yoga, but I admire your dedication to it. How do you find balancing yoga with your work schedule? My cats keep my workspace lively; speaking of which, any new additions to your plant family?",
+      "speaker": "Jamie",
+      "clean_text": "Wow, the Headstand sounds tough! I don't do yoga, but I think it's cool you're into it. How do you juggle yoga with work? My cats keep things fun at home. Got any new plants lately?",
+      "dia_id": "D1:12"
+    },
+    {
+      "text": "Thanks for asking! Balancing work and yoga is easier since I plan ahead. 🌿 I got a fiddle leaf fig from a friend last Saturday. Do your cats like plants? [shares a photo of a lush fiddle leaf fig plant in a modern living room]",
+      "raw_text": "Thanks for asking! Balancing work and yoga is easier since I plan ahead. 🌿 I got a fiddle leaf fig from a friend last Saturday. Do your cats like plants? [shares a photo of a lush fiddle leaf fig plant in a modern living room]",
+      "speaker": "Sarah",
+      "clean_text": "Thanks for asking! Work and yoga are manageable since I plan ahead. 🌿 I just got a fiddle leaf fig from a friend last Saturday. Do your cats enjoy plants?",
+      "dia_id": "D1:13"
+    },
+    {
+      "text": "That sounds lovely, Sarah! Your new fiddle leaf fig looks great. 😊 Willow and Jasper are pretty curious about plants, so I have to be careful about what I bring into the house. Do you have to keep yours out of reach, or do they coexist peacefully with your plants?",
+      "raw_text": "That sounds lovely, Sarah! Your new fiddle leaf fig looks great. 😊 Willow and Jasper are pretty curious about plants, so I have to be careful about what I bring into the house. Do you have to keep yours out of reach, or do they coexist peacefully with your plants?",
+      "speaker": "Jamie",
+      "clean_text": "Looks awesome, Sarah! 😊 My pets get pretty nosy with plants, so I have to watch what I bring in. Do yours leave your plants alone?",
+      "dia_id": "D1:14"
+    },
+    {
+      "text": "Thankfully, Jamie, my plants are safe from disturbance. Have you ever tried planting herbs yourself? 🌱",
+      "raw_text": "Thankfully, Jamie, my plants are safe from disturbance. Have you ever tried planting herbs yourself? 🌱",
+      "speaker": "Sarah",
+      "clean_text": "Luckily, Jamie, my plants aren't getting messed with. Tried growing herbs yourself? 🌿",
+      "dia_id": "D1:15"
+    },
+    {
+      "text": "I've tried growing basil and mint in the past, which was super rewarding! [shares a photo of her porch with small pots of basil and mint] Got any tips for thriving herbs?",
+      "raw_text": "I've tried growing basil and mint in the past, which was super rewarding! [shares a photo of her porch with small pots of basil and mint] Got any tips for thriving herbs?",
+      "speaker": "Jamie",
+      "clean_text": "I've grown basil and mint before, and it was awesome! Got any tips for keeping herbs happy?",
+      "dia_id": "D1:16"
+    },
+    {
+      "text": "That's fantastic, Jamie! Your herbs look healthy. Do you use them in your cooking, or do you have other ways you enjoy them? Also, have you thought about adding any other herbs to your collection? 🌱",
+      "raw_text": "That's fantastic, Jamie! Your herbs look healthy. Do you use them in your cooking, or do you have other ways you enjoy them? Also, have you thought about adding any other herbs to your collection? 🌱",
+      "speaker": "Sarah",
+      "clean_text": "Wow, Jamie! Your herbs look great. Do you cook with them, or do something else fun? Thinking of getting more herbs? 🌱",
+      "dia_id": "D1:17"
+    },
+    {
+      "text": "A bit of both—I cook and also make herb-infused tea sometimes. 🌿 What's next on your plant wishlist? [shares a photo of herbal tea with a sprig of mint placed beside the cup]",
+      "raw_text": "A bit of both—I cook and also make herb-infused tea sometimes. 🌿 What's next on your plant wishlist? [shares a photo of herbal tea with a sprig of mint placed beside the cup]",
+      "speaker": "Jamie",
+      "clean_text": "I cook and make herb tea sometimes. 🌿 What's next on your plant wishlist?",
+      "dia_id": "D1:18"
+    },
+    {
+      "text": "That tea looks so refreshing, Jamie! 🍃 I’ve been thinking about adding lemon balm to my plant collection. Do you have any tips for growing it at home?",
+      "raw_text": "That tea looks so refreshing, Jamie! 🍃 I’ve been thinking about adding lemon balm to my plant collection. Do you have any tips for growing it at home?",
+      "speaker": "Sarah",
+      "clean_text": "That tea looks nice, Jamie! 🍃 I'm thinking of growing lemon balm. Got any tips?",
+      "dia_id": "D1:19"
+    },
+    {
+      "text": "Sarah, for lemon balm, give it room to sprawl and don't let it dry out. Do your cats like catnip?",
+      "raw_text": "Sarah, for lemon balm, give it room to sprawl and don't let it dry out. Do your cats like catnip?",
+      "speaker": "Jamie",
+      "clean_text": "Sarah, let lemon balm spread out and keep it watered. Do your cats enjoy catnip?",
+      "dia_id": "D1:20"
+    }
+  ],
+  "session_2": [
+    {
+      "text": "Sarah, last week I began batch cooking to ease my busy schedule—it's such a time-saver! Have you tried it? [shares a photo of containers filled with colorful meals such as pastas, stews, and salads lined up on Jamie's kitchen countertop with stoic white cabinets in the background]",
+      "raw_text": "Sarah, last week I began batch cooking to ease my busy schedule—it's such a time-saver! Have you tried it? [shares a photo of containers filled with colorful meals such as pastas, stews, and salads lined up on Jamie's kitchen countertop with stoic white cabinets in the background]",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah, I started batch cooking last week. It's a huge time-saver! Have you tried it?",
+      "dia_id": "D2:1"
+    },
+    {
+      "text": "That looks so organized, Jamie! I've not tried batch cooking yet. Maybe I'll give it a shot. ",
+      "raw_text": "That looks so organized, Jamie! I've not tried batch cooking yet. Maybe I'll give it a shot. ",
+      "speaker": "Sarah",
+      "clean_text": "Wow, Jamie, everything looks so tidy! I've never tried batch cooking before. Maybe I'll give it a go sometime.",
+      "dia_id": "D2:2"
+    },
+    {
+      "text": "It's a game-changer. I can share some easy recipes sometime if you're interested! What's new with your yoga practice?",
+      "raw_text": "It's a game-changer. I can share some easy recipes sometime if you're interested! What's new with your yoga practice?",
+      "speaker": "Jamie",
+      "clean_text": "This changes everything! If you want, I can share some simple recipes later. How's your yoga going?",
+      "dia_id": "D2:3"
+    },
+    {
+      "text": "Yoga is great! Last Saturday, I connected with new swim friends who share my passion. We talked a lot about wellness.",
+      "raw_text": "Yoga is great! Last Saturday, I connected with new swim friends who share my passion. We talked a lot about wellness.",
+      "speaker": "Sarah",
+      "clean_text": "Yoga's awesome! Had a chill time last Saturday with new swim buddies chatting about health stuff.",
+      "dia_id": "D2:4"
+    },
+    {
+      "text": "I'm glad to hear your yoga is going well, and those health conversations sound fascinating! Cooking has been a way for me to relax too - did you know batch cooking can be quite satisfying and introspective! Here’s a close-up of jasmine basil petals I use sometimes. [shares a photo of frankincense incense next to a cozy setup with sunlight streaming through a window]",
+      "raw_text": "I'm glad to hear your yoga is going well, and those health conversations sound fascinating! Cooking has been a way for me to relax too - did you know batch cooking can be quite satisfying and introspective! Here’s a close-up of jasmine basil petals I use sometimes. [shares a photo of frankincense incense next to a cozy setup with sunlight streaming through a window]",
+      "speaker": "Jamie",
+      "clean_text": "Glad to hear yoga's going great, and those health chats sound cool! I find cooking relaxing too - batch cooking is pretty satisfying! Here's a close-up of jasmine basil petals I use sometimes.",
+      "dia_id": "D2:5"
+    },
+    {
+      "text": "Those jasmine basil petals are intriguing! Do you have any favorite recipes where you use them? I'll have to try yoga chatting soon.",
+      "raw_text": "Those jasmine basil petals are intriguing! Do you have any favorite recipes where you use them? I'll have to try yoga chatting soon.",
+      "speaker": "Sarah",
+      "clean_text": "Those jasmine basil petals are interesting! Got any favorite recipes with them? I'll have to try yoga chatting sometime.",
+      "dia_id": "D2:6"
+    },
+    {
+      "text": "I like using jasmine basil for a soothing tomato sauce; perfect over pasta. Maybe my mother could; she's dread hard sauces![shares a photo of a delicious pasta dish with basil sprinkled on top]",
+      "raw_text": "I like using jasmine basil for a soothing tomato sauce; perfect over pasta. Maybe my mother could; she's dread hard sauces![shares a photo of a delicious pasta dish with basil sprinkled on top]",
+      "speaker": "Jamie",
+      "clean_text": "I love making tomato sauce with jasmine basil—it's great on pasta! My mom might try it, though she's not a fan of thick sauces.",
+      "dia_id": "D2:7"
+    },
+    {
+      "text": "That sounds delicious, Jamie! Have you ever tried adding roasted garlic to your tomato sauce? It might give it an extra depth of flavor. Also, what kind of pasta do you like to pair it with?",
+      "raw_text": "That sounds delicious, Jamie! Have you ever tried adding roasted garlic to your tomato sauce? It might give it an extra depth of flavor. Also, what kind of pasta do you like to pair it with?",
+      "speaker": "Sarah",
+      "clean_text": "Yum, Jamie! Ever toss roasted garlic in your tomato sauce? It could add some nice flavor. Also, what's your go-to pasta for it?",
+      "dia_id": "D2:8"
+    },
+    {
+      "text": "Actually, I enjoy using penne as it holds the sauce well with those ridges. Roasted garlic—brilliant! I'll definitely try it. Last Thursday, I ran out of garlic at the worst time, hence skipped making my favorite dish! How do you handle those sudden kitchen emergencies?",
+      "raw_text": "Actually, I enjoy using penne as it holds the sauce well with those ridges. Roasted garlic—brilliant! I'll definitely try it. Last Thursday, I ran out of garlic at the worst time, hence skipped making my favorite dish! How do you handle those sudden kitchen emergencies?",
+      "speaker": "Jamie",
+      "clean_text": "I love using penne because it grabs the sauce with its ridges. Roasted garlic? Awesome! Gotta try that. Last Thursday, I ran out of garlic right when I needed it for my favorite dish. How do you deal with those last-minute kitchen surprises?",
+      "dia_id": "D2:9"
+    },
+    {
+      "text": "When I'm out of something, improvisation is key! Last Sunday, I experimented with yam pasta. Have you tried replacing basil with lemon balm leaves?",
+      "raw_text": "When I'm out of something, improvisation is key! Last Sunday, I experimented with yam pasta. Have you tried replacing basil with lemon balm leaves?",
+      "speaker": "Sarah",
+      "clean_text": "Out of stuff? Just wing it! Last Sunday, I whipped up some yam pasta. Ever swapped basil for lemon balm leaves?",
+      "dia_id": "D2:10"
+    },
+    {
+      "text": "Swapping lemon balm into pasta sounds refreshing! Haven't tried it yet. Do Willow and Jasper ever join you in the kitchen?",
+      "raw_text": "Swapping lemon balm into pasta sounds refreshing! Haven't tried it yet. Do Willow and Jasper ever join you in the kitchen?",
+      "speaker": "Jamie",
+      "clean_text": "Using lemon balm in pasta sounds cool! Haven't given it a shot yet. Do Willow and Jasper ever help out in the kitchen?",
+      "dia_id": "D2:11"
+    },
+    {
+      "text": "That would be hilarious watching them \"help\"! I once dropped a bowl last Friday, Jasper was intrigued but Willow stayed cozy nearby. Ever grow anything from leftover kitchen bits? [shares a photo of the coaxial of your floor with Willow turning her attention up at something.]",
+      "raw_text": "That would be hilarious watching them \"help\"! I once dropped a bowl last Friday, Jasper was intrigued but Willow stayed cozy nearby. Ever grow anything from leftover kitchen bits? [shares a photo of the coaxial of your floor with Willow turning her attention up at something.]",
+      "speaker": "Sarah",
+      "clean_text": "It'd be so funny watching them \"help\"! I dropped a bowl last Friday, Jasper was curious but Willow just chilled nearby. Ever tried growing stuff from kitchen scraps?",
+      "dia_id": "D2:12"
+    },
+    {
+      "text": "That must have been quite the scene with the bowl! Jasper sounds like he's got the true curious cat spirit. As for growing stuff from kitchen scraps, I haven't tried it yet. Have you had much success with it?",
+      "raw_text": "That must have been quite the scene with the bowl! Jasper sounds like he's got the true curious cat spirit. As for growing stuff from kitchen scraps, I haven't tried it yet. Have you had much success with it?",
+      "speaker": "Jamie",
+      "clean_text": "Sounds like the bowl situation was wild! Jasper's got that true curious cat vibe. I haven't tried growing stuff from kitchen scraps yet. Have you had any luck with it?",
+      "dia_id": "D2:13"
+    },
+    {
+      "text": "I grew green onions once—made a lovely pasta topping! By the way, last week's swim meet brought amazing energy. [shares a photo of Bellwoods Pool during the swim meet]",
+      "raw_text": "I grew green onions once—made a lovely pasta topping! By the way, last week's swim meet brought amazing energy. [shares a photo of Bellwoods Pool during the swim meet]",
+      "speaker": "Sarah",
+      "clean_text": "I grew green onions once—they were great on pasta! And last week's swim meet was super fun.",
+      "dia_id": "D2:14"
+    },
+    {
+      "text": "That sounds delicious! How do you grow green onions at home? 🌱 Also, it's great to hear you enjoyed the swim meet! How did you do?",
+      "raw_text": "That sounds delicious! How do you grow green onions at home? 🌱 Also, it's great to hear you enjoyed the swim meet! How did you do?",
+      "speaker": "Jamie",
+      "clean_text": "That sounds yummy! How do you grow green onions at home? 🌱 Also, glad you liked the swim meet! How'd it go?",
+      "dia_id": "D2:15"
+    },
+    {
+      "text": "I put green onion roots in water, easy-peasy! The swim meet was awesome—I met friends who adore swimming passionately![shares a photo of the green onions growing in a glass jar placed on the windowsill]",
+      "raw_text": "I put green onion roots in water, easy-peasy! The swim meet was awesome—I met friends who adore swimming passionately![shares a photo of the green onions growing in a glass jar placed on the windowsill]",
+      "speaker": "Sarah",
+      "clean_text": "I put green onion roots in water, super easy! The swim meet was great—I made friends who really love swimming!",
+      "dia_id": "D2:16"
+    },
+    {
+      "text": "That's a great idea with the green onion roots, Sarah! How quickly do they start growing in water? And it sounds like the swim meet was a lot of fun—did you get to try any new techniques or strokes?",
+      "raw_text": "That's a great idea with the green onion roots, Sarah! How quickly do they start growing in water? And it sounds like the swim meet was a lot of fun—did you get to try any new techniques or strokes?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome about the green onion roots, Sarah! How fast do they grow in water? Sounds like the swim meet was fun—did you try any new techniques or strokes?",
+      "dia_id": "D2:17"
+    },
+    {
+      "text": "Can't believe how fast they grow! I tried a new breathing technique last Saturday at Bellwoods and it felt amazing. Do you enjoy unexpected swim tips or more planning ahead?",
+      "raw_text": "Can't believe how fast they grow! I tried a new breathing technique last Saturday at Bellwoods and it felt amazing. Do you enjoy unexpected swim tips or more planning ahead?",
+      "speaker": "Sarah",
+      "clean_text": "Can't believe how fast they grow! Tried a breathing technique at Bellwoods last Saturday—felt awesome. Do you prefer spontaneous swim advice or planning ahead?",
+      "dia_id": "D2:18"
+    },
+    {
+      "text": "Swimming advice sounds spontaneous, but I’m a planner at heart. Jasper isn’t into water adventures!",
+      "raw_text": "Swimming advice sounds spontaneous, but I’m a planner at heart. Jasper isn’t into water adventures!",
+      "speaker": "Jamie",
+      "clean_text": "I might give swim tips on the fly, but I'm really more of a planner. Jasper's just not into water stuff!",
+      "dia_id": "D2:19"
+    },
+    {
+      "text": "Wilow reminds me of Fergus, a neighbor's cat. On spontaneous swim tips—had great luck with adapting last week! How's Friday batch idea fake feel?[shares a picture a whisker found on their arm]",
+      "raw_text": "Wilow reminds me of Fergus, a neighbor's cat. On spontaneous swim tips—had great luck with adapting last week! How's Friday batch idea fake feel?[shares a picture a whisker found on their arm]",
+      "speaker": "Sarah",
+      "clean_text": "Willow's like Fergus, the neighbor's cat. Tried swimming last week—it was awesome! How's the idea for a Friday batch?",
+      "dia_id": "D2:20"
+    }
+  ],
+  "session_3": [
+    {
+      "text": "I'm really excited to start my journey towards becoming a certified yoga instructor. I began an online course! Curious about this new technique you tried at the swim meet. I am glad I was invited to it. [shares photo of laptop open to yoga course webpage]\"",
+      "raw_text": "I'm really excited to start my journey towards becoming a certified yoga instructor. I began an online course! Curious about this new technique you tried at the swim meet. I am glad I was invited to it. [shares photo of laptop open to yoga course webpage]\"",
+      "speaker": "Sarah",
+      "clean_text": "I'm so pumped to start my online course to become a yoga instructor! Super curious about the new swim technique you tried. Thanks for inviting me!",
+      "dia_id": "D3:1"
+    },
+    {
+      "text": "That's fantastic, Sarah! Speaking of new ventures, I started a sustainable living blog. The virtual seminar was thrilling! Do you ever think of environmental-conscious options in yoga?",
+      "raw_text": "That's fantastic, Sarah! Speaking of new ventures, I started a sustainable living blog. The virtual seminar was thrilling! Do you ever think of environmental-conscious options in yoga?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! By the way, I started a sustainable living blog. The online seminar was exciting! Do you ever think about eco-friendly options in yoga?",
+      "dia_id": "D3:2"
+    },
+    {
+      "text": "Absolutely! Yoga mats are a focus for me. When I was choosing, I aimed for a sustainable cork one. How's the blog going so far? [shares a photo of her cork yoga mat rolled out on a rug]",
+      "raw_text": "Absolutely! Yoga mats are a focus for me. When I was choosing, I aimed for a sustainable cork one. How's the blog going so far? [shares a photo of her cork yoga mat rolled out on a rug]",
+      "speaker": "Sarah",
+      "clean_text": "Sure thing! I'm all about yoga mats and picked a cork one to be eco-friendly. How's your blog doing?",
+      "dia_id": "D3:3"
+    },
+    {
+      "text": "Hey Sarah! That sounds great—cork is such a sustainable choice. By the way, love the rustic vibe of your photo! Are you planning to use that bat for a project, or is it just for fun? As for my blog, it's going well! I'm working on a new series about mindful living. Have you come across any interesting yoga or wellness topics lately?",
+      "raw_text": "Hey Sarah! That sounds great—cork is such a sustainable choice. By the way, love the rustic vibe of your photo! Are you planning to use that bat for a project, or is it just for fun? As for my blog, it's going well! I'm working on a new series about mindful living. Have you come across any interesting yoga or wellness topics lately?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! Cork's a cool pick. Your photo's got that neat rustic feel! Are you using the bat for a project or just messing around? My blog's going alright—I’m doing a series on mindful living. Found any cool yoga or wellness stuff lately?",
+      "dia_id": "D3:4"
+    },
+    {
+      "text": "I've joined a weekly swim group, exciting stuff! The camaraderie is inspiring. Quirks or joys writing your blog?",
+      "raw_text": "I've joined a weekly swim group, exciting stuff! The camaraderie is inspiring. Quirks or joys writing your blog?",
+      "speaker": "Sarah",
+      "clean_text": "I've started a weekly swim group—so fun! The vibe is awesome. Any funny or cool stuff about writing your blog?",
+      "dia_id": "D3:5"
+    },
+    {
+      "text": "I learned that cats crave attention when I write, which slowed my progress down once! [shares a photo of Jasper on the keyboard with a mischievous expression]. How’s your course looking so far?",
+      "raw_text": "I learned that cats crave attention when I write, which slowed my progress down once! [shares a photo of Jasper on the keyboard with a mischievous expression]. How’s your course looking so far?",
+      "speaker": "Jamie",
+      "clean_text": "Writing with a cat around is a challenge! How's your course going?",
+      "dia_id": "D3:6"
+    },
+    {
+      "text": "What a cute picture of Willow or Jasper! They're great company, I bet. My course is going well, thanks! By the way, do your cats ever try to 'help' you out when you're editing?",
+      "raw_text": "What a cute picture of Willow or Jasper! They're great company, I bet. My course is going well, thanks! By the way, do your cats ever try to 'help' you out when you're editing?",
+      "speaker": "Sarah",
+      "clean_text": "Cute pic of Willow or Jasper! I bet they're fun to have around. My course is going well, thanks! Do your cats ever try to \"help\" when you're editing?",
+      "dia_id": "D3:7"
+    },
+    {
+      "text": "Your guess was right; it's Jasper in the photo, being his curious self as usual! He's always keen to help, especially stepping on the keyboard. Last Friday, he wrote a particularly cryptic piece of nonsensical, furry coded message! Anyway, it's adorable having them around. [shares a photo of Jasper on Jamie's kitchen counter by kitchen space with paper and scattered fresh herbs sourced from the herb planters by the window].",
+      "raw_text": "Your guess was right; it's Jasper in the photo, being his curious self as usual! He's always keen to help, especially stepping on the keyboard. Last Friday, he wrote a particularly cryptic piece of nonsensical, furry coded message! Anyway, it's adorable having them around. [shares a photo of Jasper on Jamie's kitchen counter by kitchen space with paper and scattered fresh herbs sourced from the herb planters by the window].",
+      "speaker": "Jamie",
+      "clean_text": "You guessed it—it's Jasper in the picture, being his curious self! He's always eager to help, especially by stepping on the keyboard. Last Friday, he even typed a mysterious, silly message! It's just cute having them around.",
+      "dia_id": "D3:8"
+    },
+    {
+      "text": "That's adorable! Do Willow and Jasper ever get into mischief together while you're working? My cats, Willow and Fergus, have notorious feline plot sessions. [Shares a photo of her two cats lazily draped over her yoga mat in her cozy home space, both eyes fixed on the camera]",
+      "raw_text": "That's adorable! Do Willow and Jasper ever get into mischief together while you're working? My cats, Willow and Fergus, have notorious feline plot sessions. [Shares a photo of her two cats lazily draped over her yoga mat in her cozy home space, both eyes fixed on the camera]",
+      "speaker": "Sarah",
+      "clean_text": "That's so cute! Do Willow and Jasper ever cause trouble when you're working? My cats, Willow and Fergus, love plotting together.",
+      "dia_id": "D3:9"
+    },
+    {
+      "text": "That's too funny! Willow and Jasper sometimes try to 'help' by walking across my keyboard. Do Willow and Fergus get along well? Also, the photo you shared is intriguing—does it have a special meaning?",
+      "raw_text": "That's too funny! Willow and Jasper sometimes try to 'help' by walking across my keyboard. Do Willow and Fergus get along well? Also, the photo you shared is intriguing—does it have a special meaning?",
+      "speaker": "Jamie",
+      "clean_text": "Haha, that's hilarious! Willow and Jasper like to walk on my keyboard too. Do Willow and Fergus get along? By the way, cool pic you sent—is there a story behind it?",
+      "dia_id": "D3:10"
+    },
+    {
+      "text": "Willow and Fergus get along famously! They act like a comedy duo, weaving through my workspace. That photo was inspiration for design. What's your recent eco-friendly find?[shares a photo of Willow and Fergus playfully hunting a cat toy mouse]",
+      "raw_text": "Willow and Fergus get along famously! They act like a comedy duo, weaving through my workspace. That photo was inspiration for design. What's your recent eco-friendly find?[shares a photo of Willow and Fergus playfully hunting a cat toy mouse]",
+      "speaker": "Sarah",
+      "clean_text": "Willow and Fergus are hilarious together, always goofing around my office. That photo gave me a design idea. Found anything eco-friendly lately?",
+      "dia_id": "D3:11"
+    },
+    {
+      "text": "That sounds adorable! Willow just loves lounging around my office too. The bench looks great—what kind of wood is it? I've been trying to find more eco-friendly furniture options for my workspace.",
+      "raw_text": "That sounds adorable! Willow just loves lounging around my office too. The bench looks great—what kind of wood is it? I've been trying to find more eco-friendly furniture options for my workspace.",
+      "speaker": "Jamie",
+      "clean_text": "That's so cute! Willow likes chilling in my office too. The bench looks awesome—what kind of wood is it? I'm looking for eco-friendly furniture for my office.",
+      "dia_id": "D3:12"
+    },
+    {
+      "text": "I don't recall the exact wood, but it's eco-friendly too! How about bamboo for your office? Checked out any workshops recently?",
+      "raw_text": "I don't recall the exact wood, but it's eco-friendly too! How about bamboo for your office? Checked out any workshops recently?",
+      "speaker": "Sarah",
+      "clean_text": "Not sure about the exact wood, but it's eco-friendly! How about bamboo for your office? Been to any workshops lately?",
+      "dia_id": "D3:13"
+    },
+    {
+      "text": "Still considering bamboo desks—they're sustainable and stylish. No workshops lately, but virtual seminars happen soon. Learn anything exciting in yoga class?",
+      "raw_text": "Still considering bamboo desks—they're sustainable and stylish. No workshops lately, but virtual seminars happen soon. Learn anything exciting in yoga class?",
+      "speaker": "Jamie",
+      "clean_text": "Thinking about bamboo desks—they're eco-friendly and cool. No workshops right now, but online seminars are coming up. Did you pick up anything fun in yoga class?",
+      "dia_id": "D3:14"
+    },
+    {
+      "text": "Haven't tried anything new in class, but online courses' fun! Consider adding some indoor plants—ideal for your workspace. Caught an inspiring quote lately?[shares a photo of indoor plants in terracotta pots with a yoga mat rolled up beside them]",
+      "raw_text": "Haven't tried anything new in class, but online courses' fun! Consider adding some indoor plants—ideal for your workspace. Caught an inspiring quote lately?[shares a photo of indoor plants in terracotta pots with a yoga mat rolled up beside them]",
+      "speaker": "Sarah",
+      "clean_text": "Haven't tried anything new in class, but online courses are fun! Maybe add some indoor plants to your workspace. Seen any good quotes recently?",
+      "dia_id": "D3:15"
+    },
+    {
+      "text": "Recently found, \"Sustainability is about the joy of simple things.\" It stuck with me. Have you come across impactful quotes lately?",
+      "raw_text": "Recently found, \"Sustainability is about the joy of simple things.\" It stuck with me. Have you come across impactful quotes lately?",
+      "speaker": "Jamie",
+      "clean_text": "I found a quote: \"Sustainability is about enjoying the simple stuff.\" It really stayed with me. Seen any good quotes lately?",
+      "dia_id": "D3:16"
+    },
+    {
+      "text": "Ashley Ford's novel comes to mind, \"Sometimes you're safe, and you don't even realize how precious that safety is.\" Added zen to yoga. Found any lately?",
+      "raw_text": "Ashley Ford's novel comes to mind, \"Sometimes you're safe, and you don't even realize how precious that safety is.\" Added zen to yoga. Found any lately?",
+      "speaker": "Sarah",
+      "clean_text": "Ashley Ford's book makes me think: \"You're safe and might not know how nice that is.\" Got any zen from yoga lately?",
+      "dia_id": "D3:17"
+    },
+    {
+      "text": "After seeing Willow deep in thought, I learned we're at peace when present. Any insight from your swim group happenings?",
+      "raw_text": "After seeing Willow deep in thought, I learned we're at peace when present. Any insight from your swim group happenings?",
+      "speaker": "Jamie",
+      "clean_text": "Seeing Willow thinking made me realize that being present brings peace. Got any swim group updates?",
+      "dia_id": "D3:18"
+    },
+    {
+      "text": "I've joined a weekly swim group, and already the pace feels exhilarating! Built a special camaraderie over breathing techniques! [shares a photo of friends smiling together by the swimming pool] ",
+      "raw_text": "I've joined a weekly swim group, and already the pace feels exhilarating! Built a special camaraderie over breathing techniques! [shares a photo of friends smiling together by the swimming pool] ",
+      "speaker": "Sarah",
+      "clean_text": "I joined a swim group, and it's super fun! Made some cool friends while working on breathing techniques!",
+      "dia_id": "D3:19"
+    },
+    {
+      "text": "That's awesome, Sarah! What inspired you to join the swim group, and how's it been going so far with the new techniques?",
+      "raw_text": "That's awesome, Sarah! What inspired you to join the swim group, and how's it been going so far with the new techniques?",
+      "speaker": "Jamie",
+      "clean_text": "Cool, Sarah! What got you into the swim group, and how are the new techniques working out?",
+      "dia_id": "D3:20"
+    }
+  ],
+  "session_4": [
+    {
+      "text": "Jamie, since April 20th, I've been incorporating exciting new techniques from my yoga course into my home practice. It truly deepened my connection with yoga. How's your journey with your sustainable blog going?",
+      "raw_text": "Jamie, since April 20th, I've been incorporating exciting new techniques from my yoga course into my home practice. It truly deepened my connection with yoga. How's your journey with your sustainable blog going?",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie, since April 20th, I've been trying out cool new yoga techniques at home. It's really helped me connect more with yoga. How's your blog coming along?",
+      "dia_id": "D4:1"
+    },
+    {
+      "text": "Thanks for asking, Sarah! I launched my first online marketing newsletter last Friday. Each step towards writing the newsletter felt like another building block in realizing my passion. ",
+      "raw_text": "Thanks for asking, Sarah! I launched my first online marketing newsletter last Friday. Each step towards writing the newsletter felt like another building block in realizing my passion. ",
+      "speaker": "Jamie",
+      "clean_text": "Thanks for asking, Sarah! I started my first online marketing newsletter last Friday. Each step felt like building my passion.",
+      "dia_id": "D4:2"
+    },
+    {
+      "text": "Last Friday sounds significant! Proud of you, Jamie. New techniques improved my yoga focus. Interested in sneak peeks?",
+      "raw_text": "Last Friday sounds significant! Proud of you, Jamie. New techniques improved my yoga focus. Interested in sneak peeks?",
+      "speaker": "Sarah",
+      "clean_text": "Friday was awesome! Nice work, Jamie. My yoga got better with new moves. Want a preview?",
+      "dia_id": "D4:3"
+    },
+    {
+      "text": "Your new moves sound intriguing, Sarah! My blog took a surprising twist yesterday when Willow and Jasper rearranged things. Their mischief was both frustrating and funny! [shares photo of the disorganized office cluttered with furniture you had to rearrange following the cats' antics]",
+      "raw_text": "Your new moves sound intriguing, Sarah! My blog took a surprising twist yesterday when Willow and Jasper rearranged things. Their mischief was both frustrating and funny! [shares photo of the disorganized office cluttered with furniture you had to rearrange following the cats' antics]",
+      "speaker": "Jamie",
+      "clean_text": "Cool new moves, Sarah! My blog got a wild shake-up yesterday thanks to Willow and Jasper messing around. Frustrating but kinda hilarious!",
+      "dia_id": "D4:4"
+    },
+    {
+      "text": "Wow, Jamie, it sounds like your cats are quite the troublemakers! Did you end up finding a new spot for the dresser or plant, or are they still the same place? Speaking of new spots, integrating these new yoga techniques has transformed my home practice area significantly too! Here's a sneak peek. [shares photo of a peaceful yoga space with a cork mat surrounded by soft lighting and calming plants]",
+      "raw_text": "Wow, Jamie, it sounds like your cats are quite the troublemakers! Did you end up finding a new spot for the dresser or plant, or are they still the same place? Speaking of new spots, integrating these new yoga techniques has transformed my home practice area significantly too! Here's a sneak peek. [shares photo of a peaceful yoga space with a cork mat surrounded by soft lighting and calming plants]",
+      "speaker": "Sarah",
+      "clean_text": "Whoa, Jamie, your cats are really causing chaos! Did you find a new spot for the dresser or plant, or are they still in the same place? By the way, adding some new yoga moves has totally changed my home practice area! Check it out.",
+      "dia_id": "D4:5"
+    },
+    {
+      "text": "Wow, Sarah, your yoga practice looks amazing! I love the new moves you've incorporated. My cats are still causing a bit of chaos, but I've managed to move the plant to a higher shelf. How often do you typically update or change your yoga routine?",
+      "raw_text": "Wow, Sarah, your yoga practice looks amazing! I love the new moves you've incorporated. My cats are still causing a bit of chaos, but I've managed to move the plant to a higher shelf. How often do you typically update or change your yoga routine?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah, your yoga is looking awesome! I've noticed the new moves you've added. My cats are still a bit crazy, but I put the plant on a higher shelf. How often do you switch up your yoga routine?",
+      "dia_id": "D4:6"
+    },
+    {
+      "text": "I switch my yoga routine every couple of weeks to stay inspired and fresh. Do your cats ever disrupt your blog ideas?",
+      "raw_text": "I switch my yoga routine every couple of weeks to stay inspired and fresh. Do your cats ever disrupt your blog ideas?",
+      "speaker": "Sarah",
+      "clean_text": "I change up my yoga routine every few weeks to keep it fun. Do your cats ever mess with your blog ideas?",
+      "dia_id": "D4:7"
+    },
+    {
+      "text": "Actually, they do! Willow loves investigating my drafts, stepping on keys unexpectedly. Jardim ambiance, though! Mind sharing how yoga changed you?",
+      "raw_text": "Actually, they do! Willow loves investigating my drafts, stepping on keys unexpectedly. Jardim ambiance, though! Mind sharing how yoga changed you?",
+      "speaker": "Jamie",
+      "clean_text": "Yeah, totally! Willow loves checking out my drafts and stepping on the keys out of nowhere. Got that chill jardim vibe going! How's yoga been for you?",
+      "dia_id": "D4:8"
+    },
+    {
+      "text": "Yoga's been transformative! Since April 20th, new techniques heighten focus and relaxation. Often practice now to invigorate my days. How do you often spice up your writing routine with unexpected galore moments like with Willow and Jasper?",
+      "raw_text": "Yoga's been transformative! Since April 20th, new techniques heighten focus and relaxation. Often practice now to invigorate my days. How do you often spice up your writing routine with unexpected galore moments like with Willow and Jasper?",
+      "speaker": "Sarah",
+      "clean_text": "Yoga's been awesome! Since April 20th, new moves help me chill and focus. I practice a lot now to boost my days. How do you add fun surprises to your writing routine like with Willow and Jasper?",
+      "dia_id": "D4:9"
+    },
+    {
+      "text": "I sprinkle little surprises by bravely exploring new topics and constantly reorganizing my creative space. How's Sarah's training going as an instructor?",
+      "raw_text": "I sprinkle little surprises by bravely exploring new topics and constantly reorganizing my creative space. How's Sarah's training going as an instructor?",
+      "speaker": "Jamie",
+      "clean_text": "I like to mix things up with new ideas and tidying my workspace. How's Sarah doing with her instructor training?",
+      "dia_id": "D4:10"
+    },
+    {
+      "text": "My instructor training is momentum seems better; the new techniques have energized my practice since last month. Any tips on boosting newsletter creativity?",
+      "raw_text": "My instructor training is momentum seems better; the new techniques have energized my practice since last month. Any tips on boosting newsletter creativity?",
+      "speaker": "Sarah",
+      "clean_text": "My training's picking up; new techniques have made my practice livelier lately. Got any tips for spicing up a newsletter?",
+      "dia_id": "D4:11"
+    },
+    {
+      "text": "I suggest using catchy headlines and engaging storytelling. Here's something from Willow and Jasper's antics! [shares a photo of the cats sitting on Jamie’s keyboard] Any adjustments in your teaching methods lately?",
+      "raw_text": "I suggest using catchy headlines and engaging storytelling. Here's something from Willow and Jasper's antics! [shares a photo of the cats sitting on Jamie’s keyboard] Any adjustments in your teaching methods lately?",
+      "speaker": "Jamie",
+      "clean_text": "Try using catchy headlines and fun stories. Got any updates from Willow and Jasper's antics? Made any changes to your teaching lately?",
+      "dia_id": "D4:12"
+    },
+    {
+      "text": "Those cats look adorable! How do Willow and Jasper get along with the third cat in the photo? Just added group poses to my practice!",
+      "raw_text": "Those cats look adorable! How do Willow and Jasper get along with the third cat in the photo? Just added group poses to my practice!",
+      "speaker": "Sarah",
+      "clean_text": "Those cats look so cute! How do Willow and Jasper get along with the third cat in the pic? I've just started practicing group poses!",
+      "dia_id": "D4:13"
+    },
+    {
+      "text": "Willow and Jasper know unwanted visitor 'Pumpkin', my sister's cat. Jasper fur guards him like clockwork. Group poses sound rad!",
+      "raw_text": "Willow and Jasper know unwanted visitor 'Pumpkin', my sister's cat. Jasper fur guards him like clockwork. Group poses sound rad!",
+      "speaker": "Jamie",
+      "clean_text": "Willow and Jasper know my sister's cat, Pumpkin, who often crashes the party. Jasper keeps an eye on him like it's his job. Group pics are gonna be awesome!",
+      "dia_id": "D4:14"
+    },
+    {
+      "text": "My cats, Fergus and Willow, sometimes act like yoga critics! I'm learning tips on fostering mindfulness in habits. What surprises you in writing?",
+      "raw_text": "My cats, Fergus and Willow, sometimes act like yoga critics! I'm learning tips on fostering mindfulness in habits. What surprises you in writing?",
+      "speaker": "Sarah",
+      "clean_text": "My cats, Fergus and Willow, love to act like yoga critics! I'm picking up mindfulness tips for habits. What surprises you when writing?",
+      "dia_id": "D4:15"
+    },
+    {
+      "text": "Connecting genuine moments between thoughts is a surprise in writing for me. Sarah, how are mindful habits shaping you?",
+      "raw_text": "Connecting genuine moments between thoughts is a surprise in writing for me. Sarah, how are mindful habits shaping you?",
+      "speaker": "Jamie",
+      "clean_text": "Finding real moments between thoughts is a fun writing surprise for me. Sarah, how are your mindful habits affecting you?",
+      "dia_id": "D4:16"
+    },
+    {
+      "text": "Practicing mindfulness has increased my focus and made teaching sessions fulfilling. Got any tips to stay wimg you grounded while embracing creativity in writing to inspire me?",
+      "raw_text": "Practicing mindfulness has increased my focus and made teaching sessions fulfilling. Got any tips to stay wimg you grounded while embracing creativity in writing to inspire me?",
+      "speaker": "Sarah",
+      "clean_text": "Mindfulness helps me focus and makes teaching more fun. Do you have any advice on staying grounded while getting creative with writing?",
+      "dia_id": "D4:17"
+    },
+    {
+      "text": "Take breaks to reflect on ideas. Stay genuine and bold in storytelling. Do you find teaching unveils new insights?",
+      "raw_text": "Take breaks to reflect on ideas. Stay genuine and bold in storytelling. Do you find teaching unveils new insights?",
+      "speaker": "Jamie",
+      "clean_text": "Take breaks to think about stuff, keep it real and bold when you tell stories. Does teaching give you new ideas?",
+      "dia_id": "D4:18"
+    },
+    {
+      "text": "Teaching yoga actually inspires new insights into every class. Would adding athletic warm-ups intrigue your audience in different ways?",
+      "raw_text": "Teaching yoga actually inspires new insights into every class. Would adding athletic warm-ups intrigue your audience in different ways?",
+      "speaker": "Sarah",
+      "clean_text": "Teaching yoga brings fresh insights to each class. Have you thought about adding athletic warm-ups to keep your audience engaged?",
+      "dia_id": "D4:19"
+    },
+    {
+      "text": "Athletic warm-ups might work. I'm more inclined to offer juggling mindfulness tips! What yoga instructors or creators inspire you lately?",
+      "raw_text": "Athletic warm-ups might work. I'm more inclined to offer juggling mindfulness tips! What yoga instructors or creators inspire you lately?",
+      "speaker": "Jamie",
+      "clean_text": "Warm-ups are cool, but I prefer juggling mindfulness tips. Which yoga folks inspire you these days?",
+      "dia_id": "D4:20"
+    }
+  ],
+  "session_5": [
+    {
+      "text": "Jamie, it's lovely talking again! Recently, swimming friends introduced me to Melody, a yoga instructor. Her mentorship is invaluable. How's your writing inspiration going these days?",
+      "raw_text": "Jamie, it's lovely talking again! Recently, swimming friends introduced me to Melody, a yoga instructor. Her mentorship is invaluable. How's your writing inspiration going these days?",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie! It's great to chat again. Some friends from swimming introduced me to Melody, a yoga teacher, and she's awesome. How's your writing going lately?",
+      "dia_id": "D5:1"
+    },
+    {
+      "text": "Lately, my writing has been rewarding! On May 5th, I completed a marketing course and earned high marks; super motivating! What's been your biggest learning since meeting Melody?",
+      "raw_text": "Lately, my writing has been rewarding! On May 5th, I completed a marketing course and earned high marks; super motivating! What's been your biggest learning since meeting Melody?",
+      "speaker": "Jamie",
+      "clean_text": "I've been enjoying writing lately! I finished a marketing course on May 5th with great grades; really pumped me up! What have you learned most since meeting Melody?",
+      "dia_id": "D5:2"
+    },
+    {
+      "text": "Melody has taught me powerful breathing techniques that elevate my practice. Would you like to explore mindfulness-focused swim tips?",
+      "raw_text": "Melody has taught me powerful breathing techniques that elevate my practice. Would you like to explore mindfulness-focused swim tips?",
+      "speaker": "Sarah",
+      "clean_text": "Melody showed me cool breathing tricks that improve my swimming. Want to check out some mindfulness swim tips?",
+      "dia_id": "D5:3"
+    },
+    {
+      "text": "I would love to! I'm giving a financial independence and sustainable living talk next month—mindfulness is key there too! 📸[shares a photo of notes scattered on desk along with a coffee mug and Jasper watching from the side as if supervising] Let me know if you find any connection interesting!",
+      "raw_text": "I would love to! I'm giving a financial independence and sustainable living talk next month—mindfulness is key there too! 📸[shares a photo of notes scattered on desk along with a coffee mug and Jasper watching from the side as if supervising] Let me know if you find any connection interesting!",
+      "speaker": "Jamie",
+      "clean_text": "Sure thing! I'm doing a talk next month on saving money and living sustainably—mindfulness is super important for that too! 📸 Let me know if any of it sounds cool!",
+      "dia_id": "D5:4"
+    },
+    {
+      "text": "That sounds amazing, Jamie! I’d love to hear more about your approach to mindfulness and sustainability. Plus, your mug is adorable—Willow or Jasper inspired, maybe?",
+      "raw_text": "That sounds amazing, Jamie! I’d love to hear more about your approach to mindfulness and sustainability. Plus, your mug is adorable—Willow or Jasper inspired, maybe?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! Tell me more about your mindfulness and sustainability stuff. And your mug is super cute—like Willow or Jasper, right?",
+      "dia_id": "D5:5"
+    },
+    {
+      "text": "I hope my talk includes tips on being financially mindful and embracing simple living, inspired by Willow and Jasper's calming presence. Do you think you'll incorporate more eco-friendly aspects like me after meeting Melody?",
+      "raw_text": "I hope my talk includes tips on being financially mindful and embracing simple living, inspired by Willow and Jasper's calming presence. Do you think you'll incorporate more eco-friendly aspects like me after meeting Melody?",
+      "speaker": "Jamie",
+      "clean_text": "I hope my talk shares tips on saving money and living simply, inspired by Willow and Jasper's chill vibes. Do you think you'll go more eco-friendly after meeting Melody?",
+      "dia_id": "D5:6"
+    },
+    {
+      "text": "Definitely! Melody's introduced me to reusable silicone swim caps. Excited for your talk next month! Any prep stress?",
+      "raw_text": "Definitely! Melody's introduced me to reusable silicone swim caps. Excited for your talk next month! Any prep stress?",
+      "speaker": "Sarah",
+      "clean_text": "Sure thing! Melody showed me those silicone swim caps. Can't wait for your talk next month! Feeling stressed about prepping?",
+      "dia_id": "D5:7"
+    },
+    {
+      "text": "Recently, I planned my prep schedule—both exciting yet slightly nerve-racking. How's stress management impacting your yoga practice with Melody?  📸[shares a photo of a planner with a motivational quote and picture of plants]]",
+      "raw_text": "Recently, I planned my prep schedule—both exciting yet slightly nerve-racking. How's stress management impacting your yoga practice with Melody?  📸[shares a photo of a planner with a motivational quote and picture of plants]]",
+      "speaker": "Jamie",
+      "clean_text": "I've been working on my prep schedule lately—kind of exciting but also a bit stressful. How's stress management going in your yoga classes with Melody? 📸",
+      "dia_id": "D5:8"
+    },
+    {
+      "text": "It's great that you're getting your prep schedule sorted out! Yoga with Melody has been amazing for managing stress. The breathing techniques really made a difference. I'm curious, what do the cards say? They look intriguing!",
+      "raw_text": "It's great that you're getting your prep schedule sorted out! Yoga with Melody has been amazing for managing stress. The breathing techniques really made a difference. I'm curious, what do the cards say? They look intriguing!",
+      "speaker": "Sarah",
+      "clean_text": "Great to hear you're organizing your schedule! Yoga with Melody has been awesome for stress. Those breathing techniques really help. What's up with the cards? They seem cool!",
+      "dia_id": "D5:9"
+    },
+    {
+      "text": "These are affirmations I've collected over time—I chose \"practice patience\" today for balance. Got any favourite affirmations?",
+      "raw_text": "These are affirmations I've collected over time—I chose \"practice patience\" today for balance. Got any favourite affirmations?",
+      "speaker": "Jamie",
+      "clean_text": "I've been collecting affirmations for a while—I picked \"practice patience\" today to keep things balanced. Do you have any favorite affirmations?",
+      "dia_id": "D5:10"
+    },
+    {
+      "text": "\"Balance through breath\" resonates with me deeply. Sharing breathing exercises with Melody's help has been rewarding. How do you use \"practice patience\"?",
+      "raw_text": "\"Balance through breath\" resonates with me deeply. Sharing breathing exercises with Melody's help has been rewarding. How do you use \"practice patience\"?",
+      "speaker": "Sarah",
+      "clean_text": "\"Balance through breath\" really clicks for me. It's been great sharing breathing exercises with Melody. How do you work on \"practice patience\"?",
+      "dia_id": "D5:11"
+    },
+    {
+      "text": "When Jasper knocked over my plant last Friday, it reminded me to pause, breathe, and calmly clean up. What's Fergus like?",
+      "raw_text": "When Jasper knocked over my plant last Friday, it reminded me to pause, breathe, and calmly clean up. What's Fergus like?",
+      "speaker": "Jamie",
+      "clean_text": "Jasper knocked over my plant last Friday, which taught me to chill out and clean up. How's Fergus?",
+      "dia_id": "D5:12"
+    },
+    {
+      "text": "[shares a photo of Fergus tangled in yoga mats sleeping contently] Fergus is like a fuzzy critic, roaming during yoga sessions. These antics keep practice entertaining! Willow, as always, approves.",
+      "raw_text": "[shares a photo of Fergus tangled in yoga mats sleeping contently] Fergus is like a fuzzy critic, roaming during yoga sessions. These antics keep practice entertaining! Willow, as always, approves.",
+      "speaker": "Sarah",
+      "clean_text": "Fergus makes yoga fun with his goofy antics, and Willow loves it!",
+      "dia_id": "D5:13"
+    },
+    {
+      "text": "That's adorable! Willow seems to be enjoying the yoga vibe. How did Fergus get involved in your yoga sessions?",
+      "raw_text": "That's adorable! Willow seems to be enjoying the yoga vibe. How did Fergus get involved in your yoga sessions?",
+      "speaker": "Jamie",
+      "clean_text": "That's cute! Looks like Willow is loving the yoga scene. How did Fergus end up joining your yoga sessions?",
+      "dia_id": "D5:14"
+    },
+    {
+      "text": "Last Friday, Fergus climbed onto the mat while doing poses—hilarious and relaxing fuel. Willow calmed beside him. Yours is gimmicky?",
+      "raw_text": "Last Friday, Fergus climbed onto the mat while doing poses—hilarious and relaxing fuel. Willow calmed beside him. Yours is gimmicky?",
+      "speaker": "Sarah",
+      "clean_text": "Last Friday, Fergus was goofing off on the mat with some poses, and it was hilarious and chill. Willow just sat there, relaxed. Is yours just a gimmick?",
+      "dia_id": "D5:15"
+    },
+    {
+      "text": "It's not a gimmick really. Thursday, Will and Jasper's curiosity turned a slow morning into bonding time. Cats make it playful! 😊",
+      "raw_text": "It's not a gimmick really. Thursday, Will and Jasper's curiosity turned a slow morning into bonding time. Cats make it playful! 😊",
+      "speaker": "Jamie",
+      "clean_text": "Cats made Thursday morning fun for Will and Jasper! 😊",
+      "dia_id": "D5:16"
+    },
+    {
+      "text": "Fergus's mat antics really brightened my last Friday morning. They're like furry yogis in the making! Do your cats get involved in your talks or training spaces?",
+      "raw_text": "Fergus's mat antics really brightened my last Friday morning. They're like furry yogis in the making! Do your cats get involved in your talks or training spaces?",
+      "speaker": "Sarah",
+      "clean_text": "Fergus's mat moves totally made my Friday! Do your cats crash your work sessions too?",
+      "dia_id": "D5:17"
+    },
+    {
+      "text": "Absolutely, Willow pawed my keyboard on Friday! They're amusing but have impeccable timing. Have any yoga moves inspired Fergus lately?",
+      "raw_text": "Absolutely, Willow pawed my keyboard on Friday! They're amusing but have impeccable timing. Have any yoga moves inspired Fergus lately?",
+      "speaker": "Jamie",
+      "clean_text": "Willow totally messed with my keyboard on Friday! They're funny but know when to cause trouble. Has Fergus tried any new yoga moves lately?",
+      "dia_id": "D5:18"
+    },
+    {
+      "text": "Recently, Fergus attempted to mimic a warrior pose with his paws stretched out wide. It was quite the spectacle! 😂 [shares a photo of Fergus mid-pose on the yoga mat]",
+      "raw_text": "Recently, Fergus attempted to mimic a warrior pose with his paws stretched out wide. It was quite the spectacle! 😂 [shares a photo of Fergus mid-pose on the yoga mat]",
+      "speaker": "Sarah",
+      "clean_text": "Recently, Fergus tried doing a warrior pose with his paws stretched out. It was hilarious! 😂",
+      "dia_id": "D5:19"
+    },
+    {
+      "text": "That sounds adorable! Is Fergus your cat or do you have other furry friends as well? [END]",
+      "raw_text": "That sounds adorable! Is Fergus your cat or do you have other furry friends as well? [END]",
+      "speaker": "Jamie",
+      "clean_text": "That sounds adorable! Is Fergus your cat or do you have other furry friends as well? ",
+      "dia_id": "D5:20"
+    }
+  ],
+  "session_6": [
+    {
+      "text": "Guess what, Jamie? I finally passed my yoga instructor course last Sunday! Melodie's mentorship was invaluable during this journey. [Shares a photo of a digital yoga instructor certificate with celebratory confetti background.]",
+      "raw_text": "Guess what, Jamie? I finally passed my yoga instructor course last Sunday! Melodie's mentorship was invaluable during this journey. [Shares a photo of a digital yoga instructor certificate with celebratory confetti background.]",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie, I passed my yoga instructor course last Sunday! Couldn't have done it without Melodie's help.",
+      "dia_id": "D6:1"
+    },
+    {
+      "text": "Congratulations, Sarah! I'm so proud of you. 🎉 Since we last talked, some big changes have happened on my end too. Just started a blog on sustainable living. Been working hard on it since, trying to make my lifestyle choices more eco-friendly. Do you also consider sustainability in your yoga practices?",
+      "raw_text": "Congratulations, Sarah! I'm so proud of you. 🎉 Since we last talked, some big changes have happened on my end too. Just started a blog on sustainable living. Been working hard on it since, trying to make my lifestyle choices more eco-friendly. Do you also consider sustainability in your yoga practices?",
+      "speaker": "Jamie",
+      "clean_text": "Congrats, Sarah! So proud of you! 🎉 I've been up to some stuff too—just started a blog on sustainable living. Been working on it a lot, making eco-friendly choices. Do you think about sustainability in your yoga?",
+      "dia_id": "D6:2"
+    },
+    {
+      "text": "Yes, definitely! I use a cork yoga mat since April—it's eco-friendly and feels amazing. How's your blog going?",
+      "raw_text": "Yes, definitely! I use a cork yoga mat since April—it's eco-friendly and feels amazing. How's your blog going?",
+      "speaker": "Sarah",
+      "clean_text": "Yeah, for sure! I've been using a cork yoga mat since April. It's super eco-friendly and feels great. How's your blog doing?",
+      "dia_id": "D6:3"
+    },
+    {
+      "text": "My blog’s thriving! I'm sharing sustainable living tips, like using bamboo desks. I got a cool high-profile campaign offer too! Ever considered eco-yoga classes?",
+      "raw_text": "My blog’s thriving! I'm sharing sustainable living tips, like using bamboo desks. I got a cool high-profile campaign offer too! Ever considered eco-yoga classes?",
+      "speaker": "Jamie",
+      "clean_text": "My blog's doing great! I'm sharing eco-friendly tips, like bamboo desks. I also got an awesome campaign offer! Have you thought about eco-yoga classes?",
+      "dia_id": "D6:4"
+    },
+    {
+      "text": "Actually, I've been inspired to design some eco-yoga workshops with Melodie's guidance next month. You should definitely join one!",
+      "raw_text": "Actually, I've been inspired to design some eco-yoga workshops with Melodie's guidance next month. You should definitely join one!",
+      "speaker": "Sarah",
+      "clean_text": "I've been inspired to set up some eco-yoga workshops with Melodie's help next month. You should join one!",
+      "dia_id": "D6:5"
+    },
+    {
+      "text": "Absolutely, I'd love to join an eco-yoga workshop! I've transformed my home for sustainability, now it's time to enhance my wellbeing, too! [shares a photo of a cozy reading nook with bamboo furniture and a potted plant]",
+      "raw_text": "Absolutely, I'd love to join an eco-yoga workshop! I've transformed my home for sustainability, now it's time to enhance my wellbeing, too! [shares a photo of a cozy reading nook with bamboo furniture and a potted plant]",
+      "speaker": "Jamie",
+      "clean_text": "Sure, I'd love to join an eco-yoga workshop! I've already made my home eco-friendly, now I want to focus on my well-being too!",
+      "dia_id": "D6:6"
+    },
+    {
+      "text": "That's wonderful, Jamie! Making your home eco-friendly sounds amazing. What inspired you to take that step?",
+      "raw_text": "That's wonderful, Jamie! Making your home eco-friendly sounds amazing. What inspired you to take that step?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! Going green at home is cool. What got you into it?",
+      "dia_id": "D6:7"
+    },
+    {
+      "text": "I wanted a simple lifestyle and decided to go green last Thursday. It goes with my campaign theme, sustainable living!",
+      "raw_text": "I wanted a simple lifestyle and decided to go green last Thursday. It goes with my campaign theme, sustainable living!",
+      "speaker": "Jamie",
+      "clean_text": "Decided to live more eco-friendly last Thursday since it matches my sustainable living vibe!",
+      "dia_id": "D6:8"
+    },
+    {
+      "text": "That's perfect timing! My webhook classes align with your values, prioritizing both environmental care and personal well-being. Are Jasper and Willow excited?",
+      "raw_text": "That's perfect timing! My webhook classes align with your values, prioritizing both environmental care and personal well-being. Are Jasper and Willow excited?",
+      "speaker": "Sarah",
+      "clean_text": "Great timing! My webhook classes match your values, focusing on the environment and self-care. Are Jasper and Willow excited?",
+      "dia_id": "D6:9"
+    },
+    {
+      "text": "Jasper and Willow are loving the changes! They adore the natural sunlight pouring in, it keeps them cozy and content. 💚 How have Willow and Fergus been adapting to eco-friendly shifts?",
+      "raw_text": "Jasper and Willow are loving the changes! They adore the natural sunlight pouring in, it keeps them cozy and content. 💚 How have Willow and Fergus been adapting to eco-friendly shifts?",
+      "speaker": "Jamie",
+      "clean_text": "Jasper and Willow are really into the changes! They love the sunlight coming in, it keeps them comfy. 💚 How are Willow and Fergus handling the green changes?",
+      "dia_id": "D6:10"
+    },
+    {
+      "text": "Willow and Fergus took a while to get used to the cork yoga mat, but now they love lounging on it. What's your cats' recent favorite sunny spot?",
+      "raw_text": "Willow and Fergus took a while to get used to the cork yoga mat, but now they love lounging on it. What's your cats' recent favorite sunny spot?",
+      "speaker": "Sarah",
+      "clean_text": "It took Willow and Fergus some time to get comfy with the cork yoga mat, but now they love chilling on it. Where do your cats like to soak up the sun lately?",
+      "dia_id": "D6:11"
+    },
+    {
+      "text": "Willow loves basking in the living room sunlight, purring contently, while Jasper enjoys the warmth near my new bamboo desk. Where's your cats' favorite relaxation spot these days?",
+      "raw_text": "Willow loves basking in the living room sunlight, purring contently, while Jasper enjoys the warmth near my new bamboo desk. Where's your cats' favorite relaxation spot these days?",
+      "speaker": "Jamie",
+      "clean_text": "Willow loves the sunny living room, purring happily, and Jasper likes hanging out by my bamboo desk. Where do your cats chill these days?",
+      "dia_id": "D6:12"
+    },
+    {
+      "text": "Lately, Willow and Fergus have been basking by the large window. It's their comfort spot on sunny afternoons.[shares a photo of Willow and Fergus lounging by the window]",
+      "raw_text": "Lately, Willow and Fergus have been basking by the large window. It's their comfort spot on sunny afternoons.[shares a photo of Willow and Fergus lounging by the window]",
+      "speaker": "Sarah",
+      "clean_text": "Willow and Fergus have been chilling by the big window lately. They love it there when it's sunny.",
+      "dia_id": "D6:13"
+    },
+    {
+      "text": "Sounds like Willow and Fergus are really making the most of the sunshine! The park looks lovely too—do you go there often for walks?",
+      "raw_text": "Sounds like Willow and Fergus are really making the most of the sunshine! The park looks lovely too—do you go there often for walks?",
+      "speaker": "Jamie",
+      "clean_text": "Looks like Willow and Fergus are really enjoying the sun! The park looks nice—do you go there often for walks?",
+      "dia_id": "D6:14"
+    },
+    {
+      "text": "I'm focused on indoor activities. Showing willow and Fergus the neighborhood from that window becomes comforting and soothing, awinner's subtly nourishes feels magical.",
+      "raw_text": "I'm focused on indoor activities. Showing willow and Fergus the neighborhood from that window becomes comforting and soothing, awinner's subtly nourishes feels magical.",
+      "speaker": "Sarah",
+      "clean_text": "I'm into indoor stuff. Watching Willow and Fergus look outside the window is really comforting and calming; it's got this magical vibe.",
+      "dia_id": "D6:15"
+    },
+    {
+      "text": "Watching your cats' companionship must be serene. I've noticed Willow and Jasper bring similar warmth daily. They're truly magical.",
+      "raw_text": "Watching your cats' companionship must be serene. I've noticed Willow and Jasper bring similar warmth daily. They're truly magical.",
+      "speaker": "Jamie",
+      "clean_text": "Your cats look so peaceful together. Willow and Jasper always make things cozy. They're pretty amazing.",
+      "dia_id": "D6:16"
+    },
+    {
+      "text": "Seeing them together brings a sense of balance and tranquility. Finding harmony with them inspires my yoga practice daily. Do your cats influence your writing too?",
+      "raw_text": "Seeing them together brings a sense of balance and tranquility. Finding harmony with them inspires my yoga practice daily. Do your cats influence your writing too?",
+      "speaker": "Sarah",
+      "clean_text": "Seeing them together feels so calming and balanced. They totally inspire my yoga. Do your cats affect your writing too?",
+      "dia_id": "D6:17"
+    },
+    {
+      "text": "Absolutely, they inspire every page. Jasper lounges nearby, and Willow sometimes paws my screen. Creativity is never far! Do Fergus and Willow attend your mats often?",
+      "raw_text": "Absolutely, they inspire every page. Jasper lounges nearby, and Willow sometimes paws my screen. Creativity is never far! Do Fergus and Willow attend your mats often?",
+      "speaker": "Jamie",
+      "clean_text": "For sure! Jasper and Willow are always around, keeping the creativity flowing. Do Fergus and Willow come to your yoga mats often?",
+      "dia_id": "D6:18"
+    },
+    {
+      "text": "Willow loves to act like a yoga critic, watching me intensely. 💓 Fergus even tries to mimic poses! [shares old photo of Fergus attempting a Downward Dog]",
+      "raw_text": "Willow loves to act like a yoga critic, watching me intensely. 💓 Fergus even tries to mimic poses! [shares old photo of Fergus attempting a Downward Dog]",
+      "speaker": "Sarah",
+      "clean_text": "Willow's my yoga watchdog, always keeping an eye on me. 😂 Fergus even tries to copy the moves!",
+      "dia_id": "D6:19"
+    },
+    {
+      "text": "That's adorable! 🧘‍♀️ How long have you been practicing yoga with your little fur family? Willow and Jasper also make great critics of my writing!",
+      "raw_text": "That's adorable! 🧘‍♀️ How long have you been practicing yoga with your little fur family? Willow and Jasper also make great critics of my writing!",
+      "speaker": "Jamie",
+      "clean_text": "That's so cute! 🧘‍♀️ How long have you been doing yoga with your pets? Willow and Jasper help critique my writing too!",
+      "dia_id": "D6:20"
+    }
+  ],
+  "session_7": [
+    {
+      "text": "[I'm admiring the newly arranged office, including a cozy cat nook for Willow and Jasper.] Attended a content creation webinar last week. The positive feedback encouraged me to expand my blogging area. How's the yoga mentorship progressing with Melodie?",
+      "raw_text": "[I'm admiring the newly arranged office, including a cozy cat nook for Willow and Jasper.] Attended a content creation webinar last week. The positive feedback encouraged me to expand my blogging area. How's the yoga mentorship progressing with Melodie?",
+      "speaker": "Jamie",
+      "clean_text": "I joined a content creation webinar last week. Got good feedback, so I'm thinking of blogging more. How's the yoga thing going with Melodie?",
+      "dia_id": "D7:1"
+    },
+    {
+      "text": "I organized a yoga workshop at Bellwoods Pool today! Collaborating with Melodie is inspiring. How's the blogging journey going?",
+      "raw_text": "I organized a yoga workshop at Bellwoods Pool today! Collaborating with Melodie is inspiring. How's the blogging journey going?",
+      "speaker": "Sarah",
+      "clean_text": "I set up a yoga workshop at Bellwoods Pool today with Melodie. She's awesome to work with! How's blogging going for you?",
+      "dia_id": "D7:2"
+    },
+    {
+      "text": "I rearranged my office today for better blogging flow. Willow and Jasper had fun during it, they're such silly companions![shares a picture of Willow pawing at books on a shelf rearrangement during the blog planning] How's working with cats on your yoga practice?",
+      "raw_text": "I rearranged my office today for better blogging flow. Willow and Jasper had fun during it, they're such silly companions![shares a picture of Willow pawing at books on a shelf rearrangement during the blog planning] How's working with cats on your yoga practice?",
+      "speaker": "Jamie",
+      "clean_text": "I switched up my office today to improve my blogging vibe. Willow and Jasper were super playful while I did it—total goofballs! How's it going doing yoga with your cats around?",
+      "dia_id": "D7:3"
+    },
+    {
+      "text": "Your new office sounds cozy—with company from Willow and Jasper, I'm sure it's never boring! Balancing on one leg is extra fun when my cats try to join in on the mat. Also, that park setting looks so serene, do you often take walks there?",
+      "raw_text": "Your new office sounds cozy—with company from Willow and Jasper, I'm sure it's never boring! Balancing on one leg is extra fun when my cats try to join in on the mat. Also, that park setting looks so serene, do you often take walks there?",
+      "speaker": "Sarah",
+      "clean_text": "Your new office sounds nice! With Willow and Jasper around, it must be fun. Balancing on one leg is a blast with my cats on the mat. The park looks peaceful—do you walk there often?",
+      "dia_id": "D7:4"
+    },
+    {
+      "text": "Actually, I frequently stroll in that park to unwind after a long workday. It's incredibly serene, especially with a good book. [shares a photo of 'The Unbearable Lightness of Being' by Milan Kundera alongside a calm park scene] Have any books inspired your yoga sessions?",
+      "raw_text": "Actually, I frequently stroll in that park to unwind after a long workday. It's incredibly serene, especially with a good book. [shares a photo of 'The Unbearable Lightness of Being' by Milan Kundera alongside a calm park scene] Have any books inspired your yoga sessions?",
+      "speaker": "Jamie",
+      "clean_text": "I often walk in that park to relax after work. It's super peaceful, especially with a good book. Have any books sparked your yoga sessions?",
+      "dia_id": "D7:5"
+    },
+    {
+      "text": "Your walks sound calming! I read 'The Miracle of Mindfulness,' by Thich Nhat Hanh; it inspired my practice. Any book recommendations?",
+      "raw_text": "Your walks sound calming! I read 'The Miracle of Mindfulness,' by Thich Nhat Hanh; it inspired my practice. Any book recommendations?",
+      "speaker": "Sarah",
+      "clean_text": "Your walks sound nice! I read 'The Miracle of Mindfulness' by Thich Nhat Hanh and it inspired me. Got any book suggestions?",
+      "dia_id": "D7:6"
+    },
+    {
+      "text": "'The Untethered Soul' by Michael A. Singer is my latest read—it deeply explores consciousness and mindfulness, definitely worth checking out!",
+      "raw_text": "'The Untethered Soul' by Michael A. Singer is my latest read—it deeply explores consciousness and mindfulness, definitely worth checking out!",
+      "speaker": "Jamie",
+      "clean_text": "I'm reading 'The Untethered Soul' by Michael A. Singer, and it's all about consciousness and mindfulness. Totally recommend it!",
+      "dia_id": "D7:7"
+    },
+    {
+      "text": "Congratulations on your fitness journey, Jamie! Books fuel my soul, especially in yoga practice. How's mindfulness enriching your art?[shares a yoga photo during her workshop]",
+      "raw_text": "Congratulations on your fitness journey, Jamie! Books fuel my soul, especially in yoga practice. How's mindfulness enriching your art?[shares a yoga photo during her workshop]",
+      "speaker": "Sarah",
+      "clean_text": "Congrats on your fitness journey, Jamie! Books really keep me going, especially in yoga. How's mindfulness helping your art?",
+      "dia_id": "D7:8"
+    },
+    {
+      "text": "I love incorporating mindfulness into writing; it offers soul-calming inspiration. What book currently influences your yoga? The session setup looks amazing—where do you usually practice?",
+      "raw_text": "I love incorporating mindfulness into writing; it offers soul-calming inspiration. What book currently influences your yoga? The session setup looks amazing—where do you usually practice?",
+      "speaker": "Jamie",
+      "clean_text": "I love adding mindfulness to writing; it's truly calming. Which book is influencing your yoga right now? The setup looks awesome—where do you usually practice?",
+      "dia_id": "D7:9"
+    },
+    {
+      "text": "'I Am Here Now' by The Mindfulness Project is shaping my practice. I adore home yoga. Do you often write from home?",
+      "raw_text": "'I Am Here Now' by The Mindfulness Project is shaping my practice. I adore home yoga. Do you often write from home?",
+      "speaker": "Sarah",
+      "clean_text": "'I Am Here Now' by The Mindfulness Project is really helping me with yoga. I love doing it at home. Do you write from home too?",
+      "dia_id": "D7:10"
+    },
+    {
+      "text": "Yes, I write at home every day. Creating a peaceful space with my silly cats around sparks creativity and keeps me grounded. What does your home practice look like with your furry helpers?",
+      "raw_text": "Yes, I write at home every day. Creating a peaceful space with my silly cats around sparks creativity and keeps me grounded. What does your home practice look like with your furry helpers?",
+      "speaker": "Jamie",
+      "clean_text": "Yep, I write at home daily. Being with my silly cats boosts my creativity and keeps me chill. How do your furry buddies help with your writing routine?",
+      "dia_id": "D7:11"
+    },
+    {
+      "text": "Since May 21, when I'm writing, Willow and Fergus often cozy up nearby, making the space feel warm and inspiring.[shares a photo of her cats Willow and Fergus lying on a cork yoga mat in a bright room] How have Jasper and Willow been adjusting to your new setup?",
+      "raw_text": "Since May 21, when I'm writing, Willow and Fergus often cozy up nearby, making the space feel warm and inspiring.[shares a photo of her cats Willow and Fergus lying on a cork yoga mat in a bright room] How have Jasper and Willow been adjusting to your new setup?",
+      "speaker": "Sarah",
+      "clean_text": "Since May 21, Willow and Fergus have been hanging out nearby, making the place feel nice and cozy. How are Jasper and Willow liking your new setup?",
+      "dia_id": "D7:12"
+    },
+    {
+      "text": "That sounds comforting! Willow seems to be adjusting to the new space, and Jasper enjoys exploring. How does Fergus get along with Willow and the others?",
+      "raw_text": "That sounds comforting! Willow seems to be adjusting to the new space, and Jasper enjoys exploring. How does Fergus get along with Willow and the others?",
+      "speaker": "Jamie",
+      "clean_text": "That's nice to hear! Looks like Willow's settling in, and Jasper's having fun exploring. How's Fergus getting along with Willow and the rest?",
+      "dia_id": "D7:13"
+    },
+    {
+      "text": "Fergus is adapting well to Willow's antics; they both enjoy sunny window naps together. Ready for your next blogging project?",
+      "raw_text": "Fergus is adapting well to Willow's antics; they both enjoy sunny window naps together. Ready for your next blogging project?",
+      "speaker": "Sarah",
+      "clean_text": "Fergus is getting used to Willow's antics, and both love napping in sunny windows. Ready to start your next blog?",
+      "dia_id": "D7:14"
+    },
+    {
+      "text": "Absolutely! I'm gearing up for a sustainable blogging workshop next month, really diving deep into the passion. How's Melodie supporting your yoga vision?",
+      "raw_text": "Absolutely! I'm gearing up for a sustainable blogging workshop next month, really diving deep into the passion. How's Melodie supporting your yoga vision?",
+      "speaker": "Jamie",
+      "clean_text": "Sure thing! I'm getting ready for a cool blogging workshop next month, totally excited about it. How's Melodie helping with your yoga plans?",
+      "dia_id": "D7:15"
+    },
+    {
+      "text": "Melodie's a great support; we designed a specialized course last Wednesday. Can't wait to launch it soon. How's planning the workshop going?",
+      "raw_text": "Melodie's a great support; we designed a specialized course last Wednesday. Can't wait to launch it soon. How's planning the workshop going?",
+      "speaker": "Sarah",
+      "clean_text": "Melodie's awesome! We put together a cool course last Wednesday. Excited to kick it off soon. How's the workshop planning?",
+      "dia_id": "D7:16"
+    },
+    {
+      "text": "That's so exciting! I finalized the theme and planned engaging content. Any cool ideas for making workshops impactful?[shares a photo of a journal with handwritten notes and drawings on it, highlighting schedule ideas and events]",
+      "raw_text": "That's so exciting! I finalized the theme and planned engaging content. Any cool ideas for making workshops impactful?[shares a photo of a journal with handwritten notes and drawings on it, highlighting schedule ideas and events]",
+      "speaker": "Jamie",
+      "clean_text": "Awesome! I picked a theme and planned some cool stuff. Got any tips to make the workshops pop?",
+      "dia_id": "D7:17"
+    },
+    {
+      "text": "That sounds amazing, Jamie! What theme did you pick, and what ideas are you planning to include? If you need brainstorming help, feel free to ask!",
+      "raw_text": "That sounds amazing, Jamie! What theme did you pick, and what ideas are you planning to include? If you need brainstorming help, feel free to ask!",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! What's your theme and what ideas are you thinking about? Let me know if you need any help brainstorming!",
+      "dia_id": "D7:18"
+    },
+    {
+      "text": "Thanks, Sarah! The theme is sustainable living within blogging, thinking of engaging polls. Mindfulness guides your yoga; how might it help workshops?",
+      "raw_text": "Thanks, Sarah! The theme is sustainable living within blogging, thinking of engaging polls. Mindfulness guides your yoga; how might it help workshops?",
+      "speaker": "Jamie",
+      "clean_text": "Thanks, Sarah! The theme is sustainable living in blogging, and I'm thinking about using some polls. How can mindfulness help your yoga workshops?",
+      "dia_id": "D7:19"
+    },
+    {
+      "text": "Mindfulness keeps things centered and connected, enhancing each move's intention. Any specific sustainable aspects you're focusing on?",
+      "raw_text": "Mindfulness keeps things centered and connected, enhancing each move's intention. Any specific sustainable aspects you're focusing on?",
+      "speaker": "Sarah",
+      "clean_text": "Mindfulness helps you stay focused and intentional with what you do. Are there any eco-friendly things you're working on?",
+      "dia_id": "D7:20"
+    }
+  ],
+  "session_8": [
+    {
+      "text": "I organized a virtual workshop on sustainable blogging recently. It got great feedback! Do you want to see my office setup? ",
+      "raw_text": "I organized a virtual workshop on sustainable blogging recently. It got great feedback! Do you want to see my office setup? ",
+      "speaker": "Jamie",
+      "clean_text": "I recently ran an online workshop on eco-friendly blogging, and it went really well. Wanna see my office setup?",
+      "dia_id": "D8:1"
+    },
+    {
+      "text": "Absolutely, I'd love to see! Perfect timing—I just started conceptualizing an online blog combining swimming and yoga after meeting new swim buddies. Our eco-yoga workshops will launch soon! How was your first one?",
+      "raw_text": "Absolutely, I'd love to see! Perfect timing—I just started conceptualizing an online blog combining swimming and yoga after meeting new swim buddies. Our eco-yoga workshops will launch soon! How was your first one?",
+      "speaker": "Sarah",
+      "clean_text": "Sure, I'd love to check it out! I just started planning a blog on swimming and yoga after meeting new swim friends. We're about to kick off some eco-yoga workshops! How'd your first session go?",
+      "dia_id": "D8:2"
+    },
+    {
+      "text": "Oh, the virtual workshop was fulfilling! It inspired me further. Have you heard of Jasper's blog feature ideas yet? How's yoga journey shaping?",
+      "raw_text": "Oh, the virtual workshop was fulfilling! It inspired me further. Have you heard of Jasper's blog feature ideas yet? How's yoga journey shaping?",
+      "speaker": "Jamie",
+      "clean_text": "The virtual workshop was awesome! It gave me more inspiration. Have you checked out Jasper's blog ideas? How's your yoga going?",
+      "dia_id": "D8:3"
+    },
+    {
+      "text": "I've been mixing new yoga techniques into my home practice, feeling really energized! Excited for the blog. What inspired Jasper's blog ideas?",
+      "raw_text": "I've been mixing new yoga techniques into my home practice, feeling really energized! Excited for the blog. What inspired Jasper's blog ideas?",
+      "speaker": "Sarah",
+      "clean_text": "I've been adding new yoga moves to my home routine and I'm feeling super energized! Can't wait to update the blog. How does Jasper come up with his blog ideas?",
+      "dia_id": "D8:4"
+    },
+    {
+      "text": "It's mostly from his capers! I've integrated the office corner for both content creation and Jasper's antics. [Shares photo of workspace with cat toys, a laptop, and notes scattered]",
+      "raw_text": "It's mostly from his capers! I've integrated the office corner for both content creation and Jasper's antics. [Shares photo of workspace with cat toys, a laptop, and notes scattered]",
+      "speaker": "Jamie",
+      "clean_text": "It's mostly from his capers! I've turned the office corner into a space for creating content and Jasper's antics.",
+      "dia_id": "D8:5"
+    },
+    {
+      "text": "Jasper looks so curious! Does he ever try to 'help' you with your work by pawing at the keyboard? I love the idea of creating content inspired by cat capers. Speaking of inspiration, my swim group’s enthusiasm motivated me to design a blog on swimming and yoga. Who knows what new stories our cats and practices will bring to it!",
+      "raw_text": "Jasper looks so curious! Does he ever try to 'help' you with your work by pawing at the keyboard? I love the idea of creating content inspired by cat capers. Speaking of inspiration, my swim group’s enthusiasm motivated me to design a blog on swimming and yoga. Who knows what new stories our cats and practices will bring to it!",
+      "speaker": "Sarah",
+      "clean_text": "Jasper's always looking so curious! Does he ever try to 'help' with your work by hitting the keyboard? I think it's really fun to make stuff about cat antics. On that note, my swim group's energy pushed me to start a blog on swimming and yoga. Can't wait to see what stories our cats and activities will add!",
+      "dia_id": "D8:6"
+    },
+    {
+      "text": "That's exciting, Sarah! Cats do bring out creativity in unexpected ways. Got tips for crafting a swim-yoga blend?",
+      "raw_text": "That's exciting, Sarah! Cats do bring out creativity in unexpected ways. Got tips for crafting a swim-yoga blend?",
+      "speaker": "Jamie",
+      "clean_text": "Sounds awesome, Sarah! Cats sure spark creativity in cool ways. Got any advice on mixing swimming and yoga?",
+      "dia_id": "D8:7"
+    },
+    {
+      "text": "Yoga enhances breathing techniques, helpful right after a swim session. Include restorative poses for relaxation. Any insights from Jasper's invincible creative spot?",
+      "raw_text": "Yoga enhances breathing techniques, helpful right after a swim session. Include restorative poses for relaxation. Any insights from Jasper's invincible creative spot?",
+      "speaker": "Sarah",
+      "clean_text": "Yoga helps with breathing after swimming. Try some relaxing poses too. Got any ideas from Jasper's creative space?",
+      "dia_id": "D8:8"
+    },
+    {
+      "text": "I added a cozy reading nook next to my desk for downtime inspiration. How do your cats integrate into your yoga practice?",
+      "raw_text": "I added a cozy reading nook next to my desk for downtime inspiration. How do your cats integrate into your yoga practice?",
+      "speaker": "Jamie",
+      "clean_text": "I set up a comfy reading spot by my desk for some chill time. How do your cats join you during yoga?",
+      "dia_id": "D8:9"
+    },
+    {
+      "text": "Fergus and Willow lounge on the mat during Savasana! They're like little yogi companions. Do Jasper and Willow join breaks too?",
+      "raw_text": "Fergus and Willow lounge on the mat during Savasana! They're like little yogi companions. Do Jasper and Willow join breaks too?",
+      "speaker": "Sarah",
+      "clean_text": "Fergus and Willow chill on the mat during Savasana, like little yoga buddies. Do Jasper and Willow hang out during breaks too?",
+      "dia_id": "D8:10"
+    },
+    {
+      "text": "Yes, Jasper and Willow often curl up next to me. They've been my constant company, calming my hectic work routine.",
+      "raw_text": "Yes, Jasper and Willow often curl up next to me. They've been my constant company, calming my hectic work routine.",
+      "speaker": "Jamie",
+      "clean_text": "Yeah, Jasper and Willow often snuggle up with me. They've been my chill buddies during my busy workdays.",
+      "dia_id": "D8:11"
+    },
+    {
+      "text": "I honestly feel like cats just get us—that calm, cozy vibe is everything. During swimming sessions, I've additionally planned some recharging couch stretches since Willow especially enjoys sunny, lazy afternoons. Does Jasper seem to follow sunny spots too? [shares a photo of Fergus and Willow basking in sunlight on the yoga mat, half-curled, tails wrapping like a yin-yang]",
+      "raw_text": "I honestly feel like cats just get us—that calm, cozy vibe is everything. During swimming sessions, I've additionally planned some recharging couch stretches since Willow especially enjoys sunny, lazy afternoons. Does Jasper seem to follow sunny spots too? [shares a photo of Fergus and Willow basking in sunlight on the yoga mat, half-curled, tails wrapping like a yin-yang]",
+      "speaker": "Sarah",
+      "clean_text": "Cats totally get us with their chill vibes. During swim time, I've added some couch stretches to recharge since Willow loves sunny naps. Does Jasper chase sunny spots too?",
+      "dia_id": "D8:12"
+    },
+    {
+      "text": "That's so true! Willow is definitely our sunbathing queen, but Jasper is more of a shadow chaser. Your cats look adorable! Are they all yours?",
+      "raw_text": "That's so true! Willow is definitely our sunbathing queen, but Jasper is more of a shadow chaser. Your cats look adorable! Are they all yours?",
+      "speaker": "Jamie",
+      "clean_text": "Totally! Willow loves soaking up the sun, but Jasper's all about the shadows. Your cats are super cute! Are they all yours?",
+      "dia_id": "D8:13"
+    },
+    {
+      "text": "Those are neighbors' cats joining Willow and Fergus last Friday. The mix always turns our yoga time into kitty yoga fun! Do Jasper's shadow visits inspire new blog posts? [shares a photo of Willow sprawled by a sunny window, soaking in the light on a yoga mat].",
+      "raw_text": "Those are neighbors' cats joining Willow and Fergus last Friday. The mix always turns our yoga time into kitty yoga fun! Do Jasper's shadow visits inspire new blog posts? [shares a photo of Willow sprawled by a sunny window, soaking in the light on a yoga mat].",
+      "speaker": "Sarah",
+      "clean_text": "Those neighbor cats joined Willow and Fergus last Friday, making our yoga time into kitty yoga fun! Do Jasper's shadow visits inspire new blog posts?",
+      "dia_id": "D8:14"
+    },
+    {
+      "text": "Jasper's shadow visits definitely leave a mark on my blog. How do Willow and Fergus respond to unexpected guests like those neighbor cats? 🐾",
+      "raw_text": "Jasper's shadow visits definitely leave a mark on my blog. How do Willow and Fergus respond to unexpected guests like those neighbor cats? 🐾",
+      "speaker": "Jamie",
+      "clean_text": "Jasper's shadow sure shakes things up on my blog. How do Willow and Fergus handle surprise visits from those neighbor cats? 🐾",
+      "dia_id": "D8:15"
+    },
+    {
+      "text": "Last Friday was cozy; Fergus welcomed the surprise visit like an amused host. They snorkel around the mats often, any shades Jasper prefers?",
+      "raw_text": "Last Friday was cozy; Fergus welcomed the surprise visit like an amused host. They snorkel around the mats often, any shades Jasper prefers?",
+      "speaker": "Sarah",
+      "clean_text": "Last Friday was chill; Fergus enjoyed the surprise visit like a happy host. They hang out by the mats a lot, any colors Jasper likes?",
+      "dia_id": "D8:16"
+    },
+    {
+      "text": "Jasper seems fond of blue objects; maybe they remind him of skies he watches from the window. Guessing cats love colors!",
+      "raw_text": "Jasper seems fond of blue objects; maybe they remind him of skies he watches from the window. Guessing cats love colors!",
+      "speaker": "Jamie",
+      "clean_text": "Jasper really likes blue stuff—probably 'cause it makes him think of the sky he looks at through the window. Cats sure do have a thing for colors!",
+      "dia_id": "D8:17"
+    },
+    {
+      "text": "Such individual tastes! Blue reminds me of peaceful waters. Speaking of skies, deep breathing in yoga evokes calm, wouldn't you agree?",
+      "raw_text": "Such individual tastes! Blue reminds me of peaceful waters. Speaking of skies, deep breathing in yoga evokes calm, wouldn't you agree?",
+      "speaker": "Sarah",
+      "clean_text": "Everyone's got their own vibe! Blue makes me think of chill waters. And yeah, yoga breathing is super calming, right?",
+      "dia_id": "D8:18"
+    },
+    {
+      "text": "Nice association there! I find yoga breathing super calming too, especially after a hectic blogging session. Any personal goals for June?",
+      "raw_text": "Nice association there! I find yoga breathing super calming too, especially after a hectic blogging session. Any personal goals for June?",
+      "speaker": "Jamie",
+      "clean_text": "Great connection! Yoga breathing totally chills me out after a busy blogging day. Got any plans for June?",
+      "dia_id": "D8:19"
+    },
+    {
+      "text": "I'm diving into more eco-yoga workshops and diving deep into our swimming group storytelling next month! Any special themes for your blog planned this June?",
+      "raw_text": "I'm diving into more eco-yoga workshops and diving deep into our swimming group storytelling next month! Any special themes for your blog planned this June?",
+      "speaker": "Sarah",
+      "clean_text": "I'm getting into more eco-yoga workshops and joining our swimming group's storytelling next month! Got any cool themes for your blog in June?",
+      "dia_id": "D8:20"
+    }
+  ],
+  "session_9": [
+    {
+      "text": "Starting an online tutorial series for swimming and yoga has been exciting! It made me rethink my routine. How's Jasper lately?",
+      "raw_text": "Starting an online tutorial series for swimming and yoga has been exciting! It made me rethink my routine. How's Jasper lately?",
+      "speaker": "Sarah",
+      "clean_text": "Starting online swimming and yoga tutorials has been awesome! It's got me rethinking my routine. How's Jasper doing?",
+      "dia_id": "D9:1"
+    },
+    {
+      "text": "[Jasper looking adorably guilty, sitting beside a knocked-over pot of soil.] He's still up to his usual antics, yet these moments remind me to savor every little chaos. Speaking of rethinking routines, I'm saving aggressively for early retirement! Started investing seriously since the high-profile campaign offer boosted my potential. What inspired your tutorials, Sarah?",
+      "raw_text": "[Jasper looking adorably guilty, sitting beside a knocked-over pot of soil.] He's still up to his usual antics, yet these moments remind me to savor every little chaos. Speaking of rethinking routines, I'm saving aggressively for early retirement! Started investing seriously since the high-profile campaign offer boosted my potential. What inspired your tutorials, Sarah?",
+      "speaker": "Jamie",
+      "clean_text": "He's still doing his usual thing, and these moments just make me appreciate the craziness. Anyway, I'm really trying to save for early retirement! I got serious about investing after that big campaign offer. By the way, Sarah, what got you into making tutorials?",
+      "dia_id": "D9:2"
+    },
+    {
+      "text": "Starting the podcast with my swim group revealed how people crave practical healthy living tips. Inspires every online project fully!",
+      "raw_text": "Starting the podcast with my swim group revealed how people crave practical healthy living tips. Inspires every online project fully!",
+      "speaker": "Sarah",
+      "clean_text": "Starting the podcast with my swim group showed how much people want simple health tips. It inspires all my online projects!",
+      "dia_id": "D9:3"
+    },
+    {
+      "text": "That's amazing, Sarah! Speaking of projects, I've launched a community initiative on sustainability to collaborate with like-minded individuals. It's fulfilling to see the ripple effect of collaboration and support among bloggers. Would you be interested in joining the initiative and perhaps incorporate yoga practices too? The healing environment aligns well!",
+      "raw_text": "That's amazing, Sarah! Speaking of projects, I've launched a community initiative on sustainability to collaborate with like-minded individuals. It's fulfilling to see the ripple effect of collaboration and support among bloggers. Would you be interested in joining the initiative and perhaps incorporate yoga practices too? The healing environment aligns well!",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! I started a community project on sustainability to work with others who care about it. It's cool to see everyone come together. Do you want to join and maybe add some yoga? It fits perfectly!",
+      "dia_id": "D9:4"
+    },
+    {
+      "text": "I'm thrilled about your sustainability project! I'd love to join. Yoga always brings a harmonious touch to community activities.",
+      "raw_text": "I'm thrilled about your sustainability project! I'd love to join. Yoga always brings a harmonious touch to community activities.",
+      "speaker": "Sarah",
+      "clean_text": "I'm excited about your sustainability project! Count me in. Yoga adds a nice vibe to community stuff.",
+      "dia_id": "D9:5"
+    },
+    {
+      "text": "It's perfect timing to collaborate now, given my early retirement plans! Dreams of traveling motivate me endlessly. Have any new aspirations?",
+      "raw_text": "It's perfect timing to collaborate now, given my early retirement plans! Dreams of traveling motivate me endlessly. Have any new aspirations?",
+      "speaker": "Jamie",
+      "clean_text": "I'm retiring early, so it's a great time to team up! I'm super pumped to travel. Got any new goals?",
+      "dia_id": "D9:6"
+    },
+    {
+      "text": "This month, I aim to deepen my yoga practice and explore meditation. Want to join a meditation session soon?",
+      "raw_text": "This month, I aim to deepen my yoga practice and explore meditation. Want to join a meditation session soon?",
+      "speaker": "Sarah",
+      "clean_text": "This month, I'm working on getting better at yoga and trying out meditation. Want to join a meditation session soon?",
+      "dia_id": "D9:7"
+    },
+    {
+      "text": "Absolutely, I'd love to join. Meditation sounds wonderful for finding inner peace amidst life's busyness.💭 Do you prefer virtual sessions?",
+      "raw_text": "Absolutely, I'd love to join. Meditation sounds wonderful for finding inner peace amidst life's busyness.💭 Do you prefer virtual sessions?",
+      "speaker": "Jamie",
+      "clean_text": "Sure, I'd love to join! Meditation sounds great for some chill time in life's chaos.💭 Are you cool with virtual sessions?",
+      "dia_id": "D9:8"
+    },
+    {
+      "text": "Virtual sessions are perfect!😊 Balancing work and goals can be intense. [shares a serene corner of her home perfect for yoga or meditation, with candles and plants.] When I meditate here, I feel centered. When's a good time for your first session?",
+      "raw_text": "Virtual sessions are perfect!😊 Balancing work and goals can be intense. [shares a serene corner of her home perfect for yoga or meditation, with candles and plants.] When I meditate here, I feel centered. When's a good time for your first session?",
+      "speaker": "Sarah",
+      "clean_text": "Virtual sessions rock! 😊 Work and goals can get crazy. Meditating here chills me out. When's good for your first session?",
+      "dia_id": "D9:9"
+    },
+    {
+      "text": "That setup looks so calming! 😊 I'm new to meditation—do you have any tips for getting started? How about next Friday for our first session? I'll share patience practice affirmations in return!",
+      "raw_text": "That setup looks so calming! 😊 I'm new to meditation—do you have any tips for getting started? How about next Friday for our first session? I'll share patience practice affirmations in return!",
+      "speaker": "Jamie",
+      "clean_text": "Your meditation setup is super chill! 😊 I'm just starting out—got any beginner tips? How about we start next Friday? I can share some patience affirmations!",
+      "dia_id": "D9:10"
+    },
+    {
+      "text": "I'm glad you like the setup! 🕯️ For beginners, focussing on breathing deeply really helps. I'm game for Friday, and patience affirmations sound perfect!",
+      "raw_text": "I'm glad you like the setup! 🕯️ For beginners, focussing on breathing deeply really helps. I'm game for Friday, and patience affirmations sound perfect!",
+      "speaker": "Sarah",
+      "clean_text": "Glad you like it! 🕯️ Starting with deep breaths is great for beginners. Friday works for me, and patience affirmations sound awesome!",
+      "dia_id": "D9:11"
+    },
+    {
+      "text": "Practicing deep breaths sounds perfect. I'll prepare a cozy corner at home and share an affirmation next week![shares a photo of a cozy nook with Willow curled up on a cushioned chair]",
+      "raw_text": "Practicing deep breaths sounds perfect. I'll prepare a cozy corner at home and share an affirmation next week![shares a photo of a cozy nook with Willow curled up on a cushioned chair]",
+      "speaker": "Jamie",
+      "clean_text": "Deep breaths sound great! I'll set up a comfy spot at home and share an affirmation next week!",
+      "dia_id": "D9:12"
+    },
+    {
+      "text": "That sounds lovely, Jamie! What kind of affirmations do you like to use? We can integrate them into our Friday session. You know, starting the podcast really sparked this creative journey for me. 🎙️ How's your community project's reaction been? [END]",
+      "raw_text": "That sounds lovely, Jamie! What kind of affirmations do you like to use? We can integrate them into our Friday session. You know, starting the podcast really sparked this creative journey for me. 🎙️ How's your community project's reaction been? [END]",
+      "speaker": "Sarah",
+      "clean_text": "That sounds lovely, Jamie! What kind of affirmations do you like to use? We can integrate them into our Friday session. You know, starting the podcast really sparked this creative journey for me. 🎙️ How's your community project's reaction been? ",
+      "dia_id": "D9:13"
+    },
+    {
+      "text": "People love the community project! I feel fulfilled supporting others. Let's infuse this session with \"practice patience\" affirmations! [shares animated photo of Willow affectionately interrupting workbook creation with paw prints]. What creative doors did the podcast open for you?",
+      "raw_text": "People love the community project! I feel fulfilled supporting others. Let's infuse this session with \"practice patience\" affirmations! [shares animated photo of Willow affectionately interrupting workbook creation with paw prints]. What creative doors did the podcast open for you?",
+      "speaker": "Jamie",
+      "clean_text": "People are really into the community project! Helping out feels awesome. Let's bring some \"practice patience\" vibes to this session. How did the podcast inspire you?",
+      "dia_id": "D9:14"
+    },
+    {
+      "text": "That's wonderful to hear, Jamie! Community projects can indeed be so fulfilling. The idea of \"practice patience\" is so crucial, especially in today's fast-paced world. I listened to the latest podcast episode last night, and it really made me reflect on my own approach to challenges. By the way, what's the book you're working on? It looks like a creative project you have going on there!",
+      "raw_text": "That's wonderful to hear, Jamie! Community projects can indeed be so fulfilling. The idea of \"practice patience\" is so crucial, especially in today's fast-paced world. I listened to the latest podcast episode last night, and it really made me reflect on my own approach to challenges. By the way, what's the book you're working on? It looks like a creative project you have going on there!",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! Community projects are super rewarding. \"Practice patience\" is key, especially now with everything moving so fast. I checked out the new podcast episode last night, and it got me thinking about how I handle tough stuff. By the way, what's your book about? Looks like a cool project!",
+      "dia_id": "D9:15"
+    },
+    {
+      "text": "The book is about using creativity to find joy in everyday tasks.⬇️ [shares a photo of a peaceful desk setup] When did podcasting start sparking creativity in you?",
+      "raw_text": "The book is about using creativity to find joy in everyday tasks.⬇️ [shares a photo of a peaceful desk setup] When did podcasting start sparking creativity in you?",
+      "speaker": "Jamie",
+      "clean_text": "The book's about finding joy in daily stuff by being creative. When did podcasting start making you feel creative?",
+      "dia_id": "D9:16"
+    },
+    {
+      "text": "Podcasting made me feel creative when listeners sent feedback on episode ideas last Friday. Their new perspectives boosted my imagination![END]",
+      "raw_text": "Podcasting made me feel creative when listeners sent feedback on episode ideas last Friday. Their new perspectives boosted my imagination![END]",
+      "speaker": "Sarah",
+      "clean_text": "Podcasting made me feel creative when listeners sent feedback on episode ideas last Friday. Their new perspectives boosted my imagination!",
+      "dia_id": "D9:17"
+    },
+    {
+      "text": "That's wonderful, Sarah! I'm inspired by how feedback boosts creativity.  Community projects ignite collaboration positivity. How did yoga shape your mindset recently?",
+      "raw_text": "That's wonderful, Sarah! I'm inspired by how feedback boosts creativity.  Community projects ignite collaboration positivity. How did yoga shape your mindset recently?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! Feedback really helps creativity, and community projects are great for collaboration. How's yoga been affecting your mindset lately?",
+      "dia_id": "D9:18"
+    },
+    {
+      "text": "Yoga's impact on my mindset has been transformative. My focus never wavers, even amid work chaos. It's calming. Curious how your travel dreams interlace with this newfound creativity? 😊",
+      "raw_text": "Yoga's impact on my mindset has been transformative. My focus never wavers, even amid work chaos. It's calming. Curious how your travel dreams interlace with this newfound creativity? 😊",
+      "speaker": "Sarah",
+      "clean_text": "Yoga has totally changed how I think. I'm super focused, even when work gets crazy, and it's really calming. How do you think your travel dreams fit with this new creativity you've found? 😊",
+      "dia_id": "D9:19"
+    },
+    {
+      "text": "Balancing creativity and travel is exciting! I want to bring fresh ideas from experiences. Seen any inspiration floating around lately? [shares a photo of a suitcase with travel guidebooks]",
+      "raw_text": "Balancing creativity and travel is exciting! I want to bring fresh ideas from experiences. Seen any inspiration floating around lately? [shares a photo of a suitcase with travel guidebooks]",
+      "speaker": "Jamie",
+      "clean_text": "Balancing creativity and travel is awesome! I hope to get new ideas from my adventures. Seen anything inspiring lately?",
+      "dia_id": "D9:20"
+    }
+  ],
+  "session_10": [
+    {
+      "text": "Hey, Sarah! A little update — a big influencer featured my blog last Friday! It's overwhelming but exciting to see the response. How's your podcast going?",
+      "raw_text": "Hey, Sarah! A little update — a big influencer featured my blog last Friday! It's overwhelming but exciting to see the response. How's your podcast going?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! Just wanted to share that a big influencer shouted out my blog last Friday. It's been crazy but super exciting! How's your podcast doing?",
+      "dia_id": "D10:1"
+    },
+    {
+      "text": "That's amazing, Jamie! My podcast got a wellness episode offer last Sunday; feeling thrilled and grateful! How's Jasper?",
+      "raw_text": "That's amazing, Jamie! My podcast got a wellness episode offer last Sunday; feeling thrilled and grateful! How's Jasper?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! My podcast got a wellness episode offer last Sunday. I'm so excited! How's Jasper?",
+      "dia_id": "D10:2"
+    },
+    {
+      "text": "Jasper is great! I wish you could see how he lounges on my work papers, distracting me sometimes. [shares a photo of Jasper sprawled on the desk with papers around] By the way, I recently began drafting a book about my financial independence and sustainable living journey. What exciting things have you been achieving lately?",
+      "raw_text": "Jasper is great! I wish you could see how he lounges on my work papers, distracting me sometimes. [shares a photo of Jasper sprawled on the desk with papers around] By the way, I recently began drafting a book about my financial independence and sustainable living journey. What exciting things have you been achieving lately?",
+      "speaker": "Jamie",
+      "clean_text": "Jasper's awesome! He likes to chill on my work stuff and it can be a bit distracting. Oh, and I started writing a book about how I'm living sustainably and managing my money. What's new and exciting with you?",
+      "dia_id": "D10:3"
+    },
+    {
+      "text": "My yoga classes at Bellwoods Pool started last Friday. It's exhilarating! That's so cute! How's the writing process going for you?",
+      "raw_text": "My yoga classes at Bellwoods Pool started last Friday. It's exhilarating! That's so cute! How's the writing process going for you?",
+      "speaker": "Sarah",
+      "clean_text": "Started yoga at Bellwoods Pool last week—it's awesome! How's writing coming along for you?",
+      "dia_id": "D10:4"
+    },
+    {
+      "text": "The book is coming along well; I shared my blog experiences in a Q&A session yesterday it helped shape my ideas! Here's a pic of my cozy workspace with Willow the cat often joining me. [This photo shows Willow lounging on a wooden table beside a laptop opened to a blog post.] How are you handling yoga with your busy podcast schedule?",
+      "raw_text": "The book is coming along well; I shared my blog experiences in a Q&A session yesterday it helped shape my ideas! Here's a pic of my cozy workspace with Willow the cat often joining me. [This photo shows Willow lounging on a wooden table beside a laptop opened to a blog post.] How are you handling yoga with your busy podcast schedule?",
+      "speaker": "Jamie",
+      "clean_text": "The book's going great! Yesterday's Q&A on my blog was super useful for ideas. Check out my chill workspace with Willow the cat—she loves hanging out. How's yoga going with your packed podcast schedule?",
+      "dia_id": "D10:5"
+    },
+    {
+      "text": "I'm teaching at Bellwoods Pool and receiving private yoga session requests! Podcast planning's hectic, but rewarding. ",
+      "raw_text": "I'm teaching at Bellwoods Pool and receiving private yoga session requests! Podcast planning's hectic, but rewarding. ",
+      "speaker": "Sarah",
+      "clean_text": "I'm teaching at Bellwoods Pool and getting some private yoga session requests! Planning the podcast is crazy busy, but worth it.",
+      "dia_id": "D10:6"
+    },
+    {
+      "text": "You've always balanced your passion projects well, Sarah! Willow brought levity during the Q&A yesterday. [shares a photo of Willow curled up on a small desk with several books nearby]. Do you plan to record your wellness episode soon?",
+      "raw_text": "You've always balanced your passion projects well, Sarah! Willow brought levity during the Q&A yesterday. [shares a photo of Willow curled up on a small desk with several books nearby]. Do you plan to record your wellness episode soon?",
+      "speaker": "Jamie",
+      "clean_text": "You're great at balancing your projects, Sarah! Willow made the Q&A fun yesterday. Are you planning to record your wellness episode soon?",
+      "dia_id": "D10:7"
+    },
+    {
+      "text": "Thanks, Jamie! That photo of Willow is adorable—she's such a natural in front of the camera. I'm planning to record my wellness episode next Thursday, fingers crossed it turns out well! Any tips on making it engaging?",
+      "raw_text": "Thanks, Jamie! That photo of Willow is adorable—she's such a natural in front of the camera. I'm planning to record my wellness episode next Thursday, fingers crossed it turns out well! Any tips on making it engaging?",
+      "speaker": "Sarah",
+      "clean_text": "Thanks, Jamie! That pic of Willow is super cute—she’s a natural! I'm set to record my wellness episode next Thursday. Got any tips on making it fun?",
+      "dia_id": "D10:8"
+    },
+    {
+      "text": "Integrate moments of humor and storytelling into your episode. Willow's playful interruptions inspire me too. Have any podcasting rituals?",
+      "raw_text": "Integrate moments of humor and storytelling into your episode. Willow's playful interruptions inspire me too. Have any podcasting rituals?",
+      "speaker": "Jamie",
+      "clean_text": "Add some jokes and stories to your episode. Willow's funny interruptions inspire me. Do you have any podcasting routines?",
+      "dia_id": "D10:9"
+    },
+    {
+      "text": "Yoga and swimming inspire routines. Picture how calming my yoga mat from last Tuesday's class made recording podcast ideas easier. [shares a photo of a blue yoga mat on a wooden floor in a cozy room]",
+      "raw_text": "Yoga and swimming inspire routines. Picture how calming my yoga mat from last Tuesday's class made recording podcast ideas easier. [shares a photo of a blue yoga mat on a wooden floor in a cozy room]",
+      "speaker": "Sarah",
+      "clean_text": "Yoga and swimming shake up your routine. That chill yoga session from last Tuesday got me loads of podcast ideas.",
+      "dia_id": "D10:10"
+    },
+    {
+      "text": "That's awesome, Sarah! What kind of podcast ideas did you come up with after your yoga session? Last Friday's shout-out really helped my blog grow!",
+      "raw_text": "That's awesome, Sarah! What kind of podcast ideas did you come up with after your yoga session? Last Friday's shout-out really helped my blog grow!",
+      "speaker": "Jamie",
+      "clean_text": "Great, Sarah! What podcast ideas popped up after your yoga? That shout-out last Friday really boosted my blog!",
+      "dia_id": "D10:11"
+    },
+    {
+      "text": "I've found joy in discussing mindfulness, listener interactions led to exploring topics like stress management in everyday lives. Do you plan travel upcoming?",
+      "raw_text": "I've found joy in discussing mindfulness, listener interactions led to exploring topics like stress management in everyday lives. Do you plan travel upcoming?",
+      "speaker": "Sarah",
+      "clean_text": "I love chatting about mindfulness and how we can use it to handle stress in daily life. Got any travel plans coming up?",
+      "dia_id": "D10:12"
+    },
+    {
+      "text": "Yes, Sarah! I want to travel next year after my financial independence book and experiences with sustainable living are published. Placeholder trips for now, but it feels possible! Why did you choose mindfulness for discussions on stress?[shares an image of her vision board with passport and the word 'Travel' underlined twice]",
+      "raw_text": "Yes, Sarah! I want to travel next year after my financial independence book and experiences with sustainable living are published. Placeholder trips for now, but it feels possible! Why did you choose mindfulness for discussions on stress?[shares an image of her vision board with passport and the word 'Travel' underlined twice]",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! I want to travel next year once my money book and green living stuff are out. Just dreaming for now, but it seems doable! Why'd you pick mindfulness to talk about stress?",
+      "dia_id": "D10:13"
+    },
+    {
+      "text": "Hey Jamie! What great dreams! Mindfulness truly grounds me, especially juggling private yoga requests. Got any destinations on your bucket list?",
+      "raw_text": "Hey Jamie! What great dreams! Mindfulness truly grounds me, especially juggling private yoga requests. Got any destinations on your bucket list?",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie! Awesome dreams! Meditation really keeps me centered, especially with all the yoga requests. Got any places you want to visit?",
+      "dia_id": "D10:14"
+    },
+    {
+      "text": "I'd love to visit eco-friendly places like Iceland—endless beauty and sustainability. Got any recommendations for calm retreats or stays?",
+      "raw_text": "I'd love to visit eco-friendly places like Iceland—endless beauty and sustainability. Got any recommendations for calm retreats or stays?",
+      "speaker": "Jamie",
+      "clean_text": "I'd love to visit eco-friendly spots like Iceland—beautiful and sustainable. Got any chill places to stay?",
+      "dia_id": "D10:15"
+    },
+    {
+      "text": "Talk to me next year when your book work wraps—I know cozy retreats for stressed folks! Got themes for your blog?",
+      "raw_text": "Talk to me next year when your book work wraps—I know cozy retreats for stressed folks! Got themes for your blog?",
+      "speaker": "Sarah",
+      "clean_text": "Let's chat next year when you finish your book—I know relaxing spots for when you're stressed! Got any ideas for your blog?",
+      "dia_id": "D10:16"
+    },
+    {
+      "text": "I've got themed posts planned—diving deeper into sustainable habits. What part of your podcast you excited on next Thursday?[shares a photo of a colorful journal with post-it notes and pen, where plans for blogging ideas are jotted down]",
+      "raw_text": "I've got themed posts planned—diving deeper into sustainable habits. What part of your podcast you excited on next Thursday?[shares a photo of a colorful journal with post-it notes and pen, where plans for blogging ideas are jotted down]",
+      "speaker": "Jamie",
+      "clean_text": "I’m planning some themed posts about sustainable habits. What's got you excited about your podcast next Thursday?",
+      "dia_id": "D10:17"
+    },
+    {
+      "text": "That sounds like a fantastic theme for your posts, Jamie! Looking forward to sustainable living tips. Eco-friendly pens sound interesting. My podcast will feature a yoga expert integrating yoga into busy lifestyles. [END]",
+      "raw_text": "That sounds like a fantastic theme for your posts, Jamie! Looking forward to sustainable living tips. Eco-friendly pens sound interesting. My podcast will feature a yoga expert integrating yoga into busy lifestyles. [END]",
+      "speaker": "Sarah",
+      "clean_text": "That sounds like a fantastic theme for your posts, Jamie! Looking forward to sustainable living tips. Eco-friendly pens sound interesting. My podcast will feature a yoga expert integrating yoga into busy lifestyles. ",
+      "dia_id": "D10:18"
+    },
+    {
+      "text": "Sounds like a thriving journey! By the way, Willow enjoys supervising my writing sessions. Do your cats keep you company during busy days? [shares a photo of her cat Willow sitting on a chair with papers scattered around]",
+      "raw_text": "Sounds like a thriving journey! By the way, Willow enjoys supervising my writing sessions. Do your cats keep you company during busy days? [shares a photo of her cat Willow sitting on a chair with papers scattered around]",
+      "speaker": "Jamie",
+      "clean_text": "Sounds like a fun trip! By the way, Willow likes to hang out while I write. Do your cats chill with you when you're busy?",
+      "dia_id": "D10:19"
+    },
+    {
+      "text": "Willow looks so adorable and relaxed! Fergus usually plots while I work. How do you balance blog efforts with furry friends? [END]",
+      "raw_text": "Willow looks so adorable and relaxed! Fergus usually plots while I work. How do you balance blog efforts with furry friends? [END]",
+      "speaker": "Sarah",
+      "clean_text": "Willow looks so adorable and relaxed! Fergus usually plots while I work. How do you balance blog efforts with furry friends? ",
+      "dia_id": "D10:20"
+    }
+  ],
+  "session_11": [
+    {
+      "text": "I've gotten incredible feedback on my yoga teaching style! Last Wednesday, even my new swimming friends joined in. How's your current project going?",
+      "raw_text": "I've gotten incredible feedback on my yoga teaching style! Last Wednesday, even my new swimming friends joined in. How's your current project going?",
+      "speaker": "Sarah",
+      "clean_text": "Got some cool feedback on my yoga teaching! Even my swimming friends joined last Wednesday. How's your project going?",
+      "dia_id": "D11:1"
+    },
+    {
+      "text": "Sarah, that's fantastic news! My sustainable living project got featured in a popular magazine yesterday; it's been so exciting!",
+      "raw_text": "Sarah, that's fantastic news! My sustainable living project got featured in a popular magazine yesterday; it's been so exciting!",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah, guess what? My eco-project made it into a magazine yesterday—I'm super excited!",
+      "dia_id": "D11:2"
+    },
+    {
+      "text": "That's fantastic, Jamie! Yesterday, I hosted a workshop about blending yoga with swimming, elevating holistic wellbeing. Have magazine features shaped up your community project ideas?",
+      "raw_text": "That's fantastic, Jamie! Yesterday, I hosted a workshop about blending yoga with swimming, elevating holistic wellbeing. Have magazine features shaped up your community project ideas?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! I did a workshop mixing yoga and swimming yesterday. Are the magazine articles helping with your project ideas?",
+      "dia_id": "D11:3"
+    },
+    {
+      "text": "With the magazine feature, I've decided to offer workshops next month about starting sustainable blogs. It feels fulfilling! What's new with yoga?",
+      "raw_text": "With the magazine feature, I've decided to offer workshops next month about starting sustainable blogs. It feels fulfilling! What's new with yoga?",
+      "speaker": "Jamie",
+      "clean_text": "I'm excited to start offering workshops next month on creating sustainable blogs. What's new with yoga?",
+      "dia_id": "D11:4"
+    },
+    {
+      "text": "Your workshop sounds great! Last Friday, I got awesome feedback from students about my teaching style. Have any article bits sparked new workshop ideas?",
+      "raw_text": "Your workshop sounds great! Last Friday, I got awesome feedback from students about my teaching style. Have any article bits sparked new workshop ideas?",
+      "speaker": "Sarah",
+      "clean_text": "Your workshop sounds awesome! Last Friday, students gave me great feedback on my teaching. Any cool article bits giving you new workshop ideas?",
+      "dia_id": "D11:5"
+    },
+    {
+      "text": "Congrats on the feedback! The magazine article has sparked new workshop concepts. Here's a snippet of an excited me planning. [shares a photo of myself surrounded by a calendar with workshop dates marked and notebooks full of ideas]",
+      "raw_text": "Congrats on the feedback! The magazine article has sparked new workshop concepts. Here's a snippet of an excited me planning. [shares a photo of myself surrounded by a calendar with workshop dates marked and notebooks full of ideas]",
+      "speaker": "Jamie",
+      "clean_text": "Congrats on the feedback! The magazine article inspired new workshop ideas. Here's a sneak peek of me planning.",
+      "dia_id": "D11:6"
+    },
+    {
+      "text": "That's awesome, Jamie! What new workshop ideas are you planning? I'm curious to hear more about how you were inspired by the article.",
+      "raw_text": "That's awesome, Jamie! What new workshop ideas are you planning? I'm curious to hear more about how you were inspired by the article.",
+      "speaker": "Sarah",
+      "clean_text": "That's great, Jamie! Got any new workshop ideas? Curious to know what sparked your inspiration from the article.",
+      "dia_id": "D11:7"
+    },
+    {
+      "text": "The article's focus on digital platforms for eco-communities gave me ideas. I'll highlight them in my workshops. Plans for next Friday?",
+      "raw_text": "The article's focus on digital platforms for eco-communities gave me ideas. I'll highlight them in my workshops. Plans for next Friday?",
+      "speaker": "Jamie",
+      "clean_text": "The article talked about using digital tools for eco-communities and it sparked some ideas for my workshops. Are we meeting next Friday?",
+      "dia_id": "D11:8"
+    },
+    {
+      "text": "Next Friday works for me! We could plan our collaboration. By the way, my workshop is helping me create exciting beginner classes for Bellwoods. Want to see photos?",
+      "raw_text": "Next Friday works for me! We could plan our collaboration. By the way, my workshop is helping me create exciting beginner classes for Bellwoods. Want to see photos?",
+      "speaker": "Sarah",
+      "clean_text": "Next Friday is good for me! We can plan more. Oh, and my workshop is helping me make some cool beginner classes for Bellwoods. Want to see some pics?",
+      "dia_id": "D11:9"
+    },
+    {
+      "text": "Sure, I'd love to see the workshop pics! Here's one idea: creating green content strategies. Ready to collaborate next Friday!",
+      "raw_text": "Sure, I'd love to see the workshop pics! Here's one idea: creating green content strategies. Ready to collaborate next Friday!",
+      "speaker": "Jamie",
+      "clean_text": "Can't wait to see the workshop pics! How about working on green content strategies? Let's team up next Friday!",
+      "dia_id": "D11:10"
+    },
+    {
+      "text": "Definitely, working on green content strategies sounds perfect. [Shares a photo of the workshop setup] Here's how it looked during a session.",
+      "raw_text": "Definitely, working on green content strategies sounds perfect. [Shares a photo of the workshop setup] Here's how it looked during a session.",
+      "speaker": "Sarah",
+      "clean_text": "Sure, working on green content strategies sounds great. Here's how it looked in a session.",
+      "dia_id": "D11:11"
+    },
+    {
+      "text": "Looks like a productive session! How do you integrate green strategies into your marketing campaigns? Are there key moments you've remembered?",
+      "raw_text": "Looks like a productive session! How do you integrate green strategies into your marketing campaigns? Are there key moments you've remembered?",
+      "speaker": "Jamie",
+      "clean_text": "Great session! How do you add green tactics to your marketing? Any memorable highlights?",
+      "dia_id": "D11:12"
+    },
+    {
+      "text": "Recently, my yoga students sparked the idea of integrating mindfulness in marketing. Challenges appeared, but their creative input was rewarding! How's article planning going?",
+      "raw_text": "Recently, my yoga students sparked the idea of integrating mindfulness in marketing. Challenges appeared, but their creative input was rewarding! How's article planning going?",
+      "speaker": "Sarah",
+      "clean_text": "My yoga students got me thinking about using mindfulness in marketing. It was tricky, but their ideas were super helpful! How's planning the article going?",
+      "dia_id": "D11:13"
+    },
+    {
+      "text": "My planning's going well! Inspired to mix storytelling with impact and engage more people next month. Want to brainstorm ideas?",
+      "raw_text": "My planning's going well! Inspired to mix storytelling with impact and engage more people next month. Want to brainstorm ideas?",
+      "speaker": "Jamie",
+      "clean_text": "Planning’s great! Thinking of blending storytelling with impact to reach more folks next month. Up for brainstorming?",
+      "dia_id": "D11:14"
+    },
+    {
+      "text": "Perfect timing, Jamie! I really love blending stories with impact. Let's brainstorm next Friday during our meet. Counting days already!",
+      "raw_text": "Perfect timing, Jamie! I really love blending stories with impact. Let's brainstorm next Friday during our meet. Counting days already!",
+      "speaker": "Sarah",
+      "clean_text": "Great timing, Jamie! I love mixing impactful stories. Let's brainstorm next Friday at our meeting. Can't wait!",
+      "dia_id": "D11:15"
+    },
+    {
+      "text": "For sure! Combining different storytelling techniques could boost engagement. I've started sketching transition plots for topics. I'll bring them next Friday!",
+      "raw_text": "For sure! Combining different storytelling techniques could boost engagement. I've started sketching transition plots for topics. I'll bring them next Friday!",
+      "speaker": "Jamie",
+      "clean_text": "Sure thing! Mixing up storytelling techniques can help keep people interested. I’ve started working on some transition plots for topics and will bring them next Friday!",
+      "dia_id": "D11:16"
+    },
+    {
+      "text": "Do you have any strategies for blending storytelling with sustainability messages? I'm curious about your transition plots!",
+      "raw_text": "Do you have any strategies for blending storytelling with sustainability messages? I'm curious about your transition plots!",
+      "speaker": "Sarah",
+      "clean_text": "Got any tips for mixing storytelling with sustainability? I'd love to hear about your transition plots!",
+      "dia_id": "D11:17"
+    },
+    {
+      "text": "Absolutely! Start with relatable stories, linking basic ecology concepts. Those personal journeys make sustainability tangible. Willow, inspired some storytelling![shares a photo of Willow lying on a book]",
+      "raw_text": "Absolutely! Start with relatable stories, linking basic ecology concepts. Those personal journeys make sustainability tangible. Willow, inspired some storytelling![shares a photo of Willow lying on a book]",
+      "speaker": "Jamie",
+      "clean_text": "Sure thing! Kick off with relatable stories that tie in basic ecology. Those personal tales make sustainability real. Willow kicked off some cool storytelling!",
+      "dia_id": "D11:18"
+    },
+    {
+      "text": "That sounds like a fantastic idea, Jamie! Personal stories really do make a difference in connecting with others. Is that spot under the tree where you go for your gentle strolls?",
+      "raw_text": "That sounds like a fantastic idea, Jamie! Personal stories really do make a difference in connecting with others. Is that spot under the tree where you go for your gentle strolls?",
+      "speaker": "Sarah",
+      "clean_text": "Great idea, Jamie! Sharing personal stories is awesome for connecting with people. Is that spot under the tree where you usually go for a walk?",
+      "dia_id": "D11:19"
+    },
+    {
+      "text": "Your yoga-inspired friends in the Community Project can join too! Willow usually finds that tree cozy, perfect place for stories. [END]",
+      "raw_text": "Your yoga-inspired friends in the Community Project can join too! Willow usually finds that tree cozy, perfect place for stories. [END]",
+      "speaker": "Jamie",
+      "clean_text": "Your yoga-inspired friends in the Community Project can join too! Willow usually finds that tree cozy, perfect place for stories. ",
+      "dia_id": "D11:20"
+    }
+  ],
+  "session_12": [
+    {
+      "text": "Hey Jamie, the post-feedback result invigorated my classes at Bellwoods Pool, prompting podcast talks about evolving wellness routines. Do you think narrative deserves newfound freedom?",
+      "raw_text": "Hey Jamie, the post-feedback result invigorated my classes at Bellwoods Pool, prompting podcast talks about evolving wellness routines. Do you think narrative deserves newfound freedom?",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie, the feedback really boosted my classes at Bellwoods Pool, and now there's talk about wellness routines on podcasts. Do you think we should tell our stories in new ways?",
+      "dia_id": "D12:1"
+    },
+    {
+      "text": "Absolutely, Sarah. Besides that, my book pre-orders increased after my podcast appearance last Friday! [shares a photo of a draft book cover with ocean waves].",
+      "raw_text": "Absolutely, Sarah. Besides that, my book pre-orders increased after my podcast appearance last Friday! [shares a photo of a draft book cover with ocean waves].",
+      "speaker": "Jamie",
+      "clean_text": "Definitely, Sarah. Plus, my book pre-orders went up after I was on that podcast last Friday!",
+      "dia_id": "D12:2"
+    },
+    {
+      "text": "That's amazing, Jamie! What was the main topic of the podcast, and do you think it helped reach a new audience for your book? Seeing your success inspires me, too—I just got offered to partner with a local yoga studio!",
+      "raw_text": "That's amazing, Jamie! What was the main topic of the podcast, and do you think it helped reach a new audience for your book? Seeing your success inspires me, too—I just got offered to partner with a local yoga studio!",
+      "speaker": "Sarah",
+      "clean_text": "Wow, Jamie! What was the podcast about, and did it help with your book? Your success is motivating—I just got a chance to work with a local yoga studio!",
+      "dia_id": "D12:3"
+    },
+    {
+      "text": "That's fantastic, Sarah! Sharing my journey on financial independence and sustainable living gave me the push I needed. Working with a yoga studio sounds like a great opportunity. How do you feel about it?",
+      "raw_text": "That's fantastic, Sarah! Sharing my journey on financial independence and sustainable living gave me the push I needed. Working with a yoga studio sounds like a great opportunity. How do you feel about it?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! Sharing my story on money and eco-friendly life gave me the boost I needed. Joining a yoga studio sounds cool. What do you think?",
+      "dia_id": "D12:4"
+    },
+    {
+      "text": "It feels like a dream come true, Jamie. Collaborating with the studio boosts my credentials; Saturday yoga sessions have never been so enriching!",
+      "raw_text": "It feels like a dream come true, Jamie. Collaborating with the studio boosts my credentials; Saturday yoga sessions have never been so enriching!",
+      "speaker": "Sarah",
+      "clean_text": "Wow, Jamie, it's like a dream! Working with the studio is awesome for my resume, and Saturday yoga is way more fun now!",
+      "dia_id": "D12:5"
+    },
+    {
+      "text": "Have you considered hosting a special Saturday yoga workshop yourself? It could attract mindful participants like us!",
+      "raw_text": "Have you considered hosting a special Saturday yoga workshop yourself? It could attract mindful participants like us!",
+      "speaker": "Jamie",
+      "clean_text": "How about running your own Saturday yoga workshop? You might get people like us interested!",
+      "dia_id": "D12:6"
+    },
+    {
+      "text": "I love the idea of Saturday workshops, Jamie! By the way, I organized a community wellness event yesterday at Bellwoods Pool. [shares a photo of Bellwoods Pool filled with yoga mats and people in swimsuits] Would you be up for joining a future one like that?",
+      "raw_text": "I love the idea of Saturday workshops, Jamie! By the way, I organized a community wellness event yesterday at Bellwoods Pool. [shares a photo of Bellwoods Pool filled with yoga mats and people in swimsuits] Would you be up for joining a future one like that?",
+      "speaker": "Sarah",
+      "clean_text": "I think Saturday workshops are awesome, Jamie! I set up a wellness event at Bellwoods Pool yesterday. Want to join one next time?",
+      "dia_id": "D12:7"
+    },
+    {
+      "text": "That sounds great, Sarah! I’d love to learn more about the wellness event. Also, those phone cases look awesome—where did you get them?",
+      "raw_text": "That sounds great, Sarah! I’d love to learn more about the wellness event. Also, those phone cases look awesome—where did you get them?",
+      "speaker": "Jamie",
+      "clean_text": "That sounds awesome, Sarah! I'd love to hear more about the wellness event. And those phone cases are cool—where'd you get them?",
+      "dia_id": "D12:8"
+    },
+    {
+      "text": "At Bellwoods Pool, we've crafted yoga routines with my swim group—a blend of peace and competitive spirit.Those cases are from last Friday when my friends surprised me!Socialize on yoga days?",
+      "raw_text": "At Bellwoods Pool, we've crafted yoga routines with my swim group—a blend of peace and competitive spirit.Those cases are from last Friday when my friends surprised me!Socialize on yoga days?",
+      "speaker": "Sarah",
+      "clean_text": "We’ve put together some fun yoga sessions at Bellwoods Pool with my swim group. It’s all about mixing chill vibes with a bit of competition. Those yoga days from last Friday when my friends surprised me were awesome! Want to hang out on yoga days?",
+      "dia_id": "D12:9"
+    },
+    {
+      "text": "Hanging out would be fantastic, but I'll need to decline group activities. After speaking on that podcast, I've been delving into a sustainable start-up investment. How was last Friday for you?",
+      "raw_text": "Hanging out would be fantastic, but I'll need to decline group activities. After speaking on that podcast, I've been delving into a sustainable start-up investment. How was last Friday for you?",
+      "speaker": "Jamie",
+      "clean_text": "I'd love to hang out, but I can't do group stuff right now. After talking on that podcast, I've been busy with a new eco-friendly startup. How was your Friday?",
+      "dia_id": "D12:10"
+    },
+    {
+      "text": "Last Friday was motivating; I got exciting news too![shares a photo of last Friday's event with her swimming friends] Can you tell me more about your startup?",
+      "raw_text": "Last Friday was motivating; I got exciting news too![shares a photo of last Friday's event with her swimming friends] Can you tell me more about your startup?",
+      "speaker": "Sarah",
+      "clean_text": "Last Friday was awesome, plus I got some good news! What's up with your startup?",
+      "dia_id": "D12:11"
+    },
+    {
+      "text": "Last Friday was eye-opening! Was that at Bellwoods Pool? I appreciate the motivation I got, plus my startup is moving toward profitability!",
+      "raw_text": "Last Friday was eye-opening! Was that at Bellwoods Pool? I appreciate the motivation I got, plus my startup is moving toward profitability!",
+      "speaker": "Jamie",
+      "clean_text": "Last Friday was a real game-changer! Was that at Bellwoods Pool? Loving the boost I got, and my startup's finally making money!",
+      "dia_id": "D12:12"
+    },
+    {
+      "text": "Writing a column for a wellness magazine after that pool success was thrilling last Friday! How did your startup take off?",
+      "raw_text": "Writing a column for a wellness magazine after that pool success was thrilling last Friday! How did your startup take off?",
+      "speaker": "Sarah",
+      "clean_text": "Last Friday was awesome after the pool project success! How'd your startup get going?",
+      "dia_id": "D12:13"
+    },
+    {
+      "text": "I invested part of my savings into an inspiring sustainable startup I found last Friday. It's growing rapidly, which fuels my hope for early retirement! You mentioned good news last Friday?",
+      "raw_text": "I invested part of my savings into an inspiring sustainable startup I found last Friday. It's growing rapidly, which fuels my hope for early retirement! You mentioned good news last Friday?",
+      "speaker": "Jamie",
+      "clean_text": "I put some money into a cool green startup I discovered last Friday. It's taking off, so I'm hopeful about retiring early. Did you have some good news last Friday?",
+      "dia_id": "D12:14"
+    },
+    {
+      "text": "I sure did! Compiler didn't finish response.",
+      "raw_text": "I sure did! Compiler didn't finish response.",
+      "speaker": "Sarah",
+      "clean_text": "Yep, I've got info up to October 2023.",
+      "dia_id": "D12:15"
+    },
+    {
+      "text": "That’s great, Sarah. Shall we plan another meditation session together in the next month to reflect and share our growth?",
+      "raw_text": "That’s great, Sarah. Shall we plan another meditation session together in the next month to reflect and share our growth?",
+      "speaker": "Jamie",
+      "clean_text": "Awesome, Sarah! Want to schedule another meditation session next month to chat about our progress?",
+      "dia_id": "D12:16"
+    },
+    {
+      "text": "I’m all in for next month's meditation—October's pretty full with planning the wellness retreat. Let's aim for patience affirmations![shares a serene photo of a yoga session with mats neatly aligned under soft, dim lighting]",
+      "raw_text": "I’m all in for next month's meditation—October's pretty full with planning the wellness retreat. Let's aim for patience affirmations![shares a serene photo of a yoga session with mats neatly aligned under soft, dim lighting]",
+      "speaker": "Sarah",
+      "clean_text": "I'm all about next month's meditation—October's packed with retreat planning. Patience affirmations sound awesome!",
+      "dia_id": "D12:17"
+    },
+    {
+      "text": "That sounds wonderful, Sarah! Do you have specific places in mind for your meditation retreat, or are you still exploring your options?",
+      "raw_text": "That sounds wonderful, Sarah! Do you have specific places in mind for your meditation retreat, or are you still exploring your options?",
+      "speaker": "Jamie",
+      "clean_text": "That sounds awesome, Sarah! Got any spots in mind for your meditation retreat, or are you still figuring it out?",
+      "dia_id": "D12:18"
+    },
+    {
+      "text": "I'm exploring Bellwoods Pool as a retreat spot. Helping my swim group progress would be fulfilling.[shares a photo of Bellwoods Pool for swim meets]",
+      "raw_text": "I'm exploring Bellwoods Pool as a retreat spot. Helping my swim group progress would be fulfilling.[shares a photo of Bellwoods Pool for swim meets]",
+      "speaker": "Sarah",
+      "clean_text": "Checking out Bellwoods Pool as a cool hangout spot. Would be awesome to boost my swim group's skills.",
+      "dia_id": "D12:19"
+    },
+    {
+      "text": "That sounds exciting, Sarah! How do you find time to balance work and your swim practice? Also, what's your favorite part about swimming at Bellwoods Pool?",
+      "raw_text": "That sounds exciting, Sarah! How do you find time to balance work and your swim practice? Also, what's your favorite part about swimming at Bellwoods Pool?",
+      "speaker": "Jamie",
+      "clean_text": "Wow, Sarah, that's awesome! How do you juggle work and swimming? And what's the best thing about swimming at Bellwoods Pool?",
+      "dia_id": "D12:20"
+    }
+  ],
+  "session_13": [
+    {
+      "text": "Hey Sarah! Just returned from visiting local sustainable businesses for my book. It was educational and inspiring. How's your week been?",
+      "raw_text": "Hey Sarah! Just returned from visiting local sustainable businesses for my book. It was educational and inspiring. How's your week been?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah! Just got back from checking out some eco-friendly shops for my book. Learned a lot and it was really cool. How's your week going?",
+      "dia_id": "D13:1"
+    },
+    {
+      "text": "My week was amazing. Hosted a community event combining yoga and swimming promoting wellness yesterday. It was truly fulfilling.",
+      "raw_text": "My week was amazing. Hosted a community event combining yoga and swimming promoting wellness yesterday. It was truly fulfilling.",
+      "speaker": "Sarah",
+      "clean_text": "I had a great week! Yesterday, I hosted a fun event with yoga and swimming to promote wellness, and it was super fulfilling.",
+      "dia_id": "D13:2"
+    },
+    {
+      "text": "That's amazing! I admire your enthusiasm and energy to blend yoga with swimming so effectively. Last Monday, I was invited to speak at a sustainability conference! It'll fulfill my dream of raising awareness on a larger platform. Let me know if you'd like to collaborate someday!",
+      "raw_text": "That's amazing! I admire your enthusiasm and energy to blend yoga with swimming so effectively. Last Monday, I was invited to speak at a sustainability conference! It'll fulfill my dream of raising awareness on a larger platform. Let me know if you'd like to collaborate someday!",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome! I love how you combine yoga and swimming. Last Monday, I got invited to a sustainability conference—it's a big step for me to speak up! Let me know if you want to team up sometime!",
+      "dia_id": "D13:3"
+    },
+    {
+      "text": "Sure, let's collaborate on wellness and sustainability! Speaking of which, I gained recognition for my yoga blog at yesterday's community event.",
+      "raw_text": "Sure, let's collaborate on wellness and sustainability! Speaking of which, I gained recognition for my yoga blog at yesterday's community event.",
+      "speaker": "Sarah",
+      "clean_text": "Sure, let's team up on wellness and sustainability! By the way, my yoga blog got some props at the community event yesterday.",
+      "dia_id": "D13:4"
+    },
+    {
+      "text": "That's excellent news about your blog, Sarah! I'm launching a new course on digital marketing for eco-friendly businesses today. Want me to share some strategies?",
+      "raw_text": "That's excellent news about your blog, Sarah! I'm launching a new course on digital marketing for eco-friendly businesses today. Want me to share some strategies?",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah, awesome to hear about your blog! I'm starting a new course on digital marketing for green businesses. Want some tips?",
+      "dia_id": "D13:5"
+    },
+    {
+      "text": "Yes, those tips would be amazing! Also, I collaborated on a mini wellness festival yesterday—really exciting seeing our community grow!",
+      "raw_text": "Yes, those tips would be amazing! Also, I collaborated on a mini wellness festival yesterday—really exciting seeing our community grow!",
+      "speaker": "Sarah",
+      "clean_text": "Sure! Those tips sound awesome! Plus, I helped out at a little wellness fest yesterday—it was super cool to see our community getting bigger!",
+      "dia_id": "D13:6"
+    },
+    {
+      "text": "That's amazing, Sarah! Support for sustainable living is growing. By the way, when was the fest? Would love details for my book. 😊",
+      "raw_text": "That's amazing, Sarah! Support for sustainable living is growing. By the way, when was the fest? Would love details for my book. 😊",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! More people are into sustainable living. BTW, when was the fest? I'd love the details for my book. 😊",
+      "dia_id": "D13:7"
+    },
+    {
+      "text": "Yesterday, the mini wellness fest was remarkable! Collaborated with my mentor and discussed yoga combined with swimming. ",
+      "raw_text": "Yesterday, the mini wellness fest was remarkable! Collaborated with my mentor and discussed yoga combined with swimming. ",
+      "speaker": "Sarah",
+      "clean_text": "Went to a cool mini wellness fest yesterday! Chatted with my mentor about mixing yoga with swimming.",
+      "dia_id": "D13:8"
+    },
+    {
+      "text": "That sounds inspiring, Sarah! Last month, my mentor suggested including mindfulness practices focused on creativity in my book. Let's explore collaboration opportunities!",
+      "raw_text": "That sounds inspiring, Sarah! Last month, my mentor suggested including mindfulness practices focused on creativity in my book. Let's explore collaboration opportunities!",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! My mentor said I should add some creativity-focused mindfulness stuff to my book. Want to team up?",
+      "dia_id": "D13:9"
+    },
+    {
+      "text": "Oh, I'd love to team up, Jamie! I think merging yoga with creativity-focused mindfulness sounds fascinating. Speaking of mentors, thanks to mine, I'm now exploring hosting a mini wellness festival. It's exciting to see such growth!",
+      "raw_text": "Oh, I'd love to team up, Jamie! I think merging yoga with creativity-focused mindfulness sounds fascinating. Speaking of mentors, thanks to mine, I'm now exploring hosting a mini wellness festival. It's exciting to see such growth!",
+      "speaker": "Sarah",
+      "clean_text": "Teaming up sounds awesome, Jamie! Mixing yoga with creative mindfulness seems really cool. By the way, my mentor encouraged me to plan a mini wellness fest. Super excited to see things moving forward!",
+      "dia_id": "D13:10"
+    },
+    {
+      "text": "Planning a mini wellness fest is amazing! How about aligning it with the sustainability conference? We could co-promote! [shares a picture of my cat Jasper lounging on my desk, surrounded by notes and eco-friendly product samples]",
+      "raw_text": "Planning a mini wellness fest is amazing! How about aligning it with the sustainability conference? We could co-promote! [shares a picture of my cat Jasper lounging on my desk, surrounded by notes and eco-friendly product samples]",
+      "speaker": "Jamie",
+      "clean_text": "Let's plan a mini wellness fest! Why not team up with the sustainability conference and promote together?",
+      "dia_id": "D13:11"
+    },
+    {
+      "text": "That sounds like a great idea, Jamie! I love the synergy between wellness and sustainability. Also, your cats look like they're really enjoying the garden—is that Willow or Jasper on the bench?",
+      "raw_text": "That sounds like a great idea, Jamie! I love the synergy between wellness and sustainability. Also, your cats look like they're really enjoying the garden—is that Willow or Jasper on the bench?",
+      "speaker": "Sarah",
+      "clean_text": "Awesome idea, Jamie! Wellness and sustainability go so well together. And are those your cats chilling in the garden—Willow or Jasper on the bench?",
+      "dia_id": "D13:12"
+    },
+    {
+      "text": "That's Jasper! He loves claiming spots around my eco home. By the way, how's Fergus adjusting to changes at your place?",
+      "raw_text": "That's Jasper! He loves claiming spots around my eco home. By the way, how's Fergus adjusting to changes at your place?",
+      "speaker": "Jamie",
+      "clean_text": "That's Jasper! He loves picking spots in my eco home. How's Fergus doing with the changes at your place?",
+      "dia_id": "D13:13"
+    },
+    {
+      "text": "Fergus is great, adapting like a pro to new vibes. ",
+      "raw_text": "Fergus is great, adapting like a pro to new vibes. ",
+      "speaker": "Sarah",
+      "clean_text": "Fergus is awesome at rolling with new stuff.",
+      "dia_id": "D13:14"
+    },
+    {
+      "text": "[shares a photo of eco-friendly merchandise from a local store] Found these eco-friendly items for my home during the trip. Fergus loved new things too, right? Since financial independence sparked creativity besides chair naps!\"",
+      "raw_text": "[shares a photo of eco-friendly merchandise from a local store] Found these eco-friendly items for my home during the trip. Fergus loved new things too, right? Since financial independence sparked creativity besides chair naps!\"",
+      "speaker": "Jamie",
+      "clean_text": "Got some cool green stuff for my place on the trip. Fergus is into new things, aren't they? Once they had more cash, the ideas just flowed, even during nap breaks!",
+      "dia_id": "D13:15"
+    },
+    {
+      "text": "That's such a unique find, Jamie! Where did you get it from? It sounds like Fergus had a fun trip with all the creative ideas flowing! How are Willow and Jasper reacting to the new addition? Meanwhile, Willow and Fergus enjoy naps by the sunny window—our version of embracing tranquility! 🌞",
+      "raw_text": "That's such a unique find, Jamie! Where did you get it from? It sounds like Fergus had a fun trip with all the creative ideas flowing! How are Willow and Jasper reacting to the new addition? Meanwhile, Willow and Fergus enjoy naps by the sunny window—our version of embracing tranquility! 🌞",
+      "speaker": "Sarah",
+      "clean_text": "That's an awesome find, Jamie! Where'd you snag it? Sounds like Fergus had a cool trip with lots of new ideas! How do Willow and Jasper like the new stuff? Meanwhile, Willow and Fergus are just chilling by the window enjoying the sun! 🌞",
+      "dia_id": "D13:16"
+    },
+    {
+      "text": "Thinking about Fergus gave me an idea for my book! [shares a photo of Jasper and Willow lounging next to their bamboo desk on a fun afternoon] 🌿 Do you have an inspiring corner like this for your yoga classes? 🌞",
+      "raw_text": "Thinking about Fergus gave me an idea for my book! [shares a photo of Jasper and Willow lounging next to their bamboo desk on a fun afternoon] 🌿 Do you have an inspiring corner like this for your yoga classes? 🌞",
+      "speaker": "Jamie",
+      "clean_text": "Thinking about Fergus sparked an idea for my book! 🌿 Got a cool spot like that for your yoga classes? 🌞",
+      "dia_id": "D13:17"
+    },
+    {
+      "text": "That sounds amazing, Jamie! 🌟 Fergus must be an inspiring place for you. As for my yoga sessions, I usually practice at Bellwoods Pool now, but I'm always on the lookout for tranquil spots to try. Do you have any recommendations around your area? 😊",
+      "raw_text": "That sounds amazing, Jamie! 🌟 Fergus must be an inspiring place for you. As for my yoga sessions, I usually practice at Bellwoods Pool now, but I'm always on the lookout for tranquil spots to try. Do you have any recommendations around your area? 😊",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! Fergus must be such a cool spot for you. I usually do yoga at Bellwoods Pool but I'm always looking for chill places. Any suggestions nearby? 😊",
+      "dia_id": "D13:18"
+    },
+    {
+      "text": "When I visited some eco-spots last Friday, I found a serene café nearby that's perfect for yoga and mindful meetings. 🧘‍♀️✨ Curious to see it?",
+      "raw_text": "When I visited some eco-spots last Friday, I found a serene café nearby that's perfect for yoga and mindful meetings. 🧘‍♀️✨ Curious to see it?",
+      "speaker": "Jamie",
+      "clean_text": "Last Friday, I found a chill café near some eco-spots that's great for yoga and cool meetups. Wanna check it out?",
+      "dia_id": "D13:19"
+    },
+    {
+      "text": "Yeah, let's check it out sometime! By the way, just got invited to a yoga symposium—excited to present on combining swimming with yoga! 🌟",
+      "raw_text": "Yeah, let's check it out sometime! By the way, just got invited to a yoga symposium—excited to present on combining swimming with yoga! 🌟",
+      "speaker": "Sarah",
+      "clean_text": "Hey, let's check it out! Also, I got invited to a yoga event—gonna talk about mixing swimming and yoga! 😊",
+      "dia_id": "D13:20"
+    }
+  ],
+  "session_14": [
+    {
+      "text": "Jamie, it’s been an exhilarating week! I've launched my yoga and swimming website. Here's a [photo of the homepage where tips and tutorials curated by me are displayed]. What do you think? I'm excited to feature my tutorials on a wellness brand's platform soon.",
+      "raw_text": "Jamie, it’s been an exhilarating week! I've launched my yoga and swimming website. Here's a [photo of the homepage where tips and tutorials curated by me are displayed]. What do you think? I'm excited to feature my tutorials on a wellness brand's platform soon.",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie, it's been a crazy week! I just launched my yoga and swimming site. Check it out. What do you think? Can't wait to have my tutorials on a wellness brand's platform soon.",
+      "dia_id": "D14:1"
+    },
+    {
+      "text": "That's amazing, Sarah! I've also had an eventful week. I'm collaborating with a renowned editor on my book series idea. Feedback welcome!",
+      "raw_text": "That's amazing, Sarah! I've also had an eventful week. I'm collaborating with a renowned editor on my book series idea. Feedback welcome!",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! My week was pretty busy too. I'm working with a top editor on my book series idea. Let me know what you think!",
+      "dia_id": "D14:2"
+    },
+    {
+      "text": "That sounds exciting, Jamie! Maybe collaborating on a wellness chapter could enhance your book series. What topics are you focusing on?",
+      "raw_text": "That sounds exciting, Jamie! Maybe collaborating on a wellness chapter could enhance your book series. What topics are you focusing on?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! How about adding a wellness chapter to your book series? What topics are you working on?",
+      "dia_id": "D14:3"
+    },
+    {
+      "text": "I've partnered with a publisher for a series on sustainable living and early retirement tips. A wellness chapter sounds perfect! What themes resonate with you in yoga and mindfulness?",
+      "raw_text": "I've partnered with a publisher for a series on sustainable living and early retirement tips. A wellness chapter sounds perfect! What themes resonate with you in yoga and mindfulness?",
+      "speaker": "Jamie",
+      "clean_text": "I'm working with a publisher on a series about sustainable living and early retirement. A chapter on wellness sounds awesome! What do you like about yoga and mindfulness?",
+      "dia_id": "D14:4"
+    },
+    {
+      "text": "Yoga keeps me balanced and centered, even during hectic times. This week, it inspired my future book on yoga fusion!",
+      "raw_text": "Yoga keeps me balanced and centered, even during hectic times. This week, it inspired my future book on yoga fusion!",
+      "speaker": "Sarah",
+      "clean_text": "Yoga keeps me chill and focused, even when things get crazy. This week, it sparked an idea for my future yoga fusion book!",
+      "dia_id": "D14:5"
+    },
+    {
+      "text": "That's inspiring, Sarah! My writing responds to intense feedback this week, crafting mindfulness tips intertwined with sustainable living themes. How's your book idea developing?",
+      "raw_text": "That's inspiring, Sarah! My writing responds to intense feedback this week, crafting mindfulness tips intertwined with sustainable living themes. How's your book idea developing?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! I’m working on mindfulness and sustainable living stuff this week after some good feedback. How’s your book idea going?",
+      "dia_id": "D14:6"
+    },
+    {
+      "text": "This week sparked the idea after a successful community event. Thinking of combining swimming with yoga for my book. Thoughts?",
+      "raw_text": "This week sparked the idea after a successful community event. Thinking of combining swimming with yoga for my book. Thoughts?",
+      "speaker": "Sarah",
+      "clean_text": "This week's community event got me thinking: what if I mix swimming with yoga in my book? What do you think?",
+      "dia_id": "D14:7"
+    },
+    {
+      "text": "Creating a yoga and swimming fusion sounds groundbreaking, Sarah! I'm incorporating creativity-focused mindfulness. Would you like some tips for balance?",
+      "raw_text": "Creating a yoga and swimming fusion sounds groundbreaking, Sarah! I'm incorporating creativity-focused mindfulness. Would you like some tips for balance?",
+      "speaker": "Jamie",
+      "clean_text": "Combining yoga and swimming is a cool idea, Sarah! I’m adding some creativity-focused mindfulness. Need any tips on balance?",
+      "dia_id": "D14:8"
+    },
+    {
+      "text": "Leading the Bellwoods Pool video has me even more eager. I'd love your insight on creativity integration into yoga sequences!",
+      "raw_text": "Leading the Bellwoods Pool video has me even more eager. I'd love your insight on creativity integration into yoga sequences!",
+      "speaker": "Sarah",
+      "clean_text": "I'm super excited to lead the Bellwoods Pool video! I'd love to hear your thoughts on adding creativity to yoga flows.",
+      "dia_id": "D14:9"
+    },
+    {
+      "text": "Try meditative elements like guided imagery in yoga flows. It's soothing. I’ve also started planning a speaking tour! Want to join me sometime?",
+      "raw_text": "Try meditative elements like guided imagery in yoga flows. It's soothing. I’ve also started planning a speaking tour! Want to join me sometime?",
+      "speaker": "Jamie",
+      "clean_text": "Try meditation stuff like guided imagery in yoga—it's chill. I'm also planning a speaking tour! Want to come along sometime?",
+      "dia_id": "D14:10"
+    },
+    {
+      "text": "Wow! A speaking tour sounds amazing! I'd love to join. The imagery techniques seem like the perfect creativity for yoga! I've organized my first swimming and yoga retreat on Monday at Bellwoods Pool. Wanna see my plan?",
+      "raw_text": "Wow! A speaking tour sounds amazing! I'd love to join. The imagery techniques seem like the perfect creativity for yoga! I've organized my first swimming and yoga retreat on Monday at Bellwoods Pool. Wanna see my plan?",
+      "speaker": "Sarah",
+      "clean_text": "Wow, a speaking tour sounds awesome! I'd love to be a part of it. The imagery stuff seems perfect for yoga! I'm setting up a swimming and yoga retreat at Bellwoods Pool on Monday. Want to check out my plan?",
+      "dia_id": "D14:11"
+    },
+    {
+      "text": "I’d love to see your plan, Sarah. I'm preparing my proposal now! How did last week's event inspire your retreat ideas?",
+      "raw_text": "I’d love to see your plan, Sarah. I'm preparing my proposal now! How did last week's event inspire your retreat ideas?",
+      "speaker": "Jamie",
+      "clean_text": "Can I check out your plan, Sarah? I'm working on my proposal. Did last week's event give you any cool retreat ideas?",
+      "dia_id": "D14:12"
+    },
+    {
+      "text": "Last week's event increased enthusiasm for merging wellness channels. Wellbeing plans boost creativity. Here's the retreat blueprint!",
+      "raw_text": "Last week's event increased enthusiasm for merging wellness channels. Wellbeing plans boost creativity. Here's the retreat blueprint!",
+      "speaker": "Sarah",
+      "clean_text": "Last week's event got everyone excited about combining wellness channels. Wellness plans spark creativity. Check out the retreat plan!",
+      "dia_id": "D14:13"
+    },
+    {
+      "text": "Your plan sounds intriguing, Sarah! I'm inspired after drafting my speaking tour proposal today on sustainable living. How is your synergizing going lately?",
+      "raw_text": "Your plan sounds intriguing, Sarah! I'm inspired after drafting my speaking tour proposal today on sustainable living. How is your synergizing going lately?",
+      "speaker": "Jamie",
+      "clean_text": "Your plan sounds cool, Sarah! I got pumped after working on my speaking tour idea today about sustainable living. How's your project going?",
+      "dia_id": "D14:14"
+    },
+    {
+      "text": "I'm thrilled about my project's progress—students appreciated my teaching styles last week, inspiring new yoga sequences combining both. Thoughts on mine?",
+      "raw_text": "I'm thrilled about my project's progress—students appreciated my teaching styles last week, inspiring new yoga sequences combining both. Thoughts on mine?",
+      "speaker": "Sarah",
+      "clean_text": "I'm super happy my project is going well—students liked my teaching last week, which inspired new yoga sequences. What do you think?",
+      "dia_id": "D14:15"
+    },
+    {
+      "text": "It's wonderful to see your students inspire you, Sarah! Here’s a sneak peek into one of my chapters on conscious spending. [shares a photo of an opened manuscript with notes in the margins] Do boost my confidence by letting me know your thoughts on it!",
+      "raw_text": "It's wonderful to see your students inspire you, Sarah! Here’s a sneak peek into one of my chapters on conscious spending. [shares a photo of an opened manuscript with notes in the margins] Do boost my confidence by letting me know your thoughts on it!",
+      "speaker": "Jamie",
+      "clean_text": "Love seeing students inspire you, Sarah! Here's a preview of my chapter on conscious spending. Let me know what you think!",
+      "dia_id": "D14:16"
+    },
+    {
+      "text": "Thanks for sharing, Jamie! What inspired you to write about conscious spending? I’ve always found it fascinating how personal finance can shape our lives. Can’t wait to read more!",
+      "raw_text": "Thanks for sharing, Jamie! What inspired you to write about conscious spending? I’ve always found it fascinating how personal finance can shape our lives. Can’t wait to read more!",
+      "speaker": "Sarah",
+      "clean_text": "Thanks for sharing, Jamie! What got you into writing about smart spending? I think it's cool how money stuff can really impact us. Excited to read more!",
+      "dia_id": "D14:17"
+    },
+    {
+      "text": "My financial independence journey got me into it to empower everyone in high-impact ways. Which money habits do you cherish, Sarah?",
+      "raw_text": "My financial independence journey got me into it to empower everyone in high-impact ways. Which money habits do you cherish, Sarah?",
+      "speaker": "Jamie",
+      "clean_text": "Getting into financial independence helped me want to empower people in meaningful ways. What money habits do you value, Sarah?",
+      "dia_id": "D14:18"
+    },
+    {
+      "text": "I value mindful spending, prioritizing experiences over things. Speaking about empowering, here's a glimpse of my retreat plan! [shares a photo of neatly written retreat agenda on a planner] What do retreats mean to you?",
+      "raw_text": "I value mindful spending, prioritizing experiences over things. Speaking about empowering, here's a glimpse of my retreat plan! [shares a photo of neatly written retreat agenda on a planner] What do retreats mean to you?",
+      "speaker": "Sarah",
+      "clean_text": "I prefer spending on experiences rather than stuff. Check out my retreat plan! What do retreats mean to you?",
+      "dia_id": "D14:19"
+    },
+    {
+      "text": "That sounds amazing, Sarah! I'd love to hear more about your retreat plan. What kind of activities will be included, and have you picked out the location yet?",
+      "raw_text": "That sounds amazing, Sarah! I'd love to hear more about your retreat plan. What kind of activities will be included, and have you picked out the location yet?",
+      "speaker": "Jamie",
+      "clean_text": "Sounds awesome, Sarah! Tell me more about your retreat. What stuff are you planning, and did you pick a spot yet?",
+      "dia_id": "D14:20"
+    }
+  ],
+  "session_15": [
+    {
+      "text": "Jamie, last week I was asked to be featured in a wellness magazine! It's amazing how the workshop’s success is spreading. Still feels surreal!",
+      "raw_text": "Jamie, last week I was asked to be featured in a wellness magazine! It's amazing how the workshop’s success is spreading. Still feels surreal!",
+      "speaker": "Sarah",
+      "clean_text": "Jamie, guess what? A wellness magazine wants to feature me because the workshop is doing so well. It still feels unreal!",
+      "dia_id": "D15:1"
+    },
+    {
+      "text": "That's amazing, Sarah! Congratulations! I've started drafting my proposal for turning my blog into a podcast. Exciting steps!",
+      "raw_text": "That's amazing, Sarah! Congratulations! I've started drafting my proposal for turning my blog into a podcast. Exciting steps!",
+      "speaker": "Jamie",
+      "clean_text": "Wow, Sarah, congrats! I'm drafting my blog-to-podcast proposal. Super pumped!",
+      "dia_id": "D15:2"
+    },
+    {
+      "text": "That's amazing, Jamie! We're both taking big creative steps. Just yesterday, I collaborated with my mentor to develop a yoga training program for community centers. The synergy between all these events in my life is incredible. Could I have a look at your blog-to-podcast proposal draft? I'd love to support you as always.",
+      "raw_text": "That's amazing, Jamie! We're both taking big creative steps. Just yesterday, I collaborated with my mentor to develop a yoga training program for community centers. The synergy between all these events in my life is incredible. Could I have a look at your blog-to-podcast proposal draft? I'd love to support you as always.",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! We're both making cool creative moves. I just teamed up with my mentor to set up a yoga program for community centers. Everything's coming together in my life right now. Can I check out your blog-to-podcast draft? I'd love to help you out as usual.",
+      "dia_id": "D15:3"
+    },
+    {
+      "text": "Of course, Sarah! I'll send over my draft soon. I'm excited yet a bit nervous about signing the podcast deal.",
+      "raw_text": "Of course, Sarah! I'll send over my draft soon. I'm excited yet a bit nervous about signing the podcast deal.",
+      "speaker": "Jamie",
+      "clean_text": "Sure thing, Sarah! I'll send my draft soon. I'm both excited and a bit nervous about signing the podcast deal.",
+      "dia_id": "D15:4"
+    },
+    {
+      "text": "We got this, Jamie! Excitement and nerves mean something big is happening. Here's my happy news: look at my collaboration lunch with my mentor! ",
+      "raw_text": "We got this, Jamie! Excitement and nerves mean something big is happening. Here's my happy news: look at my collaboration lunch with my mentor! ",
+      "speaker": "Sarah",
+      "clean_text": "We’ve got this, Jamie! Feeling pumped and nervous means something awesome is happening. Check out my lunch collab with my mentor!",
+      "dia_id": "D15:5"
+    },
+    {
+      "text": "I can't wait to see the picture! On my end, I just got invited to host webinars on digital marketing in eco-business. Atmosphere’s electric!",
+      "raw_text": "I can't wait to see the picture! On my end, I just got invited to host webinars on digital marketing in eco-business. Atmosphere’s electric!",
+      "speaker": "Jamie",
+      "clean_text": "I can't wait to see the picture! I just got asked to host some webinars on digital marketing for eco-business. It's super exciting!",
+      "dia_id": "D15:6"
+    },
+    {
+      "text": "There's our lunch session with my mentor — it was inspiring! We'll support each other's journey, like always. ",
+      "raw_text": "There's our lunch session with my mentor — it was inspiring! We'll support each other's journey, like always. ",
+      "speaker": "Sarah",
+      "clean_text": "Had a great lunch with my mentor! We always got each other's backs.",
+      "dia_id": "D15:7"
+    },
+    {
+      "text": "When did you first start working with your mentor? I've just begun offering online workshops on starting sustainable blogs. Exciting, right?",
+      "raw_text": "When did you first start working with your mentor? I've just begun offering online workshops on starting sustainable blogs. Exciting, right?",
+      "speaker": "Jamie",
+      "clean_text": "When did you start working with your mentor? I just started doing online workshops on how to make sustainable blogs. Pretty cool, huh?",
+      "dia_id": "D15:8"
+    },
+    {
+      "text": "I started mentoring on May 5th, through friends at my swim group who introduced me to a local yoga teacher. It's helped me grow so much. How are your online workshops going so far?",
+      "raw_text": "I started mentoring on May 5th, through friends at my swim group who introduced me to a local yoga teacher. It's helped me grow so much. How are your online workshops going so far?",
+      "speaker": "Sarah",
+      "clean_text": "I started mentoring on May 5th thanks to friends from my swim group who connected me with a nearby yoga teacher. It's made a big difference for me. How's your online workshops going?",
+      "dia_id": "D15:9"
+    },
+    {
+      "text": "I feel a satisfying thrill kicking off next month, sharing blog insights to enrich concerted eco-friendly endeavors for varied bloggers.",
+      "raw_text": "I feel a satisfying thrill kicking off next month, sharing blog insights to enrich concerted eco-friendly endeavors for varied bloggers.",
+      "speaker": "Jamie",
+      "clean_text": "I'm excited to start sharing eco-friendly blog tips next month with other bloggers.",
+      "dia_id": "D15:10"
+    },
+    {
+      "text": "That's great, Jamie! Every little idea helps evolve our journey. Keep at it! Oh, I brought a sneak peek of an old meditation corner at home I spruced up last week.",
+      "raw_text": "That's great, Jamie! Every little idea helps evolve our journey. Keep at it! Oh, I brought a sneak peek of an old meditation corner at home I spruced up last week.",
+      "speaker": "Sarah",
+      "clean_text": "Awesome, Jamie! Every idea counts. Keep going! Oh, and I have a sneak peek of an old meditation corner I fixed up last week.",
+      "dia_id": "D15:11"
+    },
+    {
+      "text": "That's wonderful, Sarah! I'd love to see your meditation corner. Last weekend, I finalized a comfy spot for my meditation.",
+      "raw_text": "That's wonderful, Sarah! I'd love to see your meditation corner. Last weekend, I finalized a comfy spot for my meditation.",
+      "speaker": "Jamie",
+      "clean_text": "Awesome, Sarah! I'd love to check out your meditation corner. I just set up a cozy spot for mine last weekend.",
+      "dia_id": "D15:12"
+    },
+    {
+      "text": "Check this out, Jamie: [shares a photo of my cozy nook filled with warm candles and soft pillows]. Can't wait to see yours! Are you finding the window spot soothing for meditation?",
+      "raw_text": "Check this out, Jamie: [shares a photo of my cozy nook filled with warm candles and soft pillows]. Can't wait to see yours! Are you finding the window spot soothing for meditation?",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie, take a look at this. Can't wait to see yours! Is the window spot chill for meditating?",
+      "dia_id": "D15:13"
+    },
+    {
+      "text": "Hey Sarah, that spot looks so peaceful! I haven't tried meditating by the window, but I can imagine the natural light would be really nice. Also, are those fresh flowers in the vase? They add a lovely touch! I’ve got a comfy meditation spot at home now with a cozy nook, tons of pillows plus bitter lend of soft bronzewire touch.",
+      "raw_text": "Hey Sarah, that spot looks so peaceful! I haven't tried meditating by the window, but I can imagine the natural light would be really nice. Also, are those fresh flowers in the vase? They add a lovely touch! I’ve got a comfy meditation spot at home now with a cozy nook, tons of pillows plus bitter lend of soft bronzewire touch.",
+      "speaker": "Jamie",
+      "clean_text": "Hey Sarah, that spot looks so chill! I haven't meditated by the window, but I bet the natural light is awesome. Are those fresh flowers? They look nice! I've got a comfy meditation spot at home now too with a cozy nook and lots of pillows.",
+      "dia_id": "D15:14"
+    },
+    {
+      "text": "My meditation corner always has fresh flowers; they bring peace! Your cozy nook sounds like a meditation haven. [shares a photo of an enlarged vase with floral patterns and neatly arranged colorful flowers].",
+      "raw_text": "My meditation corner always has fresh flowers; they bring peace! Your cozy nook sounds like a meditation haven. [shares a photo of an enlarged vase with floral patterns and neatly arranged colorful flowers].",
+      "speaker": "Sarah",
+      "clean_text": "I always have fresh flowers where I meditate; they’re super calming! Your cozy spot sounds perfect for chilling out.",
+      "dia_id": "D15:15"
+    },
+    {
+      "text": "Oh, I love the idea of fresh flowers for meditation! What kind do you usually get? I'm always looking for ways to add more calming elements to my space. My cats really love sitting in my meditation nook; it feels like we're all recharging together. Do you ever involve your pets in your practice? [END]",
+      "raw_text": "Oh, I love the idea of fresh flowers for meditation! What kind do you usually get? I'm always looking for ways to add more calming elements to my space. My cats really love sitting in my meditation nook; it feels like we're all recharging together. Do you ever involve your pets in your practice? [END]",
+      "speaker": "Jamie",
+      "clean_text": "Oh, I love the idea of fresh flowers for meditation! What kind do you usually get? I'm always looking for ways to add more calming elements to my space. My cats really love sitting in my meditation nook; it feels like we're all recharging together. Do you ever involve your pets in your practice? ",
+      "dia_id": "D15:16"
+    },
+    {
+      "text": "I often do yoga with my cats nearby, watching them has a calming effect on me. Here's my fluffy companion relaxing. ",
+      "raw_text": "I often do yoga with my cats nearby, watching them has a calming effect on me. Here's my fluffy companion relaxing. ",
+      "speaker": "Sarah",
+      "clean_text": "I often do yoga with my cats nearby, watching them is super calming. Here's my fluffy buddy chilling.",
+      "dia_id": "D15:17"
+    },
+    {
+      "text": "I feel the same way with Jasper and Willow! They're always in my relaxing spaces, like they sense tranquility. We don't “do yoga” but their mere presence is kind of comforting. Just curious, how did your cats become part of your yoga routine? ",
+      "raw_text": "I feel the same way with Jasper and Willow! They're always in my relaxing spaces, like they sense tranquility. We don't “do yoga” but their mere presence is kind of comforting. Just curious, how did your cats become part of your yoga routine? ",
+      "speaker": "Jamie",
+      "clean_text": "I totally get it with Jasper and Willow! They always seem to find my chill spots too. Even though we don't actually do yoga together, having them around is pretty comforting. How did your cats end up joining your yoga sessions?",
+      "dia_id": "D15:18"
+    },
+    {
+      "text": "Fergus and Willow joined by accident during neighbor cats meet-up. Watching them settle underscores peacefulness in practice.[shares a photo of Fergus lounging in a sunny yoga corner]",
+      "raw_text": "Fergus and Willow joined by accident during neighbor cats meet-up. Watching them settle underscores peacefulness in practice.[shares a photo of Fergus lounging in a sunny yoga corner]",
+      "speaker": "Sarah",
+      "clean_text": "Fergus and Willow accidentally crashed a neighborhood cat hangout. Seeing them chill together is pretty peaceful.",
+      "dia_id": "D15:19"
+    },
+    {
+      "text": "That's so cute! Willow loves making new friends. How did Fergus react to the hangout? 😊 I wish I had such a beautiful garden space. In fact, my nook has really taken shape—it's just pillows and relaxation now. [shares a photo of a cozy nook with pillows and a cat lounging peacefully]",
+      "raw_text": "That's so cute! Willow loves making new friends. How did Fergus react to the hangout? 😊 I wish I had such a beautiful garden space. In fact, my nook has really taken shape—it's just pillows and relaxation now. [shares a photo of a cozy nook with pillows and a cat lounging peacefully]",
+      "speaker": "Jamie",
+      "clean_text": "That's adorable! Willow's all about meeting new pals. How'd Fergus like the hangout? 😊 Wish I had a nice garden like that. My little corner is coming together—just chill vibes with pillows now.",
+      "dia_id": "D15:20"
+    }
+  ],
+  "session_16": [
+    {
+      "text": "The past few days have been a whirlwind, Sarah! I've always dreamed of such collaborations. How’s the training program's reception so far?",
+      "raw_text": "The past few days have been a whirlwind, Sarah! I've always dreamed of such collaborations. How’s the training program's reception so far?",
+      "speaker": "Jamie",
+      "clean_text": "The past few days have been crazy, Sarah! I've always wanted to work together. How's the training program going so far?",
+      "dia_id": "D16:1"
+    },
+    {
+      "text": "It's been incredible, Jamie! Starting yoga sessions for children last Thursday was rewarding. I'm inspired by their energy and curiosity. What's keeping you inspired lately?",
+      "raw_text": "It's been incredible, Jamie! Starting yoga sessions for children last Thursday was rewarding. I'm inspired by their energy and curiosity. What's keeping you inspired lately?",
+      "speaker": "Sarah",
+      "clean_text": "Last Thursday's kids' yoga was awesome, Jamie! Their energy is so inspiring. What's been inspiring you lately?",
+      "dia_id": "D16:2"
+    },
+    {
+      "text": "Honestly, I'm inspired by recent events. A brand collaboration offer on Tuesday blew me away! Have you collaborated on similar projects?",
+      "raw_text": "Honestly, I'm inspired by recent events. A brand collaboration offer on Tuesday blew me away! Have you collaborated on similar projects?",
+      "speaker": "Jamie",
+      "clean_text": "I'm really inspired by what's happened lately. Got a cool brand collab offer on Tuesday! Have you done similar stuff?",
+      "dia_id": "D16:3"
+    },
+    {
+      "text": "On Wednesday, I joined a podcast meetup to discuss collaborations. It's a fresh chance since starting ours last month!",
+      "raw_text": "On Wednesday, I joined a podcast meetup to discuss collaborations. It's a fresh chance since starting ours last month!",
+      "speaker": "Sarah",
+      "clean_text": "On Wednesday, I went to a podcast meetup to chat about collaborations. It's a cool new opportunity since we started ours last month!",
+      "dia_id": "D16:4"
+    },
+    {
+      "text": "That's so exciting! On Wednesday, I joined a virtual networking event, expanding my contacts radically! How was the meetup's vibe?",
+      "raw_text": "That's so exciting! On Wednesday, I joined a virtual networking event, expanding my contacts radically! How was the meetup's vibe?",
+      "speaker": "Jamie",
+      "clean_text": "Wow, that was cool! I joined an online networking thing on Wednesday and met a bunch of new people! How was the event?",
+      "dia_id": "D16:5"
+    },
+    {
+      "text": "It was energizing! Made great connections for yoga and podcast stuff. Have you thought about attending any upcoming meetings?",
+      "raw_text": "It was energizing! Made great connections for yoga and podcast stuff. Have you thought about attending any upcoming meetings?",
+      "speaker": "Sarah",
+      "clean_text": "It was great! Met awesome people for yoga and podcast things. Are you thinking about going to any meetings soon?",
+      "dia_id": "D16:6"
+    },
+    {
+      "text": "Actually, on Thursday, I received invitations to speak at international events and conferences! [shares a photo of an official-looking invitation email with an envelope]",
+      "raw_text": "Actually, on Thursday, I received invitations to speak at international events and conferences! [shares a photo of an official-looking invitation email with an envelope]",
+      "speaker": "Jamie",
+      "clean_text": "Got invited to speak at some international events and conferences on Thursday!",
+      "dia_id": "D16:7"
+    },
+    {
+      "text": "That's amazing, Jamie! Which events will you be speaking at? Also, that painting looks fascinating—where was it taken?",
+      "raw_text": "That's amazing, Jamie! Which events will you be speaking at? Also, that painting looks fascinating—where was it taken?",
+      "speaker": "Sarah",
+      "clean_text": "That's awesome, Jamie! What events are you speaking at? And where's that painting from?",
+      "dia_id": "D16:8"
+    },
+    {
+      "text": "That's an art piece from a virtual networking event last week. I'm speaking globally about sustainability! Nervous but excited!",
+      "raw_text": "That's an art piece from a virtual networking event last week. I'm speaking globally about sustainability! Nervous but excited!",
+      "speaker": "Jamie",
+      "clean_text": "That art's from last week's online meet-up. I'm chatting about sustainability worldwide! Nervous but pumped!",
+      "dia_id": "D16:9"
+    },
+    {
+      "text": "Exciting times, Jamie! Speaking worldwide is incredible. Last Wednesday, networking proved valuable. I'm forming wonderful connections. Feeling a mix of nervousness too!",
+      "raw_text": "Exciting times, Jamie! Speaking worldwide is incredible. Last Wednesday, networking proved valuable. I'm forming wonderful connections. Feeling a mix of nervousness too!",
+      "speaker": "Sarah",
+      "clean_text": "Hey Jamie! Speaking around the world is awesome. Last Wednesday's networking was really helpful. I'm meeting some fantastic people. Feeling a bit nervous too!",
+      "dia_id": "D16:10"
+    },
+    {
+      "text": "That's great excitement, Sarah! I attended virtual conferences on Thursday too, connecting with like-minded staff. How's next week’s yoga looking?",
+      "raw_text": "That's great excitement, Sarah! I attended virtual conferences on Thursday too, connecting with like-minded staff. How's next week’s yoga looking?",
+      "speaker": "Jamie",
+      "clean_text": "That's awesome, Sarah! I also did some online conferences on Thursday with cool people. How's yoga looking for next week?",
+      "dia_id": "D16:11"
+    },
+    {
+      "text": "Yoga's thriving! I've introduced kids yoga classes and they start next Friday. Excited yet overwhelmed. You recall optimism and joy?",
+      "raw_text": "Yoga's thriving! I've introduced kids yoga classes and they start next Friday. Excited yet overwhelmed. You recall optimism and joy?",
+      "speaker": "Sarah",
+      "clean_text": "Yoga's going great! Kids yoga starts next Friday. Feeling excited but kinda overwhelmed. Remember feeling hopeful and happy?",
+      "dia_id": "D16:12"
+    },
+    {
+      "text": "With all these new opportunities, I truly do. I'm weaving new content into my newsletter since yesterday. How do you manage busy schedules?",
+      "raw_text": "With all these new opportunities, I truly do. I'm weaving new content into my newsletter since yesterday. How do you manage busy schedules?",
+      "speaker": "Jamie",
+      "clean_text": "I'm weaving in new stuff into my newsletter since yesterday. How do you keep up with being busy?",
+      "dia_id": "D16:13"
+    },
+    {
+      "text": "Jamie, building schedules helps when things get busy. Look at this photo of a peaceful meditation space that keeps me centered:",
+      "raw_text": "Jamie, building schedules helps when things get busy. Look at this photo of a peaceful meditation space that keeps me centered:",
+      "speaker": "Sarah",
+      "clean_text": "Jamie, schedules are great for when life gets hectic. Check out this chill meditation spot that keeps me grounded:",
+      "dia_id": "D16:14"
+    },
+    {
+      "text": "[shares a photo of a serene corner with large cushions, glowing ambient lamps, and a potted plant]",
+      "raw_text": "[shares a photo of a serene corner with large cushions, glowing ambient lamps, and a potted plant]",
+      "speaker": "Jamie",
+      "clean_text": "Love chilling here with a good book—big cushions, soft light, and a plant make it super cozy!",
+      "dia_id": "D16:15"
+    },
+    {
+      "text": "I adore your cozy playlist photo, Jamie! That plant vibes so well. What book are you diving into currently?",
+      "raw_text": "I adore your cozy playlist photo, Jamie! That plant vibes so well. What book are you diving into currently?",
+      "speaker": "Sarah",
+      "clean_text": "Love your playlist pic, Jamie! The plant looks great. What book are you reading right now?",
+      "dia_id": "D16:16"
+    },
+    {
+      "text": "I'm diving into \"The Overstory\" by Richard Powers right now. Lots of incredible environmental themes—feeling quite connected to it. Have you read it?",
+      "raw_text": "I'm diving into \"The Overstory\" by Richard Powers right now. Lots of incredible environmental themes—feeling quite connected to it. Have you read it?",
+      "speaker": "Jamie",
+      "clean_text": "I'm reading \"The Overstory\" by Richard Powers. It's got great environmental themes—really connecting with it. Have you checked it out?",
+      "dia_id": "D16:17"
+    },
+    {
+      "text": "I haven't read \"The Overstory\" yet, but I'm intrigued! I've loved my book, \"Where the Crawdads Sing,\" since 2022, though.",
+      "raw_text": "I haven't read \"The Overstory\" yet, but I'm intrigued! I've loved my book, \"Where the Crawdads Sing,\" since 2022, though.",
+      "speaker": "Sarah",
+      "clean_text": "I haven’t checked out \"The Overstory\" yet, but I'm curious! Been into \"Where the Crawdads Sing\" since last year, though.",
+      "dia_id": "D16:18"
+    },
+    {
+      "text": "Yeah, that one's been on my list too. \"The Overstory\" will call out to you. Any new hobbies you’ve started recently?",
+      "raw_text": "Yeah, that one's been on my list too. \"The Overstory\" will call out to you. Any new hobbies you’ve started recently?",
+      "speaker": "Jamie",
+      "clean_text": "Yeah, I've been wanting to read that too. \"The Overstory\" sounds interesting! Picked up any new hobbies lately?",
+      "dia_id": "D16:19"
+    },
+    {
+      "text": "I've started incorporating mindful journaling into my routine. Share your sneak peeks if you try journaling anytime.📓[shares an image of a vintage journal with pressed flowers]",
+      "raw_text": "I've started incorporating mindful journaling into my routine. Share your sneak peeks if you try journaling anytime.📓[shares an image of a vintage journal with pressed flowers]",
+      "speaker": "Sarah",
+      "clean_text": "I've started journaling mindfully. Feel free to share if you give it a go! 📓",
+      "dia_id": "D16:20"
+    }
+  ]
+}
