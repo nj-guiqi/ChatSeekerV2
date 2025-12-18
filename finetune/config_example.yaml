@@ -9,7 +9,7 @@ model:
 
 # 数据配置
 data:
-  train_file: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/12.6_train_data_test/train_all.jsonl"   # 训练数据文件 (json或jsonl格式)
+  train_file: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/event_graph_pairs/train_all.jsonl"   # 训练数据文件 (json或jsonl格式)
   val_file: null                     # 验证数据文件，null则从训练集划分
   max_length: 512                    # 最大序列长度
   query_max_length: 512              # Query最大长度
@@ -17,7 +17,7 @@ data:
 
 # 训练配置
 training:
-  output_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/models/12.6_train_data_test"  # 输出目录
+  output_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/models/12.16_train_data_v2"  # 输出目录
   
   # 基础训练参数
   epochs: 3                          # 训练轮数
@@ -46,7 +46,7 @@ training:
   # 日志配置
   logging_steps: 1                  # 日志记录间隔
   log_gradients: false               # 是否记录梯度信息
-  log_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/logs/12.6_train_all"  # 日志目录
+  log_dir: "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/logs/12.16_train"  # 日志目录
   
   # 保存配置
   save_steps: 30                    # 检查点保存间隔

@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
@@ -44,8 +45,9 @@ from transformers.modeling_outputs import SequenceClassifierOutput
 
 # ============ 配置 ============
 MODEL_PATH = "/home/nijian/share_nijian/nijian/models/bge-m3"
-DATA_PATH = "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/12.6_train_data_test/train_all.jsonl"
-OUTPUT_DIR = "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/test/output"
+# DATA_PATH = "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/event_graph_pairs/train_all.jsonl"
+DATA_PATH= "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen/output/event_graph_pairs_20_pair_gpt/train_all.jsonl"
+OUTPUT_DIR = "/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/test/output/12.17_644_samples_test_gpt"
 
 # 训练参数
 BATCH_SIZE = 16
@@ -251,7 +253,7 @@ def main():
         # 日志和保存
         logging_dir=os.path.join(OUTPUT_DIR, "logs"),
         logging_strategy="steps",
-        logging_steps=10,
+        logging_steps=5,
         save_strategy="epoch",
         save_total_limit=3,
         

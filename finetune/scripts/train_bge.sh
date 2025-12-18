@@ -12,7 +12,7 @@
 # fi
 
 # 设置NPU设备
-export ASCEND_RT_VISIBLE_DEVICES=4
+export ASCEND_RT_VISIBLE_DEVICES=0
 
 # 允许加载 .bin 格式权重（绕过 CVE-2025-32434 安全限制）
 export TRANSFORMERS_ALLOW_UNSAFE_TORCH_LOAD=1

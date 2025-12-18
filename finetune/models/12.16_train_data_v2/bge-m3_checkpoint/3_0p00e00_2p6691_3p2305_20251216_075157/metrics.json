@@ -1,0 +1,8 @@
+{
+  "step": 3,
+  "epoch": 2,
+  "train_loss": 2.6691272126303778,
+  "val_loss": 3.230544686588046,
+  "learning_rate": 0.0,
+  "timestamp": "20251216_075157"
+}

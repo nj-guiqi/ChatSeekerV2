@@ -1,0 +1,4 @@
+{
+  "pooling_method": "cls",
+  "normalize_embeddings": true
+}

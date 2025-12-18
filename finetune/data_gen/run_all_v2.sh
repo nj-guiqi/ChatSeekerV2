@@ -1,20 +1,24 @@
 #!/bin/bash
 
+
 # ==============================================================================
 # 多进程批量数据生成脚本 (V2 - 基于事件图)
 # ==============================================================================
 
 # 基础路径
 BASE_DIR="/home/nijian/share_nijian/nijian/projects/ChatSeeker/finetune/data_gen"
-INPUT_DIR="/home/nijian/share_nijian/nijian/projects/locomo/data/multimodal_dialog/generated_pairs_session_10_events_60_turns_6_sessEvent_2_date_fix"
-OUTPUT_DIR="${BASE_DIR}/output/event_graph_pairs"
+INPUT_DIR="/home/nijian/share_nijian/nijian/projects/locomo/data/multimodal_dialog/generated_pairs_session_40_events_40_turns_4_sessEvent_1_date_fix_12.16"
+OUTPUT_DIR="${BASE_DIR}/output/event_graph_pairs_20_pair_gpt"
 TEMP_DIR="${OUTPUT_DIR}/temp"
 LOG_DIR="${OUTPUT_DIR}/logs"
 
 # API 配置
-API_KEY="sk-fjeGFSzZPv742ViXCc3f1f99A6964d018484Fe7141Ed46Be"
-API_BASE="https://aigc.efunds.com.cn/v1"
+API_KEY="sk-WFpOCN1Ybtw0utTd39604e168c7b435095697c0e18B8D368"
+API_BASE="https://api.apiyi.com/v1"
 MODEL="gpt-4o"
+# API_KEY="sk-PKwnlb49ok6wUcjSmWR7JQb73YxzV7n2UwC0KiCANTghBMOx"
+# API_BASE="https://api.moonshot.cn/v1"
+# MODEL="kimi-k2-turbo-preview"
 
 # Prompt 模板路径
 PROMPT_REFINE="/home/nijian/share_nijian/nijian/projects/ChatSeeker/dynamic_win/data/prompt_2.txt"
